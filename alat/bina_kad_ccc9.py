@@ -122,10 +122,10 @@ def html(nama):
     <div class="rule"></div>
     <div class="baris">
       <p><span class="dot"></span>Ahad, 13 Disember 2026 · 8.00 pagi – 5.00 petang</p>
-      <p><span class="dot"></span>Masjid Saidina Uthman Ibn Affan, Bandar Tun Razak</p>
+      <p><span class="dot"></span>Masjid Al-Sultan Abdullah, Presint Merdeka 118</p>
     </div>
     <div class="kaedah"><span>Forceps-guided</span><span>Smart Clamp</span><span>Tekno Klem</span><span>ZSR Stapler</span></div>
-    <div class="yuran"><b>Yuran dari</b><strong>RM900</strong><small>· 10 tempat setiap kaedah</small></div>
+    <div class="yuran"><b>Yuran</b><strong>RM900</strong><small>· ahli RM850 · 10 tempat setiap kaedah</small></div>
   </div>
 </div></body></html>"""
 
