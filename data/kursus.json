@@ -41,10 +41,10 @@
    "gambar_alt": "Peserta kursus komprehensif MADOCS mengikuti sesi kuliah di dalam dewan",
    "tarikh": "2026-12-13",
    "masa_mula": "07:30",
-   "masa_tamat": "16:00",
+   "masa_tamat": "17:00",
    "tempat": "Masjid Al-Sultan Abdullah, Presint Merdeka 118",
    "penganjur": "MADOCS",
-   "fakulti": "",
+   "fakulti": "Dr (Mr) Muhammad Taufiq Khalila Razali · Dr (Mr) Mohd Tarmizi Md Nor · Dr Mohd Shafiz Mohd Zaini · Dr Abdol Rashid Masrom · Dr (Mr) Shalizan bin Torman",
    "sasaran": "Doktor Perubatan",
    "objektif": [
     "Memahami perbandingan kaedah berkhatan berasaskan peranti: forceps-guided, clamp, glue dan stapler.",
@@ -54,46 +54,46 @@
    "rangka": [
     {
      "masa": "07:30–08:00",
-     "slot": "Pendaftaran peserta, staf, penceramah dan tetamu"
+     "slot": "Pendaftaran peserta dan tetamu"
     },
     {
      "masa": "08:00–08:15",
-     "slot": "Ucapan perasmian dan taklimat program — Dr Abdol Rashid Masrom"
+     "slot": "Taklimat program oleh Presiden MADOCS"
     },
     {
      "masa": "08:15–09:00",
-     "slot": "Overview of Device-Based Circumcision — Dr (Mr) Muhammad Taufiq Khalila Razali"
+     "slot": "Overview of Device-Based Circumcision — Dr (Mr) Muhammad Taufiq Khalila Razali, Pakar Bedah Am, Hospital Kemaman"
     },
     {
      "masa": "09:00–09:45",
-     "slot": "Forceps-guided — Dr (Mr) Mohd Tarmizi Md Nor (Lecture Room 1) · Mould & Glue — Dr Abdol Rashid Masrom (Lecture Room 2)"
+     "slot": "Forceps-guided — Dr (Mr) Mohd Tarmizi Md Nor, Ketua Perkhidmatan Bedah Pediatrik, KKM"
     },
     {
-     "masa": "09:45–10:15",
-     "slot": "Smart Klamp — Dr Mohd Shafiz Mohd Zaini (Lecture Room 1) · Stapler — Dr (Mr) Shalizan bin Torman (Lecture Room 2)"
+     "masa": "09:45–10:30",
+     "slot": "Smart Klamp — Dr Mohd Shafiz Mohd Zaini, Pengamal Perubatan Am, Klinik Wecare"
     },
     {
-     "masa": "10:15–10:45",
-     "slot": "Rehat pagi dan lawatan booth pameran"
+     "masa": "10:30–11:15",
+     "slot": "Mould & Glue (Tekno Klem) — Dr Abdol Rashid Masrom, Pengamal Perubatan Am, Rangkaian Klinik Sejahtera"
     },
     {
-     "masa": "10:45–11:15",
-     "slot": "Demonstrasi 1–4 di Main Hall: forceps-guided (Dr Mohd Tarmizi Md Nor), Smart Klamp (Dr Mohd Shafiz Mohd Zaini), Tekno Klem (Dr Abdol Rashid Masrom), ZSR Stapler (Dr Shalizan bin Torman)"
+     "masa": "11:15–12:00",
+     "slot": "ZSR Stapler — Dr (Mr) Shalizan bin Torman, Pakar Bedah Am, Hospital Pantai Klang"
     },
     {
-     "masa": "11:45–12:45",
-     "slot": "Hands-on serentak: forceps-guided (8 kes, Meja 1–4) · Smart Klamp (8 kes, Meja 5–8) · Tekno Klem (8 kes, Meja 9–12) · ZSR Stapler (8 kes, Meja 13–16)"
+     "masa": "12:00–12:45",
+     "slot": "Demonstrasi serentak empat kaedah — forceps-guided, Smart Klamp, Tekno Klem dan ZSR Stapler oleh tenaga pengajar masing-masing"
     },
     {
-     "masa": "12:45–13:30",
-     "slot": "Makan tengah hari dan lawatan booth pameran"
+     "masa": "12:45–14:00",
+     "slot": "Makan tengah hari"
     },
     {
-     "masa": "13:30–15:30",
-     "slot": "Hands-on serentak: forceps-guided (12 kes, Meja 1–4) · Smart Klamp (12 kes, Meja 5–8) · Tekno Klem (12 kes, Meja 13–16) · ZSR Stapler (12 kes, Meja 13–16)"
+     "masa": "13:30–16:30",
+     "slot": "Amali serentak — forceps-guided (10 kes, Meja 1–2) · Smart Klamp (10 kes, Meja 3–4) · Tekno Klem (10 kes, Meja 5–6) · ZSR Stapler (10 kes, Meja 7–8), bersama fasilitator MADOCS"
     },
     {
-     "masa": "15:30–16:00",
+     "masa": "16:30–17:00",
      "slot": "Majlis penutup dan sesi bergambar"
     }
    ],
