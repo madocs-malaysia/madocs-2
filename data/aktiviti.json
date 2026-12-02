@@ -472,7 +472,14 @@
    "gambar": "assets/kad-aktiviti/2026-05-31-ccc8-masjid-putra.webp",
    "ringkas": "Kursus CCC8 diadakan di Masjid Putra, Putrajaya, dengan sesi hands-on pada 48 kanak-kanak.",
    "peta": "https://maps.app.goo.gl/VCBSGgNAEkTpvtua7",
-   "gambar_alt": "Kad program CCC8 Putrajaya, 31 Mei 2026"
+   "gambar_alt": "Kad program CCC8 Putrajaya, 31 Mei 2026",
+   "video": "assets/video/sunathon-putra-2026-05-31.mp4",
+   "video_poster": "assets/video/sunathon-putra-2026-05-31-poster.jpg",
+   "video_tajuk": "Video program",
+   "video_alt": "Video program Sunathon CCC 8 di Masjid Putra, Putrajaya — dewan kuliah dan gambar kumpulan peserta",
+   "video_nota": "24 saat · Dewan kuliah dan gambar kumpulan peserta CCC 8.",
+   "video_lebar": 640,
+   "video_tinggi": 352
   },
   {
    "slug": "2026-06-18-pcc2-4-semporna",

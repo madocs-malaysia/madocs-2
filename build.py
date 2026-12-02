@@ -1984,6 +1984,26 @@ def bina_aktiviti():
             "/aktiviti/", isi)
 
 
+def video_aktiviti(a):
+    """Blok video dalam halaman aktiviti. Medan pilihan: video, video_poster, video_tajuk,
+    video_alt, video_nota, video_lebar/video_tinggi. Fail disimpan dalam assets/video/."""
+    if not a.get("video"):
+        return ""
+    v = "/" + str(a["video"]).lstrip("/")
+    pos = ("/" + str(a["video_poster"]).lstrip("/")) if a.get("video_poster") else ""
+    lebar = a.get("video_lebar", 640)
+    tinggi = a.get("video_tinggi", 352)
+    return ('<div class="video-aktiviti">'
+            '<h2>%s</h2>'
+            '<div class="video-bingkai"><video controls preload="none" playsinline poster="%s" '
+            'width="%s" height="%s" aria-label="%s"><source src="%s" type="video/mp4">'
+            '<p>Pelayar anda tidak menyokong video. <a href="%s">Muat turun video</a>.</p></video></div>'
+            '%s</div>'
+            % (esc(a.get("video_tajuk") or "Video program"), esc(pos), lebar, tinggi,
+               esc(a.get("video_alt") or a["tajuk"]), esc(v), esc(v),
+               ('<p class="video-nota">%s</p>' % esc(a["video_nota"])) if a.get("video_nota") else ""))
+
+
 def bina_aktiviti_detail(a):
     d = parse_date(a.get("tarikh"))
     gambar = ('<img src="/%s" alt="%s" style="width:100%%;max-height:440px;object-fit:cover;'
@@ -2044,6 +2064,7 @@ def bina_aktiviti_detail(a):
         <div class="chips" style="margin-bottom:16px"><span class="badge">{esc(a.get('kategori',''))}</span></div>
         {gambar}
         <div class="prose">{badan}</div>
+        {video_aktiviti(a)}
       </div>
       {blok_galeri}
     </div>
