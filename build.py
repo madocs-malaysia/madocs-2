@@ -679,6 +679,9 @@ def bina_bahasa_inggeris():
             continue
         html_en = terjemah.terjemah_html(html, kamus, peta, laluan, en, BASE)
         html_en = terjemah.suntik_navigasi_bahasa(html_en, peta, en, BASE)
+        # og:image:alt ditulis sebagai atribut meta (bukan nod teks), jadi kamus tidak menyentuhnya.
+        html_en = html_en.replace('content="MADOCS — Pertubuhan Doktor Khatan Malaysia"',
+                                  'content="MADOCS — Malaysian Doctors of Circumcision Society"')
         html_en = ketat_meta(html_en)
         _tulis_fail(en, html_en)
         PAGES.append(en)

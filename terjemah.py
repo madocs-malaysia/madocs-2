@@ -113,6 +113,55 @@ def _terjemah_teks_antara_tag(s: str, kamus: dict[str, str]) -> str:
     return "".join(keluar)
 
 
+def _padan(kamus: dict[str, str], teks: str) -> str | None:
+    """Cari terjemahan: tepat dahulu, kemudian padanan awalan untuk teks yang dipotong (…).
+
+    Tajuk/meta deskripsi dijana daripada data dan dipotong dengan '…', jadi kunci kamus
+    (teks penuh) tidak sepadan. Padanan awalan hanya diterima bila ada SATU calon sahaja.
+    """
+    if teks in kamus:
+        return kamus[teks]
+    bersih = teks.rstrip("…").strip()
+    if len(bersih) < 20:
+        return None
+    calon = [k for k in kamus if k.startswith(bersih)]
+    if calon:
+        # Bila beberapa kunci berkongsi awalan yang sama (contoh tajuk dengan akhiran berbeza),
+        # ambil yang paling pendek — paling hampir dengan teks yang dipotong.
+        return kamus[min(calon, key=len)]
+    return None
+
+
+# Frasa berulang dalam atribut meta yang digabung daripada data (bukan nod teks), jadi kamus
+# penuh tidak dapat memadankannya. Ganti mengikut frasa sebelum gagal.
+FRASA_EN = {
+    "gambar dokumentasi program MADOCS": "photos documenting the MADOCS programme",
+}
+RE_GALERI = re.compile(r"Koleksi galeri rasmi Pertubuhan Doktor Khatan Malays(?:ia)?\.?")
+
+
+def _frasa_en(teks: str) -> str | None:
+    hasil = RE_GALERI.sub("The official MADOCS gallery collection.", teks)
+    for bm, en in FRASA_EN.items():
+        hasil = hasil.replace(bm, en)
+    if hasil.startswith("Kursus "):
+        hasil = "Course " + hasil[len("Kursus "):]
+    return hasil if hasil != teks else None
+
+
+def _terjemah_nilai(kamus: dict[str, str], nilai: str) -> str | None:
+    """Terjemah satu nilai atribut/tajuk: tepat → padanan awalan → bahagian ' | ' → frasa."""
+    terjemah = _padan(kamus, nilai)
+    if terjemah:
+        return terjemah
+    if " | " in nilai:
+        bahagian = [b.strip() for b in nilai.split(" | ")]
+        diterjemah = [_padan(kamus, b) or b for b in bahagian]
+        if diterjemah != bahagian:
+            return " | ".join(diterjemah)
+    return _frasa_en(nilai)
+
+
 def _terjemah_kepingan(bahagian: str, kamus: dict[str, str]) -> str:
     kepingan = RE_TEG_KUMPUL.split(bahagian)
     for j, kepingan_teks in enumerate(kepingan):
@@ -121,10 +170,13 @@ def _terjemah_kepingan(bahagian: str, kamus: dict[str, str]) -> str:
         # Ruang dan baris baharu dinormalisasi supaya teks berbaris (HTML cantik)
         # masih sepadan dengan kunci kamus yang satu baris.
         kunci = re.sub(r"\s+", " ", kepingan_teks).strip()
-        if kunci and kunci in kamus:
+        if not kunci:
+            continue
+        terjemah = _terjemah_nilai(kamus, kunci)
+        if terjemah is not None:
             depan = kepingan_teks[:len(kepingan_teks) - len(kepingan_teks.lstrip())]
             belakang = kepingan_teks[len(kepingan_teks.rstrip()):]
-            kepingan[j] = depan + kamus[kunci] + belakang
+            kepingan[j] = depan + terjemah + belakang
     return "".join(kepingan)
 
 
@@ -168,13 +220,15 @@ def terjemah_html(s: str, kamus: dict[str, str], peta: dict[str, str],
     # 2) atribut teks
     def ganti_atr(m):
         nilai = m.group(2).strip()
-        return '%s="%s"' % (m.group(1), kamus.get(nilai, nilai)) if nilai in kamus else m.group(0)
+        terjemah = _terjemah_nilai(kamus, nilai)
+        return '%s="%s"' % (m.group(1), terjemah) if terjemah else m.group(0)
     s = RE_ATR.sub(ganti_atr, s)
 
     # 3) meta description / og / twitter
     def ganti_meta(m):
         nilai = m.group(2).strip()
-        return m.group(1) + kamus.get(nilai, nilai) + m.group(3)
+        terjemah = _terjemah_nilai(kamus, nilai)
+        return m.group(1) + (terjemah if terjemah else nilai) + m.group(3)
     s = RE_META.sub(ganti_meta, s)
 
     # 4) pautan dalaman -> laluan Inggeris
