@@ -2720,7 +2720,7 @@ def bina_klinik():
             '%s'
             '<div class="tindakan"><a class="utama" href="%s" target="_blank" rel="noopener">%s</a></div>'
             '</article>' % (
-                esc(k.get("negeri", "")), esc(carian), esc(k.get("klinik", "")),
+                esc(k.get("negeri", "")), esc(carian), esc(k.get("klinik", "").upper()),
                 esc(k.get("doktor", "")) + caps(k),
                 esc(baris_alamat),
                 ('<div class="khidmat"><span>%s</span></div>' % esc(k["jenis"])) if k.get("jenis") else "",

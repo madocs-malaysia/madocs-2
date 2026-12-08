@@ -90,11 +90,9 @@
    "kawasan": "",
    "jenis": "Klinik",
    "status_alamat": "yakin",
-   "alamat": "NO. 1, JALAN UJIAN, TAMAN UJIAN",
-   "poskod": "81100",
-   "bandar": "JOHOR BAHRU",
-   "alamat_ahli": true,
-   "dikemas": "2026-12-08"
+   "alamat": "NO 39G, JALAN PERMAS 11, BANDAR BARU PERMAS JAYA",
+   "poskod": "81750",
+   "bandar": "MASAI"
   },
   {
    "klinik": "Poliklinik Bio-Sucinas, Johor Bahru",
@@ -237,10 +235,7 @@
    "negeri": "Kuala Lumpur",
    "kawasan": "",
    "jenis": "Klinik",
-   "status_alamat": "yakin",
-   "alamat": "NO. G-30, JALAN AUSTIN PERDANA 2/24 TAMAN AUSTIN PERDANA",
-   "poskod": "81100",
-   "bandar": "JOHOR BAHRU"
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Pusrawi Batu Muda",
@@ -287,10 +282,7 @@
    "negeri": "Kuala Lumpur",
    "kawasan": "",
    "jenis": "Klinik",
-   "status_alamat": "yakin",
-   "alamat": "NO 65 GROUND FLOOR, JALAN MERSING",
-   "poskod": "86000",
-   "bandar": "KLUANG"
+   "status_alamat": "tiada"
   },
   {
    "klinik": "We-Care Clinic( Hq & Surgical Centre) Kuala Lumpur.",
@@ -306,10 +298,7 @@
    "negeri": "Kuala Lumpur",
    "kawasan": "",
    "jenis": "Klinik",
-   "status_alamat": "yakin",
-   "alamat": "6, JALAN NIAGA JELAPANG 1, HALAMAN NIAGA JELAPANG",
-   "poskod": "30020",
-   "bandar": "IPOH"
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Amal dan Surgeri Sdn. Bhd",
@@ -344,10 +333,7 @@
    "negeri": "Negeri Sembilan",
    "kawasan": "",
    "jenis": "Klinik",
-   "status_alamat": "yakin",
-   "alamat": "LOT 2004, GROUND FLOOR, JALAN TARAP",
-   "poskod": "98700",
-   "bandar": "LIMBANG"
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Dr Othman",
@@ -468,10 +454,7 @@
    "negeri": "Putrajaya",
    "kawasan": "",
    "jenis": "Klinik",
-   "status_alamat": "yakin",
-   "alamat": "PT 9920 (GROUND FLOOR), JALAN BBN 1/3F, PUTRA NILAI",
-   "poskod": "71800",
-   "bandar": "NILAI"
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Carepoint Clinic, Universiti Plaza",
@@ -615,10 +598,7 @@
    "negeri": "Selangor",
    "kawasan": "",
    "jenis": "Klinik",
-   "status_alamat": "yakin",
-   "alamat": "NO 1, TINGKAT BAWAH, JALAN BANGSAR UTAMA 3, BANGSAR UTAMA",
-   "poskod": "59000",
-   "bandar": "KUALA LUMPUR"
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Noorhajar",
@@ -646,12 +626,7 @@
    "kawasan": "",
    "jenis": "Klinik",
    "jawatan": "Ahli Jawatankuasa",
-   "status_alamat": "tiada",
-   "alamat": "NO. 18 (GF), JALAN LAGENDA SURIA 3, TAMAN LAGENDA SURIA, 43100 HULU LANGAT, SELANGOR",
-   "poskod": "43100",
-   "bandar": "HULU LANGAT",
-   "alamat_ahli": true,
-   "dikemas": "2026-12-08"
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Salam Kajang Utama",
@@ -816,5 +791,5 @@
    "status_alamat": "tiada"
   }
  ],
- "alamat_diisi": 39
+ "alamat_diisi": 33
 }
