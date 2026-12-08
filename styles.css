@@ -1894,8 +1894,8 @@ a.chip-peta:hover{background:#fdf3f5;border-color:#dfbcc4;text-decoration:none}
 /* Capsule jawatan & instructor dalam kad klinik */
 .caps{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 0}
 .cap{font-size:11px;font-weight:600;border-radius:999px;padding:3px 9px;line-height:1.5;white-space:nowrap}
-.cap-jawatan{background:#f3e7ea;color:#7a1030;border:1px solid #e3ccd3}
-.cap-instructor{background:#0b1b3a;color:#fff;border:1px solid #0b1b3a}
+.cap-jawatan{background:#ffe1e8;color:#8a1430;border:1px solid #ffb3c4}
+.cap-instructor{background:#ffe9a3;color:#6b4300;border:1px solid #f2c94c}
 
 /* Kad klinik guna display:flex — atribut [hidden] perlu diuatamakan supaya tapisan berkesan. */
 .klinik[hidden]{display:none !important}
