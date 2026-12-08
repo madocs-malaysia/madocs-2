@@ -464,10 +464,10 @@ NAV_KUMPULAN = [
     ]),
     ("Keahlian", "/keahlian/", "keahlian", [
         ("Keahlian & Yuran", "/keahlian/", "keahlian"),
-        ("Klinik Ahli", "/klinik/", "klinik"),
         ("Semak Status Ahli", "/semak-ahli/", "ahli"),
         ("Sahkan Sijil", "/sahkan/", "sahkan"),
     ]),
+    ("Klinik Ahli", "/klinik/", "klinik", []),
     ("Aktiviti", "/aktiviti/", "aktiviti", [
         ("Aktiviti", "/aktiviti/", "aktiviti"),
         ("Galeri", "/galeri/", "galeri"),
