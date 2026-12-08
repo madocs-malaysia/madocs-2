@@ -2709,7 +2709,9 @@ def bina_klinik():
         if k.get("negeri") and k["negeri"].lower() not in _al.lower():
             _bahagian.append(k["negeri"].upper())
         alamat_penuh = ", ".join(x for x in _bahagian if x)
-        baris_alamat = alamat_penuh or ", ".join(x for x in (k.get("kawasan", ""), k.get("negeri", "")) if x)
+        if not _al:
+            alamat_penuh = ""
+        baris_alamat = alamat_penuh or "ALAMAT BELUM DIKEMAS KINI"
         peta = "https://www.google.com/maps/search/?api=1&query=" + \
                urllib.parse.quote_plus(alamat_penuh or "%s, %s" % (k.get("klinik", ""), k.get("negeri", "")))
         kad.append(
