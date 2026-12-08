@@ -34,10 +34,12 @@
    "jenis": "Klinik swasta",
    "status_alamat": "yakin",
    "sebab_alamat": "",
-   "alamat": "NO.12, TINGKAT BAWAH, JALAN GEMBIRA 2, TAMAN GEMBIRA 2, BUKIT BATU",
-   "poskod": "81000",
-   "bandar": "KULAI",
-   "nama_unik": false
+   "alamat": "71, JALAN ALIFF 6, BUSINESS BOULEVARD, TAMAN DAMANSARA ALIFF, 81200 JOHOR BAHRU, JOHOR.",
+   "poskod": "81200",
+   "bandar": "JOHOR BAHRU",
+   "nama_unik": false,
+   "alamat_ahli": true,
+   "dikemas": "2026-12-08"
   },
   {
    "klinik": "Klinik Afaf",
