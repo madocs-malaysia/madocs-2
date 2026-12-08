@@ -2695,11 +2695,19 @@ def bina_klinik():
     kad = []
     for k in senarai:
         carian = " ".join([k.get("klinik", ""), k.get("doktor", ""), k.get("negeri", ""),
-                           k.get("kawasan", "")]).lower()
-        alamat_penuh = ", ".join(x for x in (
-            k.get("alamat", ""),
-            " ".join(y for y in (k.get("poskod", ""), k.get("bandar", "")) if y),
-            k.get("negeri", "")) if x)
+                           k.get("kawasan", ""), k.get("alamat", ""), k.get("bandar", ""),
+                           k.get("poskod", "")]).lower()
+        # Alamat yang dihantar ahli sudah mengandungi poskod/bandar — elak ulangan.
+        _al = (k.get("alamat", "") or "").strip().rstrip(",.")
+        _al = re.sub(r",?\s*Malaysia\.?$", "", _al, flags=re.I).strip()
+        _bahagian = [_al] if _al else []
+        if k.get("poskod") and k["poskod"] not in _al:
+            _bahagian.append(k["poskod"])
+        if k.get("bandar") and k["bandar"].lower() not in _al.lower():
+            _bahagian.append(k["bandar"])
+        if k.get("negeri") and k["negeri"].lower() not in _al.lower():
+            _bahagian.append(k["negeri"])
+        alamat_penuh = ", ".join(x for x in _bahagian if x)
         baris_alamat = alamat_penuh or ", ".join(x for x in (k.get("kawasan", ""), k.get("negeri", "")) if x)
         peta = "https://www.google.com/maps/search/?api=1&query=" + \
                urllib.parse.quote_plus(alamat_penuh or "%s, %s" % (k.get("klinik", ""), k.get("negeri", "")))
