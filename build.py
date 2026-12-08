@@ -2704,9 +2704,9 @@ def bina_klinik():
         if k.get("poskod") and k["poskod"] not in _al:
             _bahagian.append(k["poskod"])
         if k.get("bandar") and k["bandar"].lower() not in _al.lower():
-            _bahagian.append(k["bandar"])
+            _bahagian.append(k["bandar"].upper())
         if k.get("negeri") and k["negeri"].lower() not in _al.lower():
-            _bahagian.append(k["negeri"])
+            _bahagian.append(k["negeri"].upper())
         alamat_penuh = ", ".join(x for x in _bahagian if x)
         baris_alamat = alamat_penuh or ", ".join(x for x in (k.get("kawasan", ""), k.get("negeri", "")) if x)
         peta = "https://www.google.com/maps/search/?api=1&query=" + \
