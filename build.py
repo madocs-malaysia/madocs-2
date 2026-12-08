@@ -2701,10 +2701,11 @@ def bina_klinik():
         _al = (k.get("alamat", "") or "").strip().rstrip(",.")
         _al = re.sub(r",?\s*Malaysia\.?$", "", _al, flags=re.I).strip()
         _bahagian = [_al] if _al else []
-        if k.get("poskod") and k["poskod"] not in _al:
-            _bahagian.append(k["poskod"])
-        if k.get("bandar") and k["bandar"].lower() not in _al.lower():
-            _bahagian.append(k["bandar"].upper())
+        _pos = k.get("poskod", "") if k.get("poskod") and k["poskod"] not in _al else ""
+        _ban = (k.get("bandar", "") or "").upper() if k.get("bandar") and k["bandar"].lower() not in _al.lower() else ""
+        _gabung = " ".join(x for x in (_pos, _ban) if x)
+        if _gabung:
+            _bahagian.append(_gabung)
         if k.get("negeri") and k["negeri"].lower() not in _al.lower():
             _bahagian.append(k["negeri"].upper())
         alamat_penuh = ", ".join(x for x in _bahagian if x)
