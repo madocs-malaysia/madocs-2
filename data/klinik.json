@@ -99,9 +99,11 @@
    "jenis": "Klinik swasta",
    "status_alamat": "yakin",
    "sebab_alamat": "",
-   "alamat": "NO 39G, JALAN PERMAS 11, BANDAR BARU PERMAS JAYA",
-   "poskod": "81750",
-   "bandar": "MASAI"
+   "alamat": "NO. 1, JALAN UJIAN, TAMAN UJIAN",
+   "poskod": "81100",
+   "bandar": "JOHOR BAHRU",
+   "alamat_ahli": true,
+   "dikemas": "2026-12-08"
   },
   {
    "klinik": "Poliklinik Bio-Sucinas, Johor Bahru",
@@ -680,7 +682,12 @@
    "jenis": "Klinik swasta",
    "jawatan": "Ahli Jawatankuasa",
    "status_alamat": "tiada",
-   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan"
+   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
+   "alamat": "NO. 18 (GF), JALAN LAGENDA SURIA 3, TAMAN LAGENDA SURIA, 43100 HULU LANGAT, SELANGOR",
+   "poskod": "43100",
+   "bandar": "HULU LANGAT",
+   "alamat_ahli": true,
+   "dikemas": "2026-12-08"
   },
   {
    "klinik": "Klinik Salam Kajang Utama",
