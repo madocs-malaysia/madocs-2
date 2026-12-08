@@ -42,11 +42,10 @@
    "negeri": "Johor",
    "kawasan": "",
    "jenis": "Klinik",
-   "alamat": "No. 99, Jalan Ujian 1, Taman Ujian",
+   "status_alamat": "yakin",
+   "alamat": "No. 25G, Jalan Harmonium 35/1, Taman Desa Tebrau",
    "poskod": "81100",
-   "bandar": "Johor Bahru",
-   "alamat_ahli": true,
-   "dikemas": "2026-12-08"
+   "bandar": "JOHOR BAHRU"
   },
   {
    "klinik": "Klinik An-Najjah, Taman Cantik",
