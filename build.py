@@ -2666,6 +2666,16 @@ def srcset_galeri(src: str) -> tuple:
     return _calon_srcset(src, "(max-width: 640px) 45vw, (max-width: 1024px) 31vw, 320px")
 
 
+def caps(k):
+    """Capsule kecil: jawatan dalam MADOCS + status instructor."""
+    keluar = []
+    if k.get("jawatan"):
+        keluar.append('<span class="cap cap-jawatan">%s</span>' % esc(k["jawatan"]))
+    if k.get("instructor"):
+        keluar.append('<span class="cap cap-instructor">%s</span>' % esc("Instructor"))
+    return ('<span class="caps">%s</span>' % "".join(keluar)) if keluar else ""
+
+
 def bina_klinik():
     """Direktori klinik ahli AKTIF. Data: data/klinik.json (dijana oleh scripts/sync-klinik.py).
 
@@ -2702,7 +2712,7 @@ def bina_klinik():
             '<div class="tindakan"><a class="utama" href="%s" target="_blank" rel="noopener">%s</a></div>'
             '</article>' % (
                 esc(k.get("negeri", "")), esc(carian), esc(k.get("klinik", "")),
-                esc(k.get("doktor", "")),
+                esc(k.get("doktor", "")) + caps(k),
                 esc(baris_alamat),
                 ('<div class="khidmat"><span>%s</span></div>' % esc(k["jenis"])) if k.get("jenis") else "",
                 esc(peta), esc("Cari di peta")))
@@ -2726,38 +2736,6 @@ def bina_klinik():
   </div>
 </section>
 
-<script>
-(function () {{
-  var kotak = document.getElementById('senarai-klinik');
-  if (!kotak) return;
-  var kad = [].slice.call(kotak.querySelectorAll('.klinik'));
-  var input = document.getElementById('cari-klinik');
-  var kira = document.getElementById('kira-klinik');
-  var kosong = document.getElementById('kosong-klinik');
-  var cip = [].slice.call(document.querySelectorAll('#chip-negeri .chip'));
-  var negeri = '';
-  function tapis() {{
-    var q = (input.value || '').toLowerCase().trim();
-    var n = 0;
-    kad.forEach(function (k) {{
-      var padan = (!negeri || k.getAttribute('data-negeri') === negeri) &&
-                  (!q || (k.getAttribute('data-cari') || '').indexOf(q) !== -1);
-      k.hidden = !padan;
-      if (padan) n++;
-    }});
-    kira.textContent = n;
-    kosong.hidden = n !== 0;
-  }}
-  if (input) input.addEventListener('input', tapis);
-  cip.forEach(function (c) {{
-    c.addEventListener('click', function () {{
-      negeri = c.getAttribute('data-negeri') || '';
-      cip.forEach(function (o) {{ o.setAttribute('aria-pressed', String(o === c)); }});
-      tapis();
-    }});
-  }});
-}})();
-</script>
 """
     halaman("klinik", "Klinik Ahli MADOCS | Direktori Klinik Doktor Ahli",
             "Cari klinik yang diuruskan doktor ahli aktif MADOCS mengikut nama klinik, doktor atau negeri.",

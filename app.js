@@ -621,3 +621,38 @@
       if (e.key === "Escape") { tutup(null); }
     });
   })();
+
+/* Direktori klinik ahli (/klinik/) — carian + tapis negeri.
+   Skrip mesti berada di sini (bukan sebaris dalam HTML): CSP laman hanya benarkan 'self'. */
+(function () {
+  var kotak = document.getElementById("senarai-klinik");
+  if (!kotak) { return; }
+  var kad = [].slice.call(kotak.querySelectorAll(".klinik"));
+  var input = document.getElementById("cari-klinik");
+  var kira = document.getElementById("kira-klinik");
+  var kosong = document.getElementById("kosong-klinik");
+  var cip = [].slice.call(document.querySelectorAll("#chip-negeri .chip"));
+  var negeri = "";
+
+  function tapis() {
+    var q = (input && input.value ? input.value : "").toLowerCase().trim();
+    var n = 0;
+    kad.forEach(function (k) {
+      var padan = (!negeri || k.getAttribute("data-negeri") === negeri) &&
+        (!q || (k.getAttribute("data-cari") || "").indexOf(q) !== -1);
+      k.hidden = !padan;
+      if (padan) { n++; }
+    });
+    if (kira) { kira.textContent = n; }
+    if (kosong) { kosong.hidden = n !== 0; }
+  }
+
+  if (input) { input.addEventListener("input", tapis); }
+  cip.forEach(function (c) {
+    c.addEventListener("click", function () {
+      negeri = c.getAttribute("data-negeri") || "";
+      cip.forEach(function (o) { o.setAttribute("aria-pressed", String(o === c)); });
+      tapis();
+    });
+  });
+})();
