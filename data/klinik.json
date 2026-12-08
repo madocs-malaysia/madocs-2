@@ -697,7 +697,14 @@
    "kawasan": "",
    "jenis": "Klinik swasta",
    "jawatan": "Setiausaha Agung",
-   "instructor": true
+   "instructor": true,
+   "alamat": "JALAN LINGKARAN TENGAH 2, BUKIT ANTARABANGSA, 54200, MAJLIS PERBANDARAN AMPANG JAYA, SELANGOR",
+   "poskod": "54200",
+   "bandar": "MAJLIS PERBANDARAN AMPANG JAYA",
+   "alamat_ahli": true,
+   "lat": 3.205801,
+   "lng": 101.757023,
+   "dikemas": "2026-12-08"
   },
   {
    "klinik": "Work AT Brunei",
