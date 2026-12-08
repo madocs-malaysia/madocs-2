@@ -464,6 +464,7 @@ NAV_KUMPULAN = [
     ]),
     ("Keahlian", "/keahlian/", "keahlian", [
         ("Keahlian & Yuran", "/keahlian/", "keahlian"),
+        ("Klinik Ahli", "/klinik/", "klinik"),
         ("Semak Status Ahli", "/semak-ahli/", "ahli"),
         ("Sahkan Sijil", "/sahkan/", "sahkan"),
     ]),
@@ -2665,6 +2666,99 @@ def srcset_galeri(src: str) -> tuple:
     return _calon_srcset(src, "(max-width: 640px) 45vw, (max-width: 1024px) 31vw, 320px")
 
 
+def bina_klinik():
+    """Direktori klinik ahli AKTIF. Data: data/klinik.json (dijana oleh scripts/sync-klinik.py).
+
+    Peraturan Doc (8 Dis 2026): hanya ahli aktif disenaraikan; telefon, IC dan MMC tidak
+    diterbitkan; peta guna carian nama klinik kerana sheet tiada alamat jalan.
+    """
+    d = load("klinik.json") if (DATA / "klinik.json").exists() else {}
+    senarai = d.get("klinik", [])
+    if not senarai:
+        kurang("data/klinik.json kosong — jalankan scripts/sync-klinik.py")
+        return
+
+    negeri = sorted({k["negeri"] for k in senarai if k.get("negeri")})
+    chip = "".join('<button class="chip" type="button" data-negeri="%s" aria-pressed="false">%s</button>'
+                   % (esc(n), esc(n)) for n in negeri)
+
+    kad = []
+    for k in senarai:
+        carian = " ".join([k.get("klinik", ""), k.get("doktor", ""), k.get("negeri", ""),
+                           k.get("kawasan", "")]).lower()
+        peta = "https://www.google.com/maps/search/?api=1&query=" + \
+               urllib.parse.quote_plus("%s, %s" % (k.get("klinik", ""), k.get("negeri", "")))
+        kad.append(
+            '<article class="klinik" data-negeri="%s" data-cari="%s">'
+            '<h2>%s</h2>'
+            '<p class="doktor">%s</p>'
+            '<p class="alamat">%s</p>'
+            '%s'
+            '<div class="tindakan"><a class="utama" href="%s" target="_blank" rel="noopener">%s</a></div>'
+            '</article>' % (
+                esc(k.get("negeri", "")), esc(carian), esc(k.get("klinik", "")),
+                esc(k.get("doktor", "")),
+                esc(", ".join(x for x in (k.get("kawasan", ""), k.get("negeri", "")) if x)),
+                ('<div class="khidmat"><span>%s</span></div>' % esc(k["jenis"])) if k.get("jenis") else "",
+                esc(peta), esc("Cari di peta")))
+
+    isi = page_hero([("Utama", "/"), ("Klinik Ahli", None)], "Klinik Ahli MADOCS",
+                    "Direktori klinik yang diuruskan oleh doktor yang menjadi ahli aktif MADOCS. Cari mengikut nama klinik, nama doktor atau negeri.") + f"""
+<section class="content-wrap">
+  <div class="shell">
+    <div class="cari-baris">
+      <input type="search" id="cari-klinik" placeholder="Cari nama klinik, doktor atau negeri…" aria-label="Cari klinik">
+    </div>
+    <div class="chip-baris" id="chip-negeri">
+      <button class="chip" type="button" data-negeri="" aria-pressed="true">Semua</button>{chip}
+    </div>
+    <p class="hasil-kira"><span id="kira-klinik">{len(senarai)}</span> klinik dijumpai</p>
+    <div class="klinik-grid" id="senarai-klinik">
+      {"".join(kad)}
+    </div>
+    <p class="kosong-klinik" id="kosong-klinik" hidden>Tiada klinik sepadan. Cuba ejaan lain atau pilih negeri lain.</p>
+    <p class="nota-kecil">Senarai ini hanya untuk ahli yang aktif. Ahli yang ingin mengemas kini alamat klinik boleh menghubungi urusetia MADOCS. MADOCS tidak mengendalikan klinik ini dan tidak menerima bayaran penyenaraian.</p>
+  </div>
+</section>
+
+<script>
+(function () {{
+  var kotak = document.getElementById('senarai-klinik');
+  if (!kotak) return;
+  var kad = [].slice.call(kotak.querySelectorAll('.klinik'));
+  var input = document.getElementById('cari-klinik');
+  var kira = document.getElementById('kira-klinik');
+  var kosong = document.getElementById('kosong-klinik');
+  var cip = [].slice.call(document.querySelectorAll('#chip-negeri .chip'));
+  var negeri = '';
+  function tapis() {{
+    var q = (input.value || '').toLowerCase().trim();
+    var n = 0;
+    kad.forEach(function (k) {{
+      var padan = (!negeri || k.getAttribute('data-negeri') === negeri) &&
+                  (!q || (k.getAttribute('data-cari') || '').indexOf(q) !== -1);
+      k.hidden = !padan;
+      if (padan) n++;
+    }});
+    kira.textContent = n;
+    kosong.hidden = n !== 0;
+  }}
+  if (input) input.addEventListener('input', tapis);
+  cip.forEach(function (c) {{
+    c.addEventListener('click', function () {{
+      negeri = c.getAttribute('data-negeri') || '';
+      cip.forEach(function (o) {{ o.setAttribute('aria-pressed', String(o === c)); }});
+      tapis();
+    }});
+  }});
+}})();
+</script>
+"""
+    halaman("klinik", "Klinik Ahli MADOCS | Direktori Klinik Doktor Ahli",
+            "Cari klinik yang diuruskan doktor ahli aktif MADOCS mengikut nama klinik, doktor atau negeri.",
+            "/klinik/", isi)
+
+
 def bina_galeri():
     """Galeri, senarai album + satu halaman setiap album.
 
@@ -3172,6 +3266,7 @@ def main():
     bina_semak_ahli()
     bina_sertai()
     bina_aktiviti()
+    bina_klinik()
     bina_galeri()
     for a in load("aktiviti.json")["aktiviti"]:
         bina_aktiviti_detail(a)

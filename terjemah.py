@@ -41,6 +41,7 @@ SLAG_EN = {
     "/dasar-privasi/": "/en/privacy/",
     "/terma/": "/en/terms/",
     "/kebolehaksesan/": "/en/accessibility/",
+    "/klinik/": "/en/clinics/",
     "/galeri/": "/en/gallery/",
 }
 

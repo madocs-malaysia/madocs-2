@@ -1865,4 +1865,30 @@ a.chip-peta:hover{background:#fdf3f5;border-color:#dfbcc4;text-decoration:none}
 .video-aktiviti .video-bingkai{margin-inline:0;max-width:640px}
 .video-aktiviti .video-nota{max-width:640px;margin-top:10px}
 
+/* ==== Direktori klinik ahli (/klinik/) ==== */
+.cari-baris{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 14px}
+.cari-baris input{flex:1 1 260px;min-height:46px;border:1px solid #e2e6ee;border-radius:11px;
+  padding:0 14px;font-size:15px;color:#1c2536;background:#fff}
+.cari-baris input:focus{outline:2px solid #a4132f33;border-color:#a4132f}
+.chip-baris{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.chip{border:1px solid #e2e6ee;background:#fff;border-radius:999px;padding:7px 13px;font-size:13px;
+  color:#46536b;cursor:pointer;font-family:inherit}
+.chip[aria-pressed="true"]{background:#510716;border-color:#510716;color:#fff;font-weight:600}
+.hasil-kira{font-size:13px;color:#6b7280;margin:0 0 12px}
+.klinik-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.klinik{border:1px solid #e7eaf0;border-radius:14px;padding:16px 17px;background:#fff;
+  display:flex;flex-direction:column;gap:7px}
+.klinik h2{margin:0;font-size:17px;color:#330911;letter-spacing:-.01em;line-height:1.25}
+.klinik .doktor{margin:0;font-size:13.5px;color:#8a1430;font-weight:600}
+.klinik .alamat{margin:0;font-size:13.5px;line-height:1.5;color:#46536b}
+.klinik .khidmat{display:flex;gap:6px;flex-wrap:wrap}
+.klinik .khidmat span{background:#f6eef0;color:#6b4148;border-radius:6px;padding:4px 8px;font-size:11.5px}
+.klinik .tindakan{margin-top:auto;padding-top:10px;display:flex;gap:8px;flex-wrap:wrap}
+.klinik .tindakan a{font-size:13px;font-weight:600;color:#8a1430;text-decoration:none;
+  border:1px solid #e7d3d8;border-radius:9px;padding:8px 12px}
+.klinik .tindakan a.utama{background:#510716;color:#fff;border-color:#510716}
+.kosong-klinik{font-size:14px;color:#6b7280;padding:18px 0}
+.nota-kecil{margin:22px 0 0;font-size:12.5px;color:#6b7280;line-height:1.55;max-width:760px}
+@media (max-width:820px){.klinik-grid{grid-template-columns:1fr}}
+
 .ikon-ganti{display:inline-block;width:1em;height:1em}
