@@ -2744,6 +2744,37 @@ def bina_klinik():
                 ('<div class="khidmat"><span>%s</span></div>' % esc(k["jenis"])) if k.get("jenis") else "",
                 _tindakan))
 
+    # --- kad nama ahli yang keahliannya telah tamat (galakan pembaharuan) ---
+    blok_tidak_aktif = ""
+    try:
+        _ta = json.loads((ROOT / "data" / "ahli-tidak-aktif.json").read_text(encoding="utf-8"))
+        _ahli = _ta.get("ahli", [])
+        if _ahli:
+            _kad = []
+            for a in sorted(_ahli, key=lambda x: x.get("nama", "")):
+                _kad.append(
+                    '<article class="klinik kad-tamat">'
+                    '<h2>%s</h2>'
+                    '<p class="alamat">%s</p>'
+                    '<div class="khidmat"><span class="cap cap-tamat">%s</span></div>'
+                    '<div class="tindakan"><a class="utama" href="https://t.me/Madocs_Ahli_bot" '
+                    'target="_blank" rel="noopener">%s</a></div>'
+                    '</article>' % (
+                        esc(a.get("nama", "")), esc(a.get("negeri", "")),
+                        esc("Keahlian tamat"), esc("Perbaharui keahlian")))
+            blok_tidak_aktif = (
+                '<details class="kad-tamat-blok">'
+                '<summary>%s (%d)</summary>'
+                '<p class="nota-kecil">%s</p>'
+                '<div class="klinik-grid">%s</div>'
+                '</details>' % (
+                    esc("Ahli yang keahliannya telah tamat"), len(_ahli),
+                    esc("Nama dipaparkan tanpa alamat. Sila perbaharui keahlian melalui bot untuk "
+                        "kembali tersenarai dalam direktori klinik ahli aktif."),
+                    "".join(_kad)))
+    except Exception as _e:
+        print("AMARAN kad tidak aktif:", _e)
+
     isi = page_hero([("Utama", "/"), ("Klinik Ahli", None)], "Klinik Ahli MADOCS",
                     "Direktori klinik yang diuruskan oleh doktor yang menjadi ahli aktif MADOCS. Cari mengikut nama klinik, nama doktor atau negeri.") + f"""
 <section class="content-wrap">
@@ -2760,6 +2791,7 @@ def bina_klinik():
     </div>
     <p class="kosong-klinik" id="kosong-klinik" hidden>Tiada klinik sepadan. Cuba ejaan lain atau pilih negeri lain.</p>
     <p class="nota-kecil">Senarai ini hanya untuk ahli yang aktif. Ahli yang ingin mengemas kini alamat klinik boleh menggunakan bot @Madocs_Ahli_bot atau menghubungi urusetia MADOCS. MADOCS tidak mengendalikan klinik ini dan tidak menerima bayaran penyenaraian.</p>
+    {blok_tidak_aktif}
   </div>
 </section>
 

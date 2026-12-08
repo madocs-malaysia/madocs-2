@@ -1,0 +1,690 @@
+{
+ "bilangan": 137,
+ "ahli": [
+  {
+   "nama": "Dr. Yogesen a/l Subramaniam",
+   "negeri": "Johor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Raj Kumar a/l Sukumaran",
+   "negeri": "Johor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Pragash a/l Kolanthaivelu",
+   "negeri": "Johor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Vishnu a/l Kamalanathan",
+   "negeri": "Johor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Moideen bin Mohamed",
+   "negeri": "Johor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Ng Sze Ji",
+   "negeri": "Johor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Mohd Sofuan bin Azahri",
+   "negeri": "Johor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Nazrin Safuan bin Nawang",
+   "negeri": "Johor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Abd Mutalib bin Mohamed",
+   "negeri": "Johor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Mohammad Nur Mustaqim bin Wahit",
+   "negeri": "Johor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Nur binti Awab",
+   "negeri": "Johor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Mohd Farid bin Abu Samah",
+   "negeri": "Johor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Raymond Rony Pav a/l Pavdai",
+   "negeri": "Johor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Muhammad Amer Dad bin Dzulkifli",
+   "negeri": "Johor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Abdul Wafi bin Abd Khalid",
+   "negeri": "Kedah",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Sofiuddin bin Nordin",
+   "negeri": "Kedah",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Muhammad Hasif bin Yusof",
+   "negeri": "Kedah",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Mohd Luqmanul Hakim bin Mohd Zahidi",
+   "negeri": "Kedah",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Mohd Zamani bin Md Nor",
+   "negeri": "Kedah",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Muhammad Farhan bin Mohd Ali",
+   "negeri": "Kedah",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Abu Naim bin Sazlee",
+   "negeri": "Kedah",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Abdul Hadi bin Mohd Aris",
+   "negeri": "Kedah",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Mohd Tarmizi bin Md Nor",
+   "negeri": "Kelantan",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Mohamad Hanafi bin Mohamad Khashim",
+   "negeri": "Kelantan",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Ahmad Izzatur Rahman bin Ramzi",
+   "negeri": "Kelantan",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Mohammad Farisan bin Mazlan",
+   "negeri": "Kelantan",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Ahmad Muqri bin Mohamed",
+   "negeri": "Kelantan",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Mohd Izzudin bin Yahya",
+   "negeri": "Kelantan",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Mohd Redza bin Zainol Abidin",
+   "negeri": "Melaka",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Muhammad Haziq Asyraf b Mohd Yusri",
+   "negeri": "Melaka",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Muhammad Abdul Aziz bin Mohd Fauzi",
+   "negeri": "Melaka",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Cyrill Bojie Bane",
+   "negeri": "Melaka",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Sivananthan a/l Periethamby",
+   "negeri": "Melaka",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. An-Nuur binti Mohd Farid",
+   "negeri": "Melaka",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Anisah Shamilah binti Mohd Salleh",
+   "negeri": "Melaka",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Deeban a/l Ramasamy",
+   "negeri": "Negeri Sembilan",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Thawfeekul Ameen bin Shafeeullla",
+   "negeri": "Negeri Sembilan",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Muhammad Haziq bin Ab Razab",
+   "negeri": "Negeri Sembilan",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Muhammad Basyar bin Roslan",
+   "negeri": "Negeri Sembilan",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Azizul Hakim bin Mahdi",
+   "negeri": "Negeri Sembilan",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Arif bin Mokhtar",
+   "negeri": "Negeri Sembilan",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Muhammad Asyraf bin Khairul Hasni",
+   "negeri": "Negeri Sembilan",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Muhammad Shahir bin Mohd Nadzir",
+   "negeri": "Negeri Sembilan",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Affendy bin Bapokutty",
+   "negeri": "Pahang",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Aminuddin bin Mohamed",
+   "negeri": "Pahang",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Muhammad Haziq Qaiyum bin Roslan",
+   "negeri": "Pahang",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Ahmed bin Kamarulzaman",
+   "negeri": "Pahang",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Tauhid bin Tarmuin",
+   "negeri": "Pahang",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Siti Nor Fareah binti Sapar",
+   "negeri": "Pahang",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Rafidah binti Rahmat",
+   "negeri": "Pahang",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Muhammad Zariffullah bin Zainodin",
+   "negeri": "Pahang",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Mohd Hazrul Hazwan bin Badrul Hisham",
+   "negeri": "Pahang",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Hazlan bin Hamzah",
+   "negeri": "Pahang",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Mohd Milhan Rahimi bin Ab Rahman",
+   "negeri": "Pahang",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Mohamad Sayuti bin Abu Bakar",
+   "negeri": "Pahang",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Sazali bin Mohamed Sharif",
+   "negeri": "Perak",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Ahmad Bakhtiar bin Roslan",
+   "negeri": "Perak",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Wan Ali Imran bin Wan Shahibi",
+   "negeri": "Perak",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Hema a/p Seridaran",
+   "negeri": "Perak",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Lo Vee-Shin",
+   "negeri": "Perak",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Muhammad Abdullah Yeap",
+   "negeri": "Perak",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Muhammad Syahfiq bin Ismail",
+   "negeri": "Perlis",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Adnan Salam",
+   "negeri": "Perlis",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Mohamad Hasyim bin Ibrahim",
+   "negeri": "Pulau Pinang",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Muhammad Amir A'fifi bin Mohd Foad",
+   "negeri": "Pulau Pinang",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Abd Mustaqim bin Abd Isham",
+   "negeri": "Pulau Pinang",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Mohamed Salahudin b Mohamed Ariff",
+   "negeri": "Pulau Pinang",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Muhammad Ammar bin Nazmi",
+   "negeri": "Perak",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Tan Thean Hee",
+   "negeri": "Pulau Pinang",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Mohd Yusof Subhi bin Ibrahim",
+   "negeri": "Pulau Pinang",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Shahnon Rizal bin Thaijudin",
+   "negeri": "Sabah",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Mohd Afifi bin Shaiffuddin",
+   "negeri": "Sabah",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Muhammad Noor Helmi bin Ibrahim",
+   "negeri": "Sabah",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Mohd Azizan bin Abdullah",
+   "negeri": "Sabah",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Muhammad Syafiq bin Zaini",
+   "negeri": "Selangor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Nur Rusydina binti Zulkefli",
+   "negeri": "Selangor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Klinik Rumi Prima Saujana",
+   "negeri": "Selangor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Mohamad Salleh bin Abdul Aziz",
+   "negeri": "Selangor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Syed Abdul Rahman bin Ahmad",
+   "negeri": "Selangor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Muhammad Asyraf bin Omar",
+   "negeri": "Selangor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Luqman Alhakim bin Halid",
+   "negeri": "Selangor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Rakesh Rao a/l Gangulu",
+   "negeri": "Selangor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Nicholas Pangil",
+   "negeri": "Selangor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Ahmad Effandy Zakri bin Ahmad Kamal",
+   "negeri": "Selangor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Nur Afiqah binti Jamaludin",
+   "negeri": "Selangor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Wan Mohd Hanif bin Wan Yusof",
+   "negeri": "Putrajaya",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Mohd Shafiq bin Paridin",
+   "negeri": "Selangor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Zulasri Azan bin Md Zain",
+   "negeri": "Selangor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Dheena Shurane a/l Karunyam",
+   "negeri": "Selangor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Yusof Aaron Kong bin Abdullah",
+   "negeri": "Selangor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Ahmad Faiz bin Muhamad Sabri",
+   "negeri": "Selangor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Mohd Ridhwan bin Mohd Nordin",
+   "negeri": "Selangor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Muhammad Nur Faizeen bin Mohd Zalazilah",
+   "negeri": "Selangor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Suffia Hany bt Mohd Amin",
+   "negeri": "Selangor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Muhammad Za'im bin Asniel",
+   "negeri": "Selangor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Norazlan Shah bin Osman Basah",
+   "negeri": "Selangor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Muhamad Naufal bin Mohd Noh",
+   "negeri": "Selangor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Mohamed Neezar Mahadzir bin Aris",
+   "negeri": "Selangor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Abdullah Mokhzani bin Solahudin",
+   "negeri": "Selangor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Habib Bakri bin Mamat",
+   "negeri": "Selangor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Wan Muhammad Zulhusni bin Abdul Halim",
+   "negeri": "Selangor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Mohd Azri bin Abdul Rahman",
+   "negeri": "Selangor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Arifin bin Ayob",
+   "negeri": "Selangor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Mohd Ikhwan bin Mohd Radzi",
+   "negeri": "Selangor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Khairul Anwar bin Razali",
+   "negeri": "Selangor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Muhammad Ramzi bin Mohd Nazri",
+   "negeri": "Selangor",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Liwauddin bin Mohamad",
+   "negeri": "Terengganu",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Juliana binti Noor Aziz",
+   "negeri": "Terengganu",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Umar Izudin bin Mhd Ramli",
+   "negeri": "Terengganu",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Izzat Fawwaz Hazmi bin Ibrahim",
+   "negeri": "Terengganu",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Matnoh bin Karim",
+   "negeri": "Terengganu",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Murad bin Jalaludin",
+   "negeri": "Terengganu",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Mohamad Hasan bin Ahmad",
+   "negeri": "Terengganu",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Ahmad Baihaqi bin Saharun",
+   "negeri": "Kuala Lumpur",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Md Soep bin Sadimon",
+   "negeri": "Kuala Lumpur",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Muhammad Shafiq bin Saidin",
+   "negeri": "Kuala Lumpur",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Farid Ariffin Norsadan",
+   "negeri": "Kuala Lumpur",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Hairul Izlan bin Mohd Shamsudin",
+   "negeri": "Kuala Lumpur",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Muhammad ‘Afif Mohammed Satari",
+   "negeri": "Kuala Lumpur",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. John Emmanuel",
+   "negeri": "Kuala Lumpur",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Mohamad Zulhaqim bin Abd Karim",
+   "negeri": "Kuala Lumpur",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Nasruddin bin Ab Rahman",
+   "negeri": "Kuala Lumpur",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Nurshalini binti Zufri",
+   "negeri": "Kuala Lumpur",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Mohd Ridhwan bin Roslan",
+   "negeri": "Kuala Lumpur",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Mohd Hidayathullah bin Sikkandar Bacha",
+   "negeri": "Kuala Lumpur",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Muhammad Firdaus bin Shabuddin",
+   "negeri": "Kuala Lumpur",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Vaishinnee Karunakaran",
+   "negeri": "Sarawak",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Mohammad Hazwan bin Yuan",
+   "negeri": "Sarawak",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Bustari bin Eddie",
+   "negeri": "Sarawak",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Ramzee bin Fadzil",
+   "negeri": "Sarawak",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Muhammad Aiman Hariz bin Main",
+   "negeri": "Sarawak",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. (last Update (15/9/2026)",
+   "negeri": "",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Year Membership :",
+   "negeri": "",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Life member",
+   "negeri": "",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Ordinary member",
+   "negeri": "",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Associate Member",
+   "negeri": "",
+   "kategori": ""
+  },
+  {
+   "nama": "Dr. Status :",
+   "negeri": "",
+   "kategori": ""
+  }
+ ]
+}

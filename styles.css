@@ -1905,4 +1905,13 @@ a.chip-peta:hover{background:#fdf3f5;border-color:#dfbcc4;text-decoration:none}
 
 .cap-penasihat{background:#dbeafe;color:#1e3a8a;border:1px solid #93c5fd}
 
+/* kad nama ahli yang keahliannya tamat */
+.kad-tamat-blok{margin-top:34px;border-top:1px solid #e6e6e6;padding-top:22px}
+.kad-tamat-blok>summary{cursor:pointer;font-weight:700;font-size:18px;color:#7a2338;padding:6px 0}
+.kad-tamat-blok>summary:hover{color:#a52a45}
+.kad-tamat{opacity:.92}
+.kad-tamat h2{font-size:17px;color:#4a4a4a}
+.cap-tamat{background:#f0f0f0;color:#6b6b6b;border:1px solid #d8d8d8}
+.kad-tamat .tindakan .utama{background:#8a1430;color:#fff}
+
 .ikon-ganti{display:inline-block;width:1em;height:1em}
