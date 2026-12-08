@@ -270,6 +270,7 @@
    "kawasan": "",
    "jenis": "Hospital swasta",
    "jawatan": "Ahli Jawatankuasa",
+   "instructor": true,
    "status_alamat": "tiada",
    "sebab_alamat": "Tiada padanan dalam senarai MOH"
   },
@@ -616,6 +617,7 @@
    "kawasan": "",
    "jenis": "Klinik swasta",
    "jawatan": "Ahli Jawatankuasa",
+   "instructor": true,
    "status_alamat": "tiada",
    "sebab_alamat": "Tiada padanan dalam senarai MOH"
   },
