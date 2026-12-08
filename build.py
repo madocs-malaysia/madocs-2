@@ -2671,6 +2671,8 @@ def caps(k):
     keluar = []
     if k.get("jawatan"):
         keluar.append('<span class="cap cap-jawatan">%s</span>' % esc(k["jawatan"]))
+    if k.get("penasihat"):
+        keluar.append('<span class="cap cap-penasihat">%s</span>' % esc("Penasihat"))
     if k.get("instructor"):
         keluar.append('<span class="cap cap-instructor">%s</span>' % esc("Trainer"))
     return ('<span class="caps">%s</span>' % "".join(keluar)) if keluar else ""

@@ -544,7 +544,8 @@
    "doktor": "Dr (Mr) Muhammad Taufiq Khalila bin Razali",
    "negeri": "Terengganu",
    "kawasan": "",
-   "jenis": "Hospital KKM"
+   "jenis": "Hospital KKM",
+   "penasihat": true
   },
   {
    "klinik": "Klinik ihsan",

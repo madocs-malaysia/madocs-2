@@ -1899,3 +1899,5 @@ a.chip-peta:hover{background:#fdf3f5;border-color:#dfbcc4;text-decoration:none}
 
 /* kad klinik tanpa alamat: tiada butang peta */
 .nota-peta{display:inline-block;font-size:13px;color:#7a7a7a;font-style:italic}
+
+.cap-penasihat{background:#dbeafe;color:#1e3a8a;border:1px solid #93c5fd}
