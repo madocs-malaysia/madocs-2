@@ -90,9 +90,11 @@
    "kawasan": "",
    "jenis": "Klinik",
    "status_alamat": "yakin",
-   "alamat": "NO 39G, Jalan Permas 11, Bandar Baru Permas Jaya",
-   "poskod": "81750",
-   "bandar": "MASAI"
+   "alamat": "No. 1, Jalan Ujian, Taman Ujian",
+   "poskod": "81100",
+   "bandar": "Johor Bahru",
+   "alamat_ahli": true,
+   "dikemas": "2026-12-08"
   },
   {
    "klinik": "Poliklinik Bio-Sucinas, Johor Bahru",
@@ -644,7 +646,12 @@
    "kawasan": "",
    "jenis": "Klinik",
    "jawatan": "Ahli Jawatankuasa",
-   "status_alamat": "tiada"
+   "status_alamat": "tiada",
+   "alamat": "NO. 18 (GF), Jalan Lagenda Suria 3, Taman Lagenda Suria, 43100 Hulu Langat, Selangor, Malaysia",
+   "poskod": "43100",
+   "bandar": "Hulu Langat",
+   "alamat_ahli": true,
+   "dikemas": "2026-12-08"
   },
   {
    "klinik": "Klinik Salam Kajang Utama",
