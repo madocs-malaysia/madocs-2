@@ -152,7 +152,7 @@
   },
   {
    "klinik": "Pantai Hospital Laguna Merbok",
-   "doktor": "Dr. Shazly bin Safian",
+   "doktor": "Dr (Mr) Shazly bin Safian",
    "negeri": "Kedah",
    "kawasan": "",
    "jenis": "Hospital swasta",
@@ -265,7 +265,7 @@
   },
   {
    "klinik": "Pantai Hospital Klang",
-   "doktor": "Dr. Shalizan bin Torman",
+   "doktor": "Dr (Mr) Shalizan bin Torman",
    "negeri": "Kuala Lumpur",
    "kawasan": "",
    "jenis": "Hospital swasta",
@@ -611,7 +611,7 @@
   },
   {
    "klinik": "Klinik Dr Hasbi Puchong",
-   "doktor": "Dr. Hasbi bin Harun",
+   "doktor": "Datuk Dr. Hj. Hasbi bin Harun",
    "negeri": "Selangor",
    "kawasan": "",
    "jenis": "Klinik swasta",
@@ -784,7 +784,7 @@
   },
   {
    "klinik": "Hospital Kemaman",
-   "doktor": "Dr. Muhammad Taufiq Khalila bin Razali",
+   "doktor": "Dr (Mr) Muhammad Taufiq Khalila bin Razali",
    "negeri": "Terengganu",
    "kawasan": "",
    "jenis": "Hospital KKM",
