@@ -2721,7 +2721,10 @@ def bina_klinik():
         baris_alamat = alamat_penuh or "ALAMAT BELUM DIKEMAS KINI"
         peta = "https://www.google.com/maps/search/?api=1&query=" + \
                urllib.parse.quote_plus(alamat_penuh or "%s, %s" % (k.get("klinik", ""), k.get("negeri", "")))
-        if alamat_penuh:
+        _boleh_peta = bool(alamat_penuh) or bool(k.get("nama_unik")) or (k.get("lat") and k.get("lng"))
+        if _boleh_peta:
+            if k.get("lat") and k.get("lng"):
+                peta = "https://www.google.com/maps/search/?api=1&query=%s,%s" % (k["lat"], k["lng"])
             _tindakan = ('<div class="tindakan"><a class="utama" href="%s" target="_blank" '
                          'rel="noopener">%s</a></div>' % (peta, esc("Cari di peta")))
         else:
