@@ -2719,19 +2719,25 @@ def bina_klinik():
         baris_alamat = alamat_penuh or "ALAMAT BELUM DIKEMAS KINI"
         peta = "https://www.google.com/maps/search/?api=1&query=" + \
                urllib.parse.quote_plus(alamat_penuh or "%s, %s" % (k.get("klinik", ""), k.get("negeri", "")))
+        if alamat_penuh:
+            _tindakan = ('<div class="tindakan"><a class="utama" href="%s" target="_blank" '
+                         'rel="noopener">%s</a></div>' % (peta, esc("Cari di peta")))
+        else:
+            _tindakan = ('<div class="tindakan"><span class="nota-peta">%s</span></div>'
+                         % esc("Peta tersedia selepas alamat dikemas kini"))
         kad.append(
             '<article class="klinik" data-negeri="%s" data-cari="%s">'
             '<h2>%s</h2>'
             '<p class="doktor">%s</p>'
             '<p class="alamat">%s</p>'
             '%s'
-            '<div class="tindakan"><a class="utama" href="%s" target="_blank" rel="noopener">%s</a></div>'
+            '%s'
             '</article>' % (
                 esc(k.get("negeri", "")), esc(carian), esc(k.get("klinik", "").upper()),
                 esc(k.get("doktor", "")) + caps(k),
                 esc(baris_alamat),
                 ('<div class="khidmat"><span>%s</span></div>' % esc(k["jenis"])) if k.get("jenis") else "",
-                esc(peta), esc("Cari di peta")))
+                _tindakan))
 
     isi = page_hero([("Utama", "/"), ("Klinik Ahli", None)], "Klinik Ahli MADOCS",
                     "Direktori klinik yang diuruskan oleh doktor yang menjadi ahli aktif MADOCS. Cari mengikut nama klinik, nama doktor atau negeri.") + f"""
@@ -2748,7 +2754,7 @@ def bina_klinik():
       {"".join(kad)}
     </div>
     <p class="kosong-klinik" id="kosong-klinik" hidden>Tiada klinik sepadan. Cuba ejaan lain atau pilih negeri lain.</p>
-    <p class="nota-kecil">Senarai ini hanya untuk ahli yang aktif. Ahli yang ingin mengemas kini alamat klinik boleh menghubungi urusetia MADOCS. MADOCS tidak mengendalikan klinik ini dan tidak menerima bayaran penyenaraian.</p>
+    <p class="nota-kecil">Senarai ini hanya untuk ahli yang aktif. Ahli yang ingin mengemas kini alamat klinik boleh menggunakan bot @Madocs_Ahli_bot atau menghubungi urusetia MADOCS. MADOCS tidak mengendalikan klinik ini dan tidak menerima bayaran penyenaraian.</p>
   </div>
 </section>
 
