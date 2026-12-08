@@ -251,7 +251,12 @@
    "jenis": "Klinik swasta",
    "status_alamat": "tiada",
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
-   "nama_unik": true
+   "nama_unik": true,
+   "alamat": "NO. 16, JALAN AU 5C/14, TAMAN LEMBAH KERAMAT, 54200 KUALA LUMPUR",
+   "poskod": "54200",
+   "bandar": "KUALA LUMPUR",
+   "alamat_ahli": true,
+   "dikemas": "2026-12-08"
   },
   {
    "klinik": "Klinik Mediviron, Klang",
