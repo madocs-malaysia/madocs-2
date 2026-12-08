@@ -9,10 +9,7 @@
    "negeri": "Johor",
    "kawasan": "",
    "jenis": "Klinik",
-   "status_alamat": "yakin",
-   "alamat": "No. 10 (Ground Flood), Jalan Setia 3/12, Taman Setia Indah",
-   "poskod": "81100",
-   "bandar": "JOHOR BAHRU"
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Adham (Cawangan Bandar Baru Uda)",
@@ -76,10 +73,7 @@
    "kawasan": "",
    "jenis": "Klinik",
    "jawatan": "Ahli Jawatankuasa",
-   "status_alamat": "yakin",
-   "alamat": "46, Jalan Padi Bandar Baru Uda",
-   "poskod": "81200",
-   "bandar": "JOHOR BAHRU"
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Nur Jannah",
@@ -87,10 +81,7 @@
    "negeri": "Johor",
    "kawasan": "",
    "jenis": "Klinik",
-   "status_alamat": "yakin",
-   "alamat": "4, Jln Lingkaran 3 Tmn Sri Lambak",
-   "poskod": "86000",
-   "bandar": "KLUANG"
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Renga, Bandar Baru Permas Jaya",
@@ -131,10 +122,7 @@
    "negeri": "Johor",
    "kawasan": "",
    "jenis": "Klinik",
-   "status_alamat": "yakin",
-   "alamat": "NO 1A, Bawah, Jalan Perindustrian Raja, Pusat Perdagangan Pergam",
-   "poskod": "84300",
-   "bandar": "BUKIT PASIR"
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Hawa Lavender Clinic Pinang Tunggal",
@@ -338,10 +326,7 @@
    "negeri": "Melaka",
    "kawasan": "",
    "jenis": "Klinik",
-   "status_alamat": "yakin",
-   "alamat": "No. 40 Jalan Mutiara Melaka 2 Mutiara Melaka",
-   "poskod": "75350",
-   "bandar": "MELAKA"
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Careplus Chye Clinic, Kepong, Kl",
@@ -368,10 +353,7 @@
    "negeri": "Negeri Sembilan",
    "kawasan": "",
    "jenis": "Klinik",
-   "status_alamat": "yakin",
-   "alamat": "NO.456, Jalan Sri Pulai 26, Taman Sri Pulai 2, Jalan Sikamat",
-   "poskod": "70400",
-   "bandar": "SEREMBAN"
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Dr. Mohd Saiful",
@@ -415,10 +397,7 @@
    "negeri": "Pahang",
    "kawasan": "",
    "jenis": "Klinik",
-   "status_alamat": "yakin",
-   "alamat": "No. 7 Gerai Desa Ppd Sebertak Simpang Bukit Kepayang",
-   "poskod": "28300",
-   "bandar": "TRIANG"
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Syed Badaruddin Sdn Bhd",
@@ -426,10 +405,7 @@
    "negeri": "Pahang",
    "kawasan": "",
    "jenis": "Klinik",
-   "status_alamat": "yakin",
-   "alamat": "B 14, 16 & 18 Tingkat Bawah, Pusat Perkhidmatan Balok",
-   "poskod": "26100",
-   "bandar": "KUANTAN"
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Pantai Medic",
@@ -512,10 +488,7 @@
    "negeri": "Sabah",
    "kawasan": "",
    "jenis": "Klinik",
-   "status_alamat": "yakin",
-   "alamat": "Lot No. 2 & Lot No. 3, Ground Floor, High Green Residence, Hungab, Jalan Penampang Papar",
-   "poskod": "89500",
-   "bandar": "PENAMPANG"
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Sabah Kota Kinabalu, Sabah",
@@ -556,10 +529,7 @@
    "negeri": "Sarawak",
    "kawasan": "",
    "jenis": "Klinik",
-   "status_alamat": "yakin",
-   "alamat": "Lot 14277 dan 14278 Section 65 Kuching Town Land District 40D dan 40E, Metrocity's Commercial Precint, Jalan Matang, 93050 Kuching, Sarawak",
-   "poskod": "93050",
-   "bandar": "KUCHING"
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Greenland Clinic",
@@ -584,10 +554,7 @@
    "negeri": "Selangor",
    "kawasan": "",
    "jenis": "Klinik",
-   "status_alamat": "yakin",
-   "alamat": "G-15, Jalan Putra Perdana 5E, Taman Putra Perdana",
-   "poskod": "47130",
-   "bandar": "PUCHONG"
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Careclinics Bandar Baru Bangi",
@@ -606,10 +573,7 @@
    "negeri": "Selangor",
    "kawasan": "",
    "jenis": "Klinik",
-   "status_alamat": "yakin",
-   "alamat": "B1-3, Jalan Pjs 3/11D, Taman Jrk Delta",
-   "poskod": "46000",
-   "bandar": "PETALING JAYA"
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Dr Hasbi Puchong",
@@ -680,10 +644,7 @@
    "kawasan": "",
    "jenis": "Klinik",
    "jawatan": "Ahli Jawatankuasa",
-   "status_alamat": "yakin",
-   "alamat": "19 (Ground Floor), Jalan Sungai Nibong 14A/KU4, Rantau Panjang",
-   "poskod": "42100",
-   "bandar": "KLANG"
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Salam Kajang Utama",
@@ -704,10 +665,7 @@
    "jenis": "Klinik",
    "jawatan": "Bendahari Kehormat",
    "instructor": true,
-   "status_alamat": "yakin",
-   "alamat": "No. 93, Jalan Rengas, Taman Selatan",
-   "poskod": "42100",
-   "bandar": "KLANG"
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Sejahtera Rawang",
@@ -728,10 +686,7 @@
    "negeri": "Selangor",
    "kawasan": "",
    "jenis": "Klinik",
-   "status_alamat": "yakin",
-   "alamat": "37 (Ground Floor), Jln Prima SG 2, Prima Sri Gombak",
-   "poskod": "68100",
-   "bandar": "BATU CAVES"
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Utama 24 Jam Seksyen 7 Bangi",
@@ -739,10 +694,7 @@
    "negeri": "Selangor",
    "kawasan": "",
    "jenis": "Klinik",
-   "status_alamat": "yakin",
-   "alamat": "NO.19-G & NO.21-G, Jalan Deluxe, Pusat Perdagangan Deluxe, 43800 Dengkil, Selangor",
-   "poskod": "43800",
-   "bandar": "DENGKIL"
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Poliklinik & Surgeri DR Halimah",
@@ -750,10 +702,7 @@
    "negeri": "Selangor",
    "kawasan": "",
    "jenis": "Klinik",
-   "status_alamat": "yakin",
-   "alamat": "NO 27, Jalan Sri Sarawak 15 Taman Sri Andalas",
-   "poskod": "41200",
-   "bandar": "KLANG"
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Poliklinik Anis Subang Jaya",
@@ -761,10 +710,7 @@
    "negeri": "Selangor",
    "kawasan": "",
    "jenis": "Klinik",
-   "status_alamat": "yakin",
-   "alamat": "No. 31(Tingkat Bawah), Jalan SG 3/10, Taman Sri Gombak",
-   "poskod": "68100",
-   "bandar": "BATU CAVES"
+   "status_alamat": "tiada"
   },
   {
    "klinik": "We-Care Clinic Ampang",
@@ -774,10 +720,7 @@
    "jenis": "Klinik",
    "jawatan": "Setiausaha Agung",
    "instructor": true,
-   "status_alamat": "yakin",
-   "alamat": "No. 13A-G, Ukay Boulevard Jalan Lingkaran Tengah 2, Hulu Kelang",
-   "poskod": "68100",
-   "bandar": "BATU CAVES"
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Work AT Brunei",
@@ -801,10 +744,7 @@
    "negeri": "Terengganu",
    "kawasan": "",
    "jenis": "Klinik",
-   "status_alamat": "yakin",
-   "alamat": "Lot 28906-A, Tingkat Bawah, Jalan Gong Badak, Taman Sri Gelang",
-   "poskod": "21300",
-   "bandar": "KUALA TERENGGANU"
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Ikram Gong Badak",
@@ -812,10 +752,7 @@
    "negeri": "Terengganu",
    "kawasan": "",
    "jenis": "Klinik",
-   "status_alamat": "yakin",
-   "alamat": "Mbkt - 88, 88-A, 88-B, Jalan Sultan Zainal Abidin",
-   "poskod": "20000",
-   "bandar": "KUALA TERENGGANU"
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Nurfa",
@@ -834,10 +771,7 @@
    "negeri": "Terengganu",
    "kawasan": "",
    "jenis": "Klinik",
-   "status_alamat": "yakin",
-   "alamat": "Lot 60175 & 60176, Tingkat Bawah, Jln Gong Nering, KG Darang Buaya",
-   "poskod": "22000",
-   "bandar": "JERTEH"
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Perubatan Hijraa Chendering",
@@ -845,10 +779,7 @@
    "negeri": "Terengganu",
    "kawasan": "",
    "jenis": "Klinik",
-   "status_alamat": "yakin",
-   "alamat": "Lot 60175 & 60176, Tingkat Bawah, Jln Gong Nering, KG Darang Buaya",
-   "poskod": "22000",
-   "bandar": "JERTEH"
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Perubatan Hijraa, Jerteh",
@@ -878,5 +809,5 @@
    "status_alamat": "tiada"
   }
  ],
- "alamat_diisi": 62
+ "alamat_diisi": 39
 }
