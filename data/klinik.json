@@ -8,42 +8,63 @@
    "doktor": "Dr. Nicoll Kang",
    "negeri": "Johor",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Adham (Cawangan Bandar Baru Uda)",
    "doktor": "Dr. Muhamad Nor bin Zainudin",
    "negeri": "Johor",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "alamat": "NO. 6, JALAN PADI EMAS 2, BANDAR BARU UDA",
+   "poskod": "81200",
+   "bandar": "JOHOR BAHRU"
   },
   {
    "klinik": "Klinik Adham, Taman Pulai Hijauan/Medica Clinic & Surgery Damansara Aliff",
    "doktor": "Dr. Hafidz bin Hassan",
    "negeri": "Johor",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "alamat": "NO.12, TINGKAT BAWAH, JALAN GEMBIRA 2, TAMAN GEMBIRA 2, BUKIT BATU",
+   "poskod": "81000",
+   "bandar": "KULAI"
   },
   {
    "klinik": "Klinik Afaf",
    "doktor": "Dr. Ahmad Ariff Azmer bin Munshi",
    "negeri": "Johor",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "alamat": "NO. 25G, JALAN HARMONIUM 35/1, TAMAN DESA TEBRAU",
+   "poskod": "81100",
+   "bandar": "JOHOR BAHRU"
   },
   {
    "klinik": "Klinik An-Najjah, Taman Cantik",
    "doktor": "Dr. Mohammad Afiq bin Mohd Arffin",
    "negeri": "Johor",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "alamat": "82, 83 (TINGKAT BAWAH) JALAN BERSINAR, TAMAN CANTIK",
+   "poskod": "81000",
+   "bandar": "KULAI"
   },
   {
    "klinik": "Klinik Haafilah Taman Sri Kluang",
    "doktor": "Dr. Haafilah binti Abu Bakar Sidek",
    "negeri": "Johor",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "alamat": "NO. 30, GROUND FLOOR JALAN DATO' TAN SENG LEONG",
+   "poskod": "86000",
+   "bandar": "KLUANG"
   },
   {
    "klinik": "Klinik Kurnia, Taman Orchard Heights, Batu Pahat",
@@ -51,49 +72,70 @@
    "negeri": "Johor",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "jawatan": "Ahli Jawatankuasa"
+   "jawatan": "Ahli Jawatankuasa",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Nur Jannah",
    "doktor": "Dr. Jannah binti Talip",
    "negeri": "Johor",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Renga, Bandar Baru Permas Jaya",
    "doktor": "Dr. Renganatan a/l Chandrasekaran",
    "negeri": "Johor",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "alamat": "NO. 1, JALAN UJIAN, TAMAN UJIAN",
+   "poskod": "81100",
+   "bandar": "JOHOR BAHRU",
+   "alamat_ahli": true,
+   "dikemas": "2026-12-08"
   },
   {
    "klinik": "Poliklinik Bio-Sucinas, Johor Bahru",
    "doktor": "Dr. Rosli bin Abd Jalil",
    "negeri": "Johor",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "alamat": "NO. 2, JALAN PADI 2 BANDAR BARU UDA",
+   "poskod": "81200",
+   "bandar": "JOHOR BAHRU"
   },
   {
    "klinik": "Poliklinik QMS Pontian",
    "doktor": "Dr. Abu Dzar Al-Ghiffari bin Al-Imran",
    "negeri": "Johor",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "alamat": "NO 55, (TINGKAT BAWAH), JALAN EMAS 2, PUSAT PERNIAGAAN KOTA EMAS PONTIAN BANDAR 1",
+   "poskod": "82200",
+   "bandar": "BENUT"
   },
   {
    "klinik": "U.n.i Klinik Bakri, Muar Johor",
    "doktor": "Dr. Hazizi bin Abdul Yadzid",
    "negeri": "Johor",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Hawa Lavender Clinic Pinang Tunggal",
    "doktor": "Dr. Hasanah binti Ahmad Puat",
    "negeri": "Kedah",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "alamat": "NO 1 DAN 1A, JALAN CINDAI JAYA 1A, TAMAN CINDAI JAYA",
+   "poskod": "8000",
+   "bandar": "SUNGAI PETANI"
   },
   {
    "klinik": "Pantai Hospital Laguna Merbok",
@@ -101,35 +143,43 @@
    "negeri": "Kedah",
    "kawasan": "",
    "jenis": "Hospital swasta",
-   "jawatan": "Ahli Jawatankuasa"
+   "jawatan": "Ahli Jawatankuasa",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Pantai Hospital Sungai Petani",
    "doktor": "Dr. Mohd Fahmey bin Sabudin",
    "negeri": "Kedah",
    "kawasan": "",
-   "jenis": "Hospital swasta"
+   "jenis": "Hospital swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "JKN Kelantan’s",
    "doktor": "Dr. Anees binti Abdul Hamid",
    "negeri": "Kelantan",
    "kawasan": "",
-   "jenis": "Pejabat Kesihatan KKM"
+   "jenis": "Pejabat Kesihatan KKM",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Primee Gua Musang Sdn Bhd 7768 Taman Mesra",
    "doktor": "Dr. Azmuneer bin Muhammed Kifli",
    "negeri": "Kelantan",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "alamat": "LOT PT 198, GROUND FLOOR, S19/3541-F JALAN HAMZAH",
+   "poskod": "15050",
+   "bandar": "KOTA BHARU"
   },
   {
    "klinik": "Pejabat Timbalan Pengarah (infrastruktur&aset) Hospital Pakar Universiti Sains Malaysia",
    "doktor": "Dr. Mohamed Ashraf bin Mohamed Daud",
    "negeri": "Kelantan",
    "kawasan": "",
-   "jenis": "Hospital KKM"
+   "jenis": "Hospital KKM",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Pusat Rawatan Alfarhain 24jam Kok Lanas",
@@ -137,42 +187,57 @@
    "negeri": "Kelantan",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "jawatan": "Ahli Jawatankuasa"
+   "jawatan": "Ahli Jawatankuasa",
+   "status_alamat": "yakin",
+   "alamat": "PT 662, RUMAH KEDAI NUSAJAYA, KOK LANAS",
+   "poskod": "16450",
+   "bandar": "KETEREH"
   },
   {
    "klinik": "Klinik Archimed",
    "doktor": "Dr. Tee Lian Choon",
    "negeri": "Kuala Lumpur",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "alamat": "01-05, MEGAN LEGASI, NO. 357, JALAN KELANG LAMA",
+   "poskod": "58000",
+   "bandar": "KUALA LUMPUR"
   },
   {
    "klinik": "Klinik As-Salam 24 Jam Lembah Keramat",
    "doktor": "Dr. Syed Muhammad Syamim bin Syed Abdul Aziz",
    "negeri": "Kuala Lumpur",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Mediviron, Klang",
    "doktor": "Dr. Kamaliah Haron",
    "negeri": "Kuala Lumpur",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Pusrawi Batu Muda",
    "doktor": "Dr. Luqmanul Hakim bin Baharuddin",
    "negeri": "Kuala Lumpur",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Zenmed",
    "doktor": "Dr. Naveenkumar Thanggaya",
    "negeri": "Kuala Lumpur",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "alamat": "36 (GF), MEDAN MAKMUR, JLN USAHAWAN, 53200 SETAPAK, WILAYAH PERSEKUTUAN KUALA LUMPUR",
+   "poskod": "53200",
+   "bandar": "KUALA LUMPUR"
   },
   {
    "klinik": "Pantai Hospital Klang",
@@ -180,70 +245,86 @@
    "negeri": "Kuala Lumpur",
    "kawasan": "",
    "jenis": "Hospital swasta",
-   "jawatan": "Ahli Jawatankuasa"
+   "jawatan": "Ahli Jawatankuasa",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Poliklinik An-Nisa, Cheras",
    "doktor": "Dr. Muhammad Nadzri bin Husain",
    "negeri": "Kuala Lumpur",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "alamat": "NO. 198 JALAN BPJ 1/2 BANDAR PUTERI JAYA",
+   "poskod": "8000",
+   "bandar": "SUNGAI PETANI"
   },
   {
    "klinik": "Premier Clinic",
    "doktor": "Dr. Chen Tai Ho",
    "negeri": "Kuala Lumpur",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "We-Care Clinic( Hq & Surgical Centre) Kuala Lumpur.",
    "doktor": "Dr. Nabil Asyran bin Md Nor",
    "negeri": "Kuala Lumpur",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "We-Care Clinic, Ukay Boulevard",
    "doktor": "Dr. Ong Li Wen",
    "negeri": "Kuala Lumpur",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Amal dan Surgeri Sdn. Bhd",
    "doktor": "Dr. Rosziman bin M Ali",
    "negeri": "Melaka",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "alamat": "NO.5 JALAN SP 1 TAMAN SEMABOK PERDANA",
+   "poskod": "75050",
+   "bandar": "MELAKA"
   },
   {
    "klinik": "Poliklinik Hidayah Batu Berendam",
    "doktor": "Dr. Ahmad b Abdul Wahid",
    "negeri": "Melaka",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Careplus Chye Clinic, Kepong, Kl",
    "doktor": "Dr. Yeow Wei bin",
    "negeri": "Negeri Sembilan",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "K Clinic, Jalan Sri Hartamas",
    "doktor": "Dr. 100",
    "negeri": "Negeri Sembilan",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Dr Othman",
    "doktor": "Dr. Othman bin Suleiman",
    "negeri": "Negeri Sembilan",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Dr. Mohd Saiful",
@@ -251,63 +332,81 @@
    "negeri": "Negeri Sembilan",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "jawatan": "Ahli Jawatankuasa"
+   "jawatan": "Ahli Jawatankuasa",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Usraa Taman Bandar Senawang, Seremban",
    "doktor": "Dr. Mohamad Aizuddin Ahmad",
    "negeri": "Negeri Sembilan",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "alamat": "59, JLN TUANKU MUNAWIR",
+   "poskod": "70000",
+   "bandar": "SEREMBAN"
   },
   {
    "klinik": "Hospital Tengku Ampuan Afzan (Htaa)",
    "doktor": "Dr. Che Ahmad Muttaqin bin Che Salim",
    "negeri": "Pahang",
    "kawasan": "",
-   "jenis": "Hospital KKM"
+   "jenis": "Hospital KKM",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik As-Salam Indera Mahkota",
    "doktor": "Dr. Syahir bin Johari",
    "negeri": "Pahang",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Sulaiman Temerloh",
    "doktor": "Dr. Mohammad Shahrawi bin Hamzah",
    "negeri": "Pahang",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Syed Badaruddin Sdn Bhd",
    "doktor": "Dr. Syed Badaruddin bin Syed Ali",
    "negeri": "Pahang",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Pantai Medic",
    "doktor": "Dr. Tangaraju Warataraju",
    "negeri": "Perak",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "alamat": "NO. 9A, JALAN BESAR PANTAI REMIS, 34900 PANTAI REMIS, PERAK",
+   "poskod": "34900",
+   "bandar": "PANTAI REMIS"
   },
   {
    "klinik": "Klinik Refflesia",
    "doktor": "Dr. Rohemi bin Abu Bakar",
    "negeri": "Perlis",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "alamat": "NO 2, JALAN 1, TAMAN DESA REPOH",
+   "poskod": "1000",
+   "bandar": "KANGAR"
   },
   {
    "klinik": "Hospital Kepala Batas Pulau Pinang",
    "doktor": "Dr. Mohd Zul Akmal bin Md Zubir",
    "negeri": "Pulau Pinang",
    "kawasan": "",
-   "jenis": "Hospital KKM"
+   "jenis": "Hospital KKM",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Brunei, Jalan Aziz Ibrahim",
@@ -315,77 +414,106 @@
    "negeri": "Pulau Pinang",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "jawatan": "Ahli Jawatankuasa"
+   "jawatan": "Ahli Jawatankuasa",
+   "status_alamat": "yakin",
+   "alamat": "41, JALAN AZIZ IBRAHIM SUNGAI NIBONG",
+   "poskod": "11900",
+   "bandar": "BAYAN LEPAS"
   },
   {
    "klinik": "Klinik Rawatan Dr Mahmud Butterworth",
    "doktor": "Dr. Salek Munhar bin Abd Latif",
    "negeri": "Pulau Pinang",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "alamat": "4452, JALAN BAGAN LUAR",
+   "poskod": "12000",
+   "bandar": "BUTTERWORTH"
   },
   {
    "klinik": "Penang General Hospital",
    "doktor": "Dr. Suaran Singh a/l Gurcharan Singh",
    "negeri": "Pulau Pinang",
    "kawasan": "",
-   "jenis": "Hospital KKM"
+   "jenis": "Hospital KKM",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Iclear Wellness, Ioi Conezion Putrajaya",
    "doktor": "Dr. Shah Reza bin Khelikuzaman",
    "negeri": "Putrajaya",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Medinoura",
    "doktor": "Dr. Anwar Azhari bin Abdul Karim",
    "negeri": "Putrajaya",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Carepoint Clinic, Universiti Plaza",
    "doktor": "Dr. Ryan A Gilbert",
    "negeri": "Sabah",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "alamat": "10-0, LOT 24, LRG PLAZA KINGFISHER 2, KINGFISHER PARK PH 1, GROUND FLOOR (INTER) KUALA INANAM, 88450 KOTA KINABALU, SABAH",
+   "poskod": "88450",
+   "bandar": "KOTA KINABALU"
   },
   {
    "klinik": "Klinik Dr Ajie",
    "doktor": "Dr. Ajie Prasastie",
    "negeri": "Sabah",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Sabah Kota Kinabalu, Sabah",
    "doktor": "Dr. Ruhaizad Daud",
    "negeri": "Sabah",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "alamat": "8 JALAN PANTAI (TINGKAT 1)",
+   "poskod": "88000",
+   "bandar": "KOTA KINABALU"
   },
   {
    "klinik": "Poliklinik Tmc Sdn Bhd",
    "doktor": "Dr. Mohamad Faisal bin Bakar",
    "negeri": "Sabah",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "alamat": "LOT 5 & 6 (GROUND FLOOR), JUTA COMMERCIAL CENTRE, JALAN SODOMON",
+   "poskod": "89000",
+   "bandar": "KENINGAU"
   },
   {
    "klinik": "U.n.i Klinik Kota Kinabalu",
    "doktor": "Dr. Ikmaluddin bin Mohd Yusup",
    "negeri": "Sabah",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "alamat": "LOT NO.10 (DBKK NO.K-0-2) GROUND FLOOR, BLOCK K KK INANAM TAIPAN",
+   "poskod": "88450",
+   "bandar": "KOTA KINABALU"
   },
   {
    "klinik": "U.n.i Klinik Miri",
    "doktor": "Dr. Abdul Hakim bin Norgi",
    "negeri": "Sarawak",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Greenland Clinic",
@@ -393,28 +521,35 @@
    "negeri": "Selangor",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "jawatan": "Penolong Setiausaha"
+   "jawatan": "Penolong Setiausaha",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Amani, Semenyih",
    "doktor": "Dr. Md Azhari Md Zhahir",
    "negeri": "Selangor",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Careclinics Bandar Baru Bangi",
    "doktor": "Dr. Mohamad Afif Fauzan bin Embong",
    "negeri": "Selangor",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "alamat": "B-G-03 & C-G-3A, JALAN GERBANG WAWASAN 1, BANGI GATEWAY, SEKSYEN 15",
+   "poskod": "43650",
+   "bandar": "BANDAR BARU BANGI"
   },
   {
    "klinik": "Klinik Daddy Selayang",
    "doktor": "Dr. Muhammad Irsyad bin Mohamed Noor",
    "negeri": "Selangor",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Dr Hasbi Puchong",
@@ -422,14 +557,19 @@
    "negeri": "Selangor",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "jawatan": "Ahli Jawatankuasa"
+   "jawatan": "Ahli Jawatankuasa",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Golden, Taman Sri Gombak",
    "doktor": "Dr. Munawwarah binti Mohd Isamudin",
    "negeri": "Selangor",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "alamat": "NO.23, JALAN SG 8/7 TAMAN SRI GOMBAK",
+   "poskod": "68100",
+   "bandar": "BATU CAVES"
   },
   {
    "klinik": "Klinik Kaseh Ampang",
@@ -437,28 +577,38 @@
    "negeri": "Selangor",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "jawatan": "Timbalan Presiden"
+   "jawatan": "Timbalan Presiden",
+   "status_alamat": "yakin",
+   "alamat": "NO. 13, AVANUE 3 AVANUE AMPANG",
+   "poskod": "68000",
+   "bandar": "AMPANG"
   },
   {
    "klinik": "Klinik Medi Pesona",
    "doktor": "Dr. Mohd Nasarudin bin Che Fa",
    "negeri": "Selangor",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Noorhajar",
    "doktor": "Dr. Fauzan hj omar",
    "negeri": "Selangor",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Ros dan Rakan-Rakan, Sepang",
    "doktor": "Dr. Rosmawati binti Mohamed",
    "negeri": "Selangor",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "alamat": "NO. 25, JALAN DAHLIA 2/2TAMAN DAHLIA BANDA R BARU SALAK TINGGI",
+   "poskod": "43900",
+   "bandar": "SEPANG"
   },
   {
    "klinik": "Klinik Safamedic Hulu Langat",
@@ -466,14 +616,24 @@
    "negeri": "Selangor",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "jawatan": "Ahli Jawatankuasa"
+   "jawatan": "Ahli Jawatankuasa",
+   "status_alamat": "tiada",
+   "alamat": "NO. 18 (GF), JALAN LAGENDA SURIA 3, TAMAN LAGENDA SURIA, 43100 HULU LANGAT, SELANGOR",
+   "poskod": "43100",
+   "bandar": "HULU LANGAT",
+   "alamat_ahli": true,
+   "dikemas": "2026-12-08"
   },
   {
    "klinik": "Klinik Salam Kajang Utama",
    "doktor": "Dr. Ahmad Fickrey bin Abd Wahab",
    "negeri": "Selangor",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "alamat": "NO. 2 LORONG SG. KERAMAT 19 TAMAN KLANG UTAMA",
+   "poskod": "42100",
+   "bandar": "KLANG"
   },
   {
    "klinik": "Klinik Sejahtera Jinjang Utara",
@@ -482,7 +642,8 @@
    "kawasan": "",
    "jenis": "Klinik swasta",
    "jawatan": "Bendahari Kehormat",
-   "instructor": true
+   "instructor": true,
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Sejahtera Rawang",
@@ -491,35 +652,43 @@
    "kawasan": "",
    "jenis": "Klinik swasta",
    "jawatan": "Presiden",
-   "instructor": true
+   "instructor": true,
+   "status_alamat": "yakin",
+   "alamat": "26 JALAN MAXWELL",
+   "poskod": "48000",
+   "bandar": "RAWANG"
   },
   {
    "klinik": "Klinik tuah shah alam",
    "doktor": "Dr. Ali Husaini bin Adzmi",
    "negeri": "Selangor",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Utama 24 Jam Seksyen 7 Bangi",
    "doktor": "Dr. Mohammad Afiq Mohd Puzi",
    "negeri": "Selangor",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Poliklinik & Surgeri DR Halimah",
    "doktor": "Dr. Ahmad bin Sufian",
    "negeri": "Selangor",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Poliklinik Anis Subang Jaya",
    "doktor": "Dr. Mohd Anis bin Mohd Shariff",
    "negeri": "Selangor",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "We-Care Clinic Ampang",
@@ -528,84 +697,106 @@
    "kawasan": "",
    "jenis": "Klinik swasta",
    "jawatan": "Setiausaha Agung",
-   "instructor": true
+   "instructor": true,
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Work AT Brunei",
    "doktor": "Dr. Wan Bazli bin Wan Semani",
    "negeri": "Selangor",
    "kawasan": "",
-   "jenis": "Fasiliti lain"
+   "jenis": "Fasiliti lain",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Hospital Kemaman",
    "doktor": "Dr. Muhammad Taufiq Khalila bin Razali",
    "negeri": "Terengganu",
    "kawasan": "",
-   "jenis": "Hospital KKM"
+   "jenis": "Hospital KKM",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik ihsan",
    "doktor": "Dr. Azizul Hakim bin Zainurin",
    "negeri": "Terengganu",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Ikram Gong Badak",
    "doktor": "Dr. Shahmi Shakri bin Mohd Salleh",
    "negeri": "Terengganu",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Nurfa",
    "doktor": "Dr. Mohamad Razmi Ihsan bin Mohamed Razi",
    "negeri": "Terengganu",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "alamat": "LOT 9769, KAMPUNG BUKIT SALAK, KUALA BERANG",
+   "poskod": "21700",
+   "bandar": "KUALA BERANG"
   },
   {
    "klinik": "Klinik Perubatan Hijraa Batu Rakit",
    "doktor": "Dr. Muhammad Noor Hakimin bin Che Sulaiman",
    "negeri": "Terengganu",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Perubatan Hijraa Chendering",
    "doktor": "Dr. Mohammad Nazif Fahzlin bin Mohd Fahrughazi",
    "negeri": "Terengganu",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Klinik Perubatan Hijraa, Jerteh",
    "doktor": "Dr. Mohd Irfan Aqli bin Abdullah",
    "negeri": "Terengganu",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "alamat": "LOT 60175 & 60176, TINGKAT BAWAH, JLN GONG NERING, KG DARANG BUAYA",
+   "poskod": "22000",
+   "bandar": "JERTEH"
   },
   {
    "klinik": "Klinik Perubatan Hijraa, Jerteh, Terengganu",
    "doktor": "Dr. Muhamad Fathi bin Abdul Latif",
    "negeri": "Terengganu",
    "kawasan": "",
-   "jenis": "Klinik swasta"
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "alamat": "LOT 60175 & 60176, TINGKAT BAWAH, JLN GONG NERING, KG DARANG BUAYA",
+   "poskod": "22000",
+   "bandar": "JERTEH"
   },
   {
    "klinik": "KPJ Kluang Specialist Hospital",
    "doktor": "Dr. Mohd Syafwan bin Mohd Soffian",
    "negeri": "Terengganu",
    "kawasan": "",
-   "jenis": "Hospital swasta"
+   "jenis": "Hospital swasta",
+   "status_alamat": "tiada"
   },
   {
    "klinik": "Unit penjagaan luka hospital kemaman, jalan da' omar, 24000 Chukai Kemaman",
    "doktor": "Dr. Noriza binti Ab Ghani",
    "negeri": "Terengganu",
    "kawasan": "",
-   "jenis": "Hospital KKM"
+   "jenis": "Hospital KKM",
+   "status_alamat": "tiada"
   }
- ]
+ ],
+ "alamat_diisi": 33
 }
