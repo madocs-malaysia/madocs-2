@@ -107,12 +107,12 @@
    "negeri": "Johor",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "alamat": "NO. 1, JALAN UJIAN, TAMAN UJIAN",
-   "poskod": "81100",
-   "bandar": "JOHOR BAHRU",
-   "alamat_ahli": true,
-   "dikemas": "2026-12-08",
-   "status_alamat": "yakin"
+   "status_alamat": "yakin",
+   "sebab_alamat": "",
+   "nama_unik": false,
+   "alamat": "NO 39G, JALAN PERMAS 11, BANDAR BARU PERMAS JAYA",
+   "poskod": "81750",
+   "bandar": "MASAI"
   },
   {
    "klinik": "Poliklinik Bio-Sucinas, Johor Bahru",
