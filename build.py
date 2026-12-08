@@ -2686,8 +2686,13 @@ def bina_klinik():
     for k in senarai:
         carian = " ".join([k.get("klinik", ""), k.get("doktor", ""), k.get("negeri", ""),
                            k.get("kawasan", "")]).lower()
+        alamat_penuh = ", ".join(x for x in (
+            k.get("alamat", ""),
+            " ".join(y for y in (k.get("poskod", ""), k.get("bandar", "")) if y),
+            k.get("negeri", "")) if x)
+        baris_alamat = alamat_penuh or ", ".join(x for x in (k.get("kawasan", ""), k.get("negeri", "")) if x)
         peta = "https://www.google.com/maps/search/?api=1&query=" + \
-               urllib.parse.quote_plus("%s, %s" % (k.get("klinik", ""), k.get("negeri", "")))
+               urllib.parse.quote_plus(alamat_penuh or "%s, %s" % (k.get("klinik", ""), k.get("negeri", "")))
         kad.append(
             '<article class="klinik" data-negeri="%s" data-cari="%s">'
             '<h2>%s</h2>'
@@ -2698,7 +2703,7 @@ def bina_klinik():
             '</article>' % (
                 esc(k.get("negeri", "")), esc(carian), esc(k.get("klinik", "")),
                 esc(k.get("doktor", "")),
-                esc(", ".join(x for x in (k.get("kawasan", ""), k.get("negeri", "")) if x)),
+                esc(baris_alamat),
                 ('<div class="khidmat"><span>%s</span></div>' % esc(k["jenis"])) if k.get("jenis") else "",
                 esc(peta), esc("Cari di peta")))
 
