@@ -2694,7 +2694,12 @@ def bina_klinik():
 
     kad = []
     for k in senarai:
-        carian = " ".join([k.get("klinik", ""), k.get("doktor", ""), k.get("negeri", ""),
+        _cari_nama = k.get("doktor", "").lower()
+        if "datuk" in _cari_nama:
+            _cari_nama += " dato"          # ejaan popular 'Dato'
+        if "dato" in _cari_nama and "datuk" not in _cari_nama:
+            _cari_nama += " datuk"
+        carian = " ".join([k.get("klinik", ""), _cari_nama, k.get("negeri", ""),
                            k.get("kawasan", ""), k.get("alamat", ""), k.get("bandar", ""),
                            k.get("poskod", "")]).lower()
         # Alamat yang dihantar ahli sudah mengandungi poskod/bandar — elak ulangan.
