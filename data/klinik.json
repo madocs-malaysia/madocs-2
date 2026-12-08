@@ -633,11 +633,13 @@
    "negeri": "Selangor",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "alamat": "NO. 2 LORONG SG. KERAMAT 19 TAMAN KLANG UTAMA",
-   "poskod": "42100",
-   "bandar": "KLANG",
+   "alamat": "NO1&3, JALAN SEKSYEN 2/9, TAMAN KAJANG UTAMA, 43000 KAJANG, SELANGOR.",
+   "poskod": "43000",
+   "bandar": "KAJANG",
    "status_alamat": "yakin",
-   "nama_unik": false
+   "nama_unik": false,
+   "alamat_ahli": true,
+   "dikemas": "2026-12-08"
   },
   {
    "klinik": "Klinik Sejahtera Jinjang Utara",
