@@ -1,5 +1,5 @@
 {
- "bilangan": 133,
+ "bilangan": 131,
  "ahli": [
   {
    "nama": "Dr. Yogesen a/l Subramaniam",
@@ -197,11 +197,6 @@
    "kategori": ""
   },
   {
-   "nama": "Dr. Azizul Hakim bin Mahdi",
-   "negeri": "Negeri Sembilan",
-   "kategori": ""
-  },
-  {
    "nama": "Dr. Arif bin Mokhtar",
    "negeri": "Negeri Sembilan",
    "kategori": ""
@@ -378,11 +373,6 @@
   },
   {
    "nama": "Dr. Nur Rusydina binti Zulkefli",
-   "negeri": "Selangor",
-   "kategori": ""
-  },
-  {
-   "nama": "Dr. Klinik Rumi Prima Saujana",
    "negeri": "Selangor",
    "kategori": ""
   },
