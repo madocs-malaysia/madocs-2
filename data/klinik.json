@@ -19,14 +19,14 @@
    "negeri": "Johor",
    "kawasan": "Taman Pulai Hijauan",
    "jenis": "Klinik swasta",
-   "status_alamat": "tiada",
-   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
-   "nama_unik": false,
    "alamat": "71, JALAN ALIFF 6, BUSINESS BOULEVARD, TAMAN DAMANSARA ALIFF, 81200 JOHOR BAHRU, JOHOR.",
    "poskod": "81200",
    "bandar": "JOHOR BAHRU",
    "alamat_ahli": true,
-   "dikemas": "2026-12-08"
+   "dikemas": "2026-12-08",
+   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
+   "status_alamat": "tiada",
+   "nama_unik": false
   },
   {
    "klinik": "Klinik Adham (Cawangan Bandar Baru Uda)",
@@ -97,14 +97,13 @@
    "negeri": "Johor",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "yakin",
-   "sebab_alamat": "",
-   "nama_unik": false,
    "alamat": "7, JALAN BAYAN, TAMAN SEMBRONG BARAT, 83700 YONG PENG, JOHOR",
    "poskod": "83700",
    "bandar": "YONG PENG",
    "alamat_ahli": true,
-   "dikemas": "2026-12-09"
+   "dikemas": "2026-12-09",
+   "status_alamat": "yakin",
+   "nama_unik": false
   },
   {
    "klinik": "Klinik Nur Jannah",
@@ -210,17 +209,17 @@
    "nama_unik": true
   },
   {
-   "klinik": "Klinik Primee Gua Musang Sdn Bhd 7768 Taman Mesra",
+   "klinik": "Klinik Primee Gua Musang Sdn Bhd Taman Mesra",
    "doktor": "Dr. Azmuneer bin Muhammed Kifli",
    "negeri": "Kelantan",
    "kawasan": "",
    "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "sebab_alamat": "",
+   "nama_unik": true,
    "alamat": "LOT PT 198, GROUND FLOOR, S19/3541-F JALAN HAMZAH",
    "poskod": "15050",
-   "bandar": "KOTA BHARU",
-   "status_alamat": "yakin",
-   "nama_unik": true,
-   "sebab_alamat": ""
+   "bandar": "KOTA BHARU"
   },
   {
    "klinik": "Pejabat Timbalan Pengarah (infrastruktur&aset) Hospital Pakar Universiti Sains Malaysia",
@@ -545,13 +544,13 @@
    "negeri": "Pulau Pinang",
    "kawasan": "Jalan Aziz Ibrahim",
    "jenis": "Klinik swasta",
-   "jawatan": "Ahli Jawatankuasa",
-   "status_alamat": "yakin",
-   "sebab_alamat": "",
-   "nama_unik": true,
    "alamat": "41, JALAN AZIZ IBRAHIM SUNGAI NIBONG",
    "poskod": "11900",
-   "bandar": "BAYAN LEPAS"
+   "bandar": "BAYAN LEPAS",
+   "status_alamat": "yakin",
+   "nama_unik": true,
+   "jawatan": "Ahli Jawatankuasa",
+   "sebab_alamat": ""
   },
   {
    "klinik": "Klinik Rawatan Dr Mahmud Butterworth",
@@ -790,14 +789,14 @@
    "negeri": "Selangor",
    "kawasan": "Selangor",
    "jenis": "Klinik swasta",
-   "status_alamat": "tiada",
-   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
-   "nama_unik": false,
    "alamat": "36G JALAN PRIMA SAUJANA 1/1A, PRIMA SAUJANA, 43000 KAJANG, SELANGOR",
    "poskod": "43000",
    "bandar": "KAJANG",
    "alamat_ahli": true,
-   "dikemas": "2026-12-08"
+   "dikemas": "2026-12-08",
+   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
+   "status_alamat": "tiada",
+   "nama_unik": false
   },
   {
    "klinik": "Klinik Safamedic Hulu Langat",
@@ -1032,5 +1031,5 @@
    "nama_unik": true
   }
  ],
- "alamat_diisi": 37
+ "alamat_diisi": 39
 }
