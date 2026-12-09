@@ -1,7 +1,7 @@
 {
  "cara_edit": "DIJANA AUTOMATIK daripada daftar ahli (Google Sheet). Jangan sunting dengan tangan — kemas kini berlaku melalui sheet, kemudian jalankan scripts/sync-klinik.",
  "sumber": "Daftar ahli rasmi MADOCS (ahli aktif sahaja)",
- "jumlah": 86,
+ "jumlah": 88,
  "klinik": [
   {
    "klinik": "Kang Ming Family Clinic Sdn Bhd",
@@ -12,6 +12,21 @@
    "status_alamat": "tiada",
    "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
    "nama_unik": false
+  },
+  {
+   "klinik": "Klinik Adham",
+   "doktor": "Dr. Hafidz bin Hassan",
+   "negeri": "Johor",
+   "kawasan": "Taman Pulai Hijauan",
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada",
+   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
+   "nama_unik": false,
+   "alamat": "71, JALAN ALIFF 6, BUSINESS BOULEVARD, TAMAN DAMANSARA ALIFF, 81200 JOHOR BAHRU, JOHOR.",
+   "poskod": "81200",
+   "bandar": "JOHOR BAHRU",
+   "alamat_ahli": true,
+   "dikemas": "2026-12-08"
   },
   {
    "klinik": "Klinik Adham (Cawangan Bandar Baru Uda)",
@@ -25,20 +40,6 @@
    "status_alamat": "yakin",
    "nama_unik": false,
    "sebab_alamat": ""
-  },
-  {
-   "klinik": "Klinik Adham, 2 Jalan Paprika 5, Taman Pulai Hijauan",
-   "doktor": "Dr. Hafidz bin Hassan",
-   "negeri": "Johor",
-   "kawasan": "",
-   "jenis": "Klinik swasta",
-   "alamat": "71, JALAN ALIFF 6, BUSINESS BOULEVARD, TAMAN DAMANSARA ALIFF, 81200 JOHOR BAHRU, JOHOR.",
-   "poskod": "81200",
-   "bandar": "JOHOR BAHRU",
-   "alamat_ahli": true,
-   "dikemas": "2026-12-08",
-   "status_alamat": "yakin",
-   "nama_unik": false
   },
   {
    "klinik": "Klinik Afaf",
@@ -80,15 +81,30 @@
    "sebab_alamat": ""
   },
   {
-   "klinik": "Klinik Kurnia, Taman Orchard Heights, Batu Pahat",
+   "klinik": "Klinik Kurnia, Taman Orchard Heights",
    "doktor": "Dr. Mohd Andalas Putra bin Mohamed Ismail",
    "negeri": "Johor",
-   "kawasan": "",
+   "kawasan": "Batu Pahat",
    "jenis": "Klinik swasta",
    "jawatan": "Ahli Jawatankuasa",
    "status_alamat": "tiada",
    "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
    "nama_unik": false
+  },
+  {
+   "klinik": "Klinik Mutalib, Yong Peng, Johor",
+   "doktor": "Dr. Abd Mutalib bin Mohamed",
+   "negeri": "Johor",
+   "kawasan": "",
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "sebab_alamat": "",
+   "nama_unik": false,
+   "alamat": "7, JALAN BAYAN, TAMAN SEMBRONG BARAT, 83700 YONG PENG, JOHOR",
+   "poskod": "83700",
+   "bandar": "YONG PENG",
+   "alamat_ahli": true,
+   "dikemas": "2026-12-09"
   },
   {
    "klinik": "Klinik Nur Jannah",
@@ -380,10 +396,10 @@
    "nama_unik": true
   },
   {
-   "klinik": "K Clinic, Jalan Sri Hartamas",
+   "klinik": "K Clinic",
    "doktor": "Dr. Ahmad Hasif bin Mohd Nor Apandi",
    "negeri": "Negeri Sembilan",
-   "kawasan": "",
+   "kawasan": "Jalan Sri Hartamas",
    "jenis": "Klinik swasta",
    "status_alamat": "tiada",
    "sebab_alamat": "Poskod MOH 98700 ialah Sarawak, bukan Negeri Sembilan",
@@ -429,14 +445,13 @@
    "negeri": "Negeri Sembilan",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "yakin",
-   "sebab_alamat": "",
-   "nama_unik": false,
    "alamat": "NO 15-G, JALAN COCO DRIVE 2, TAMAN BANDAR SENAWANG, 70450 SEREMBAN, NEGERI SEMBILAN",
    "poskod": "70450",
    "bandar": "SEREMBAN",
    "alamat_ahli": true,
-   "dikemas": "2026-12-08"
+   "dikemas": "2026-12-08",
+   "status_alamat": "yakin",
+   "nama_unik": false
   },
   {
    "klinik": "Hospital Tengku Ampuan Afzan (Htaa)",
@@ -457,6 +472,16 @@
    "status_alamat": "tiada",
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
    "nama_unik": true
+  },
+  {
+   "klinik": "Klinik Perubatan Hijraa Kuantan",
+   "doktor": "Dr. Tauhid bin Tarmuin",
+   "negeri": "Pahang",
+   "kawasan": "",
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada",
+   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
+   "nama_unik": false
   },
   {
    "klinik": "Klinik Sulaiman Temerloh",
@@ -515,18 +540,18 @@
    "nama_unik": true
   },
   {
-   "klinik": "Klinik Brunei, Jalan Aziz Ibrahim",
+   "klinik": "Klinik Brunei",
    "doktor": "Dr. Cheng Wai Woo",
    "negeri": "Pulau Pinang",
-   "kawasan": "",
+   "kawasan": "Jalan Aziz Ibrahim",
    "jenis": "Klinik swasta",
+   "jawatan": "Ahli Jawatankuasa",
+   "status_alamat": "yakin",
+   "sebab_alamat": "",
+   "nama_unik": true,
    "alamat": "41, JALAN AZIZ IBRAHIM SUNGAI NIBONG",
    "poskod": "11900",
-   "bandar": "BAYAN LEPAS",
-   "status_alamat": "yakin",
-   "nama_unik": true,
-   "jawatan": "Ahli Jawatankuasa",
-   "sebab_alamat": ""
+   "bandar": "BAYAN LEPAS"
   },
   {
    "klinik": "Klinik Rawatan Dr Mahmud Butterworth",
@@ -760,13 +785,13 @@
    "sebab_alamat": ""
   },
   {
-   "klinik": "Klinik Rumi Prima Saujana, 36G Jalan Prima Saujana 1/1a, Prima Saujana, 43000 Kajang, Selangor",
+   "klinik": "Klinik Rumi Prima Saujana",
    "doktor": "Dr. Muhammad Ghazali bin Md Nor",
    "negeri": "Selangor",
-   "kawasan": "",
+   "kawasan": "Selangor",
    "jenis": "Klinik swasta",
-   "status_alamat": "yakin",
-   "sebab_alamat": "",
+   "status_alamat": "tiada",
+   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
    "nama_unik": false,
    "alamat": "36G JALAN PRIMA SAUJANA 1/1A, PRIMA SAUJANA, 43000 KAJANG, SELANGOR",
    "poskod": "43000",
@@ -997,15 +1022,15 @@
    "nama_unik": true
   },
   {
-   "klinik": "Unit penjagaan luka hospital kemaman, jalan da' omar, 24000 Chukai Kemaman",
+   "klinik": "Unit penjagaan luka hospital kemaman",
    "doktor": "Dr. Noriza binti Ab Ghani",
    "negeri": "Terengganu",
-   "kawasan": "",
+   "kawasan": "24000 Chukai Kemaman",
    "jenis": "Hospital KKM",
    "status_alamat": "tiada",
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
    "nama_unik": true
   }
  ],
- "alamat_diisi": 38
+ "alamat_diisi": 37
 }
