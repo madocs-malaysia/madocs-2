@@ -198,7 +198,7 @@
    "negeri": "Kedah",
    "kawasan": "",
    "jenis": "Hospital swasta",
-   "alamat": "PANTAI HOSPITAL LAGUNA MERBOK, NO 1, LORONG BLM 1/10, BANDAR LAGUNA MERBOK, SG PETANI",
+   "alamat": "NO 1, LORONG BLM 1/10, BANDAR LAGUNA MERBOK, 08000 SUNGAI PETANI, KEDAH",
    "poskod": "08000",
    "alamat_ahli": true,
    "dikemas": "2026-12-09",
@@ -206,7 +206,7 @@
    "status_alamat": "tiada",
    "nama_unik": true,
    "jawatan": "Ahli Jawatankuasa",
-   "bandar": ""
+   "bandar": "SUNGAI PETANI"
   },
   {
    "klinik": "Pantai Hospital Sungai Petani",
