@@ -1,32 +1,32 @@
 {
  "cara_edit": "PRD §11: angka hanya diterbitkan selepas disahkan jawatankuasa. 'disahkan': true bermaksud angka ini datang daripada daftar rasmi jawatankuasa. Sertakan 'setakat' (tarikh) supaya pengunjung tahu usia angka. Jangan letak angka yang belum disahkan, lebih baik sembunyi.",
  "disahkan": true,
- "setakat": "2026-10-29",
- "sumber": "Daftar keahlian MADOCS (dikemas kini 29 Oktober 2026)",
- "nota": "Angka daripada daftar keahlian terkini, diselaraskan dengan halaman Semak Keahlian.",
+ "setakat": "2026-12-09",
+ "sumber": "Daftar keahlian MADOCS (dikemas kini 9 Disember 2026)",
+ "nota": "Angka daripada daftar keahlian terkini, diselaraskan dengan halaman Semak Keahlian dan Direktori Klinik Ahli.",
  "pecahan": {
-  "ahli_seumur_hidup": 45,
-  "ahli_biasa": 170,
+  "ahli_seumur_hidup": 48,
+  "ahli_biasa": 168,
   "ahli_bersekutu": 2,
-  "jumlah": 217,
-  "aktif": 81,
-  "tidak_aktif": 136
+  "jumlah": 218,
+  "aktif": 91,
+  "tidak_aktif": 127
  },
  "items": [
   {
-   "nilai": "217",
+   "nilai": "218",
    "label": "Ahli Berdaftar",
-   "sub": "Setakat 29 Oktober 2026",
+   "sub": "Setakat 9 Disember 2026",
    "ikon": "users"
   },
   {
-   "nilai": "81",
+   "nilai": "91",
    "label": "Ahli Aktif",
    "sub": "Telah memperbaharui keahlian",
    "ikon": "badge-check"
   },
   {
-   "nilai": "45",
+   "nilai": "48",
    "label": "Ahli Seumur Hidup",
    "sub": "Daftar seumur hidup",
    "ikon": "award"
