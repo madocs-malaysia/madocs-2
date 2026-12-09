@@ -200,13 +200,13 @@
    "jenis": "Hospital swasta",
    "alamat": "NO 1, LORONG BLM 1/10, BANDAR LAGUNA MERBOK, 08000 SUNGAI PETANI, KEDAH",
    "poskod": "08000",
+   "bandar": "SUNGAI PETANI",
    "alamat_ahli": true,
    "dikemas": "2026-12-09",
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
    "status_alamat": "tiada",
    "nama_unik": true,
-   "jawatan": "Ahli Jawatankuasa",
-   "bandar": "SUNGAI PETANI"
+   "jawatan": "Ahli Jawatankuasa"
   },
   {
    "klinik": "Pantai Hospital Sungai Petani",
@@ -1064,7 +1064,12 @@
    "penasihat": true,
    "status_alamat": "tiada",
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
-   "nama_unik": true
+   "nama_unik": true,
+   "alamat": "JALAN DA' OMAR, 24000 CHUKAI, KEMAMAN, TERENGGANU",
+   "poskod": "24000",
+   "bandar": "CHUKAI",
+   "alamat_ahli": true,
+   "dikemas": "2026-12-09"
   },
   {
    "klinik": "Klinik ihsan",
@@ -1181,14 +1186,14 @@
    "negeri": "Terengganu",
    "kawasan": "24000 Chukai Kemaman",
    "jenis": "Hospital KKM",
-   "alamat": "UNIT PENJAGAAN LUKA HOSPITAL KEMAMAN, JALAN DA' OMAR, 24000 CHUKAI KEMAMAN",
+   "alamat": "JALAN DA' OMAR, 24000 CHUKAI, KEMAMAN, TERENGGANU",
    "poskod": "24000",
    "alamat_ahli": true,
    "dikemas": "2026-12-09",
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
    "status_alamat": "tiada",
    "nama_unik": true,
-   "bandar": ""
+   "bandar": "CHUKAI"
   }
  ],
  "alamat_diisi": 71
