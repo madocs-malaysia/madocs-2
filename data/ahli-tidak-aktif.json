@@ -1,5 +1,5 @@
 {
- "bilangan": 131,
+ "bilangan": 129,
  "ahli": [
   {
    "nama": "Dr. Yogesen a/l Subramaniam",
@@ -38,11 +38,6 @@
   },
   {
    "nama": "Dr. Nazrin Safuan bin Nawang",
-   "negeri": "Johor",
-   "kategori": ""
-  },
-  {
-   "nama": "Dr. Abd Mutalib bin Mohamed",
    "negeri": "Johor",
    "kategori": ""
   },
@@ -228,11 +223,6 @@
   },
   {
    "nama": "Dr. Ahmed bin Kamarulzaman",
-   "negeri": "Pahang",
-   "kategori": ""
-  },
-  {
-   "nama": "Dr. Tauhid bin Tarmuin",
    "negeri": "Pahang",
    "kategori": ""
   },
