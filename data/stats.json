@@ -3,7 +3,7 @@
  "disahkan": true,
  "setakat": "2026-12-09",
  "sumber": "Daftar keahlian MADOCS (dikemas kini 9 Disember 2026)",
- "nota": "Angka daripada daftar keahlian terkini, diselaraskan dengan halaman Semak Keahlian dan Direktori Klinik Ahli.",
+ "nota": "Angka dikira automatik setiap pagi daripada daftar keahlian, diselaraskan dengan halaman Semak Keahlian dan Direktori Klinik Ahli.",
  "pecahan": {
   "ahli_seumur_hidup": 48,
   "ahli_biasa": 168,
