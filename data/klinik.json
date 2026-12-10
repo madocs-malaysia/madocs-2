@@ -1,7 +1,7 @@
 {
  "cara_edit": "DIJANA AUTOMATIK daripada daftar ahli (Google Sheet). Jangan sunting dengan tangan — kemas kini berlaku melalui sheet, kemudian jalankan scripts/sync-klinik.",
  "sumber": "Daftar ahli rasmi MADOCS (ahli aktif sahaja)",
- "jumlah": 88,
+ "jumlah": 89,
  "klinik": [
   {
    "klinik": "Kang Ming Family Clinic Sdn Bhd",
@@ -17,21 +17,6 @@
    "status_alamat": "tiada",
    "nama_unik": false,
    "bandar": ""
-  },
-  {
-   "klinik": "Klinik Adham",
-   "doktor": "Dr. Hafidz bin Hassan",
-   "negeri": "Johor",
-   "kawasan": "Taman Pulai Hijauan",
-   "jenis": "Klinik swasta",
-   "alamat": "71, JALAN ALIFF 6, BUSINESS BOULEVARD, TAMAN DAMANSARA ALIFF, 81200 JOHOR BAHRU, JOHOR.",
-   "poskod": "81200",
-   "bandar": "JOHOR BAHRU",
-   "alamat_ahli": true,
-   "dikemas": "2026-12-10",
-   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
-   "status_alamat": "tiada",
-   "nama_unik": false
   },
   {
    "klinik": "Klinik Adham (Cawangan Bandar Baru Uda)",
@@ -137,6 +122,21 @@
    "status_alamat": "yakin",
    "nama_unik": false,
    "sebab_alamat": ""
+  },
+  {
+   "klinik": "Medica Clinic & Surgery 71",
+   "doktor": "Dr. Hafidz bin Hassan",
+   "negeri": "Johor",
+   "kawasan": "Johor.",
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada",
+   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
+   "nama_unik": false,
+   "alamat": "71, JALAN ALIFF 6, BUSINESS BOULEVARD, TAMAN DAMANSARA ALIFF, 81200 JOHOR BAHRU, JOHOR.",
+   "poskod": "81200",
+   "bandar": "JOHOR BAHRU",
+   "alamat_ahli": true,
+   "dikemas": "2026-12-10"
   },
   {
    "klinik": "Poliklinik Bio-Sucinas, Johor Bahru",
@@ -307,6 +307,21 @@
    "status_alamat": "tiada",
    "nama_unik": true,
    "bandar": ""
+  },
+  {
+   "klinik": "Klinik Pertama @ Wangsa Maju",
+   "doktor": "Dr. Mohd Hidayathullah bin Sikkandar Bacha",
+   "negeri": "Kuala Lumpur",
+   "kawasan": "",
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada",
+   "sebab_alamat": "Tiada padanan dalam senarai MOH",
+   "nama_unik": true,
+   "alamat": "KLINIK PERTAMA NO. 20, JALAN 1A/27A, SEKSYEN 1, WANGSA MAJU, 53300 KUALA LUMPUR.",
+   "poskod": "53300",
+   "bandar": "KUALA LUMPUR.",
+   "alamat_ahli": true,
+   "dikemas": "2026-12-10"
   },
   {
    "klinik": "Klinik Pusrawi Batu Muda",
@@ -1196,5 +1211,5 @@
    "nama_unik": true
   }
  ],
- "alamat_diisi": 72
+ "alamat_diisi": 71
 }
