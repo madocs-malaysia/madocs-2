@@ -2696,7 +2696,11 @@ def bina_klinik():
 
     kad = []
     for k in senarai:
-        _cari_nama = k.get("doktor", "").lower()
+        # Satu klinik boleh ada lebih daripada seorang doktor ahli — senaraikan semua.
+        _semua_dr = [str(x) for x in (k.get("doktor_semua") or [k.get("doktor", "")]) if str(x).strip()]
+        if not _semua_dr:
+            _semua_dr = [k.get("doktor", "")]
+        _cari_nama = " ".join(_semua_dr).lower()
         if "datuk" in _cari_nama:
             _cari_nama += " dato"          # ejaan popular 'Dato'
         if "dato" in _cari_nama and "datuk" not in _cari_nama:
@@ -2739,7 +2743,7 @@ def bina_klinik():
             '%s'
             '</article>' % (
                 esc(k.get("negeri", "")), esc(carian), esc(k.get("klinik", "").upper()),
-                esc(k.get("doktor", "")) + caps(k),
+                "<br>".join(esc(x) for x in _semua_dr) + caps(k),
                 esc(baris_alamat),
                 ('<div class="khidmat"><span>%s</span></div>' % esc(k["jenis"])) if k.get("jenis") else "",
                 _tindakan))
