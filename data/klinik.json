@@ -113,13 +113,14 @@
    "negeri": "Johor",
    "kawasan": "",
    "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "sebab_alamat": "",
+   "nama_unik": false,
    "alamat": "7, JALAN BAYAN, TAMAN SEMBRONG BARAT, 83700 YONG PENG, JOHOR",
    "poskod": "83700",
    "bandar": "YONG PENG",
    "alamat_ahli": true,
-   "dikemas": "2026-12-09",
-   "status_alamat": "yakin",
-   "nama_unik": false
+   "dikemas": "2026-12-09"
   },
   {
    "klinik": "Klinik Nur Jannah",
@@ -209,14 +210,14 @@
    "negeri": "Johor",
    "kawasan": "",
    "jenis": "Klinik swasta",
+   "status_alamat": "tiada",
+   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
+   "nama_unik": false,
    "alamat": "U.N.I KLINIK BAKRI, NO 1, JALAN PARIT BATU NAMPAK, BUKIT BAKRI, MUAR JOHOR",
    "poskod": "84200",
+   "bandar": "",
    "alamat_ahli": true,
-   "dikemas": "2026-12-09",
-   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
-   "status_alamat": "tiada",
-   "nama_unik": false,
-   "bandar": ""
+   "dikemas": "2026-12-09"
   },
   {
    "klinik": "Hawa Lavender Clinic Pinang Tunggal",
@@ -766,14 +767,14 @@
    "negeri": "Pulau Pinang",
    "kawasan": "",
    "jenis": "Hospital KKM",
+   "status_alamat": "tiada",
+   "sebab_alamat": "Tiada padanan dalam senarai MOH",
+   "nama_unik": true,
    "alamat": "HOSPITAL KEPALA BATAS, JALAN BERTAM 2, 13200 KEPALA BATAS, PULAU PINANG",
    "poskod": "13200",
+   "bandar": "",
    "alamat_ahli": true,
-   "dikemas": "2026-12-09",
-   "sebab_alamat": "Tiada padanan dalam senarai MOH",
-   "status_alamat": "tiada",
-   "nama_unik": true,
-   "bandar": ""
+   "dikemas": "2026-12-09"
   },
   {
    "klinik": "Klinik Brunei",
@@ -895,12 +896,12 @@
    "negeri": "Sabah",
    "kawasan": "",
    "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "sebab_alamat": "",
+   "nama_unik": true,
    "alamat": "8 JALAN PANTAI (TINGKAT 1)",
    "poskod": "88000",
-   "bandar": "KOTA KINABALU",
-   "status_alamat": "yakin",
-   "nama_unik": true,
-   "sebab_alamat": ""
+   "bandar": "KOTA KINABALU"
   },
   {
    "klinik": "Poliklinik Tmc Sdn Bhd",
@@ -1051,11 +1052,10 @@
    "alamat": "23, JALAN SG 8/7, TAMAN SRI GOMBAK, 68100 BATU CAVES, SELANGOR",
    "poskod": "68100",
    "bandar": "BATU CAVES",
-   "status_alamat": "yakin",
-   "nama_unik": false,
-   "sebab_alamat": "",
    "alamat_ahli": true,
-   "dikemas": "2026-12-09"
+   "dikemas": "2026-12-09",
+   "status_alamat": "yakin",
+   "nama_unik": false
   },
   {
    "klinik": "Klinik Kaseh Ampang",
@@ -1429,12 +1429,12 @@
    "negeri": "Terengganu",
    "kawasan": "",
    "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "sebab_alamat": "",
+   "nama_unik": false,
    "alamat": "LOT 60175 & 60176, TINGKAT BAWAH, JLN GONG NERING, KG DARANG BUAYA",
    "poskod": "22000",
-   "bandar": "JERTEH",
-   "status_alamat": "yakin",
-   "nama_unik": false,
-   "sebab_alamat": ""
+   "bandar": "JERTEH"
   },
   {
    "klinik": "KPJ Kluang Specialist Hospital",
@@ -1468,5 +1468,5 @@
    "nama_unik": true
   }
  ],
- "alamat_diisi": 72
+ "alamat_diisi": 70
 }
