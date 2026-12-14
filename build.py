@@ -2666,9 +2666,15 @@ def srcset_galeri(src: str) -> tuple:
     return _calon_srcset(src, "(max-width: 640px) 45vw, (max-width: 1024px) 31vw, 320px")
 
 
+# Nama bandar yang memang mengandungi nama negeri - jangan dipisahkan
+_BANDAR_NEGERI = ("kuala terengganu", "kuala lumpur", "melaka", "putrajaya", "labuan",
+                  "johor bahru", "alor setar", "kota bharu", "shah alam", "kuching",
+                  "kota kinabalu", "seremban", "ipoh", "kangar", "miri", "sandakan")
+
 _ALIAS_NEGERI = {
     "wilayah persekutuan kl": "Kuala Lumpur", "wp kl": "Kuala Lumpur", "w.p. kl": "Kuala Lumpur",
     "wilayah persekutuan": "Kuala Lumpur", "kl": "Kuala Lumpur", "k.l.": "Kuala Lumpur",
+    "wilayah persekutuan kuala lumpur": "Kuala Lumpur", "persekutuan kuala lumpur": "Kuala Lumpur",
     "wilayah persekutuan putrajaya": "Putrajaya", "wp putrajaya": "Putrajaya",
     "pulau pinang": "Pulau Pinang", "penang": "Pulau Pinang",
     "negeri sembilan": "Negeri Sembilan", "n. sembilan": "Negeri Sembilan",
@@ -2687,6 +2693,9 @@ def _kemas_alamat(alamat: str, negeri: str = "", bandar: str = "") -> str:
     seg = [s.strip(" .") for s in alamat.split(",") if s.strip(" .")]
     # Normalisasi singkatan negeri ("WILAYAH PERSEKUTUAN KL" -> "Kuala Lumpur")
     seg = [_ALIAS_NEGERI.get(s.lower(), s) for s in seg]
+    # KL/Putrajaya/Labuan tiada "daerah": buang segmen "WILAYAH PERSEKUTUAN"
+    seg = [s for s in seg if s.strip().lower() not in
+           ("wilayah persekutuan", "wp", "persekutuan", "wilayah persekutuan malaysia")]
     keluar = []
     for s in seg:
         if not keluar or keluar[-1].lower() != s.lower():
@@ -2694,6 +2703,8 @@ def _kemas_alamat(alamat: str, negeri: str = "", bandar: str = "") -> str:
     # Negeri yang terlekat pada nama bandar ("MUAR JOHOR") -> pisahkan, pindah ke hujung
     negeri_hujung = None
     for i, s in enumerate(keluar[:-1]):
+        if s.strip().lower() in _BANDAR_NEGERI:
+            continue
         for n in _SENARAI_NEGERI:
             if s.lower().endswith(" " + n.lower()) and len(s) > len(n) + 2:
                 keluar[i] = s[: -len(n)].strip(" ,")
@@ -2745,7 +2756,7 @@ def _kemas_alamat(alamat: str, negeri: str = "", bandar: str = "") -> str:
         break
     # Poskod tanpa nama bandar: "48000, SELANGOR" -> "48000 RAWANG, SELANGOR"
     if bandar:
-        b = bandar.upper()
+        b = bandar.strip(" .").upper()
         for i, s in enumerate(keluar):
             if not re.fullmatch(r"\d{5}", s):
                 continue
@@ -2765,8 +2776,21 @@ def _kemas_alamat(alamat: str, negeri: str = "", bandar: str = "") -> str:
             if keluar[-1].strip().lower() == n.lower() and keluar[-2].lower().endswith(n.lower()):
                 keluar = keluar[:-1]
                 break
+    # KL/Putrajaya/Labuan tiada daerah: "56000 CHERAS, KUALA LUMPUR"
+    # -> "CHERAS, 56000 KUALA LUMPUR"  (poskod berganding terus dgn KL/Putrajaya)
+    if negeri.strip().lower() in ("kuala lumpur", "putrajaya", "labuan"):
+        nama_negeri = negeri.strip().upper()
+        for i, s in enumerate(keluar):
+            m = re.match(r"^(\d{5})\s+(.+)$", s)
+            if m and m.group(2).strip().upper() != nama_negeri:
+                keluar[i:i + 1] = [m.group(2).strip(), m.group(1) + " " + nama_negeri]
+                break
+        if len(keluar) >= 2 and keluar[-1].strip().upper() == nama_negeri and \
+                keluar[-2].upper().endswith(nama_negeri):
+            keluar = keluar[:-1]
     # Segmen terakhir "SEMENYIH SELANGOR" -> "SEMENYIH", "SELANGOR"
-    if keluar:
+    _akhir_tanpa_poskod = re.sub(r"^\d{5}\s+", "", keluar[-1]).strip().lower() if keluar else ""
+    if keluar and _akhir_tanpa_poskod not in _BANDAR_NEGERI:
         for n in _SENARAI_NEGERI:
             s = keluar[-1]
             if s.lower().endswith(" " + n.lower()):
