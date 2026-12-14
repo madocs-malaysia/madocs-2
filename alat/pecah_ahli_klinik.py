@@ -30,7 +30,8 @@ def norm(s: str) -> str:
 
 def nama_paparan(nama: str) -> str:
     n = re.sub(r"\s+", " ", nama).strip()
-    n = n.replace(" A/L ", " a/l ").replace(" A/P ", " a/p ")
+    n = re.sub(r"\ba/l\b", "A/L", n, flags=re.I)
+    n = re.sub(r"\ba/p\b", "A/P", n, flags=re.I)
     n = re.sub(r"\bbin\b", "Bin", n)
     n = re.sub(r"\bbinti\b", "Binti", n)
     if not n.lower().startswith("dr"):
