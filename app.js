@@ -631,14 +631,23 @@
   var input = document.getElementById("cari-klinik");
   var kira = document.getElementById("kira-klinik");
   var kosong = document.getElementById("kosong-klinik");
-  var cip = [].slice.call(document.querySelectorAll("#chip-negeri .chip"));
-  var negeri = "";
+  var kotakSemua = [].slice.call(document.querySelectorAll("[data-tapis]"));
+  var setSemula = document.getElementById("tapis-semula");
+
+  function dipilih(jenisTapis) {
+    return kotakSemua.filter(function (c) {
+      return c.getAttribute("data-tapis") === jenisTapis && c.checked;
+    }).map(function (c) { return c.value; });
+  }
 
   function tapis() {
     var q = (input && input.value ? input.value : "").toLowerCase().trim();
+    var negeri = dipilih("negeri");
+    var jenis = dipilih("jenis");
     var n = 0;
     kad.forEach(function (k) {
-      var padan = (!negeri || k.getAttribute("data-negeri") === negeri) &&
+      var padan = (!negeri.length || negeri.indexOf(k.getAttribute("data-negeri")) !== -1) &&
+        (!jenis.length || jenis.indexOf(k.getAttribute("data-jenis")) !== -1) &&
         (!q || (k.getAttribute("data-cari") || "").indexOf(q) !== -1);
       k.hidden = !padan;
       if (padan) { n++; }
@@ -647,12 +656,20 @@
     if (kosong) { kosong.hidden = n !== 0; }
   }
 
+  // Mudah alih: kumpulan tapisan ditutup dahulu supaya bar sisi kekal padat
+  if (window.matchMedia && window.matchMedia("(max-width: 900px)").matches) {
+    [].slice.call(document.querySelectorAll(".tapis-blok")).forEach(function (d) {
+      d.open = false;
+    });
+  }
+
   if (input) { input.addEventListener("input", tapis); }
-  cip.forEach(function (c) {
-    c.addEventListener("click", function () {
-      negeri = c.getAttribute("data-negeri") || "";
-      cip.forEach(function (o) { o.setAttribute("aria-pressed", String(o === c)); });
+  kotakSemua.forEach(function (c) { c.addEventListener("change", tapis); });
+  if (setSemula) {
+    setSemula.addEventListener("click", function () {
+      kotakSemua.forEach(function (c) { c.checked = false; });
+      if (input) { input.value = ""; }
       tapis();
     });
-  });
+  }
 })();

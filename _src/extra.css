@@ -1911,6 +1911,31 @@ a.chip-peta:hover{background:#fdf3f5;border-color:#dfbcc4;text-decoration:none}
 .cap-tamat{background:#f0f0f0;color:#6b6b6b;border:1px solid #d8d8d8}
 .kad-tamat .tindakan .utama{background:#8a1430;color:#fff}
 
+/* Direktori klinik: tapis di bar sisi kiri */
+.klinik-layout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:26px;align-items:start}
+.klinik-tapis{position:sticky;top:96px;background:#fff;border:1px solid #eddfe2;border-radius:12px;
+  padding:14px 15px 16px}
+.tapis-cari input{width:100%;border:1px solid #e3d3d7;border-radius:8px;min-height:38px;
+  padding:0 12px;font-size:13.5px;color:#330911;background:#fdfbfb}
+.tapis-cari input:focus{outline:none;border-color:#8a0b22;box-shadow:0 0 0 3px #8a0b221a}
+.tapis-blok{border-top:1px solid #f1e6e8;margin-top:12px;padding-top:10px}
+.tapis-blok summary{cursor:pointer;font-size:12px;font-weight:800;letter-spacing:.08em;
+  text-transform:uppercase;color:#8a0b22;list-style:none;display:flex;justify-content:space-between;
+  align-items:center}
+.tapis-blok summary::-webkit-details-marker{display:none}
+.tapis-blok summary:after{content:"\2013";font-size:16px;color:#b08b92}
+.tapis-blok:not([open]) summary:after{content:"+"}
+.tapis-senarai{margin-top:9px;display:grid;gap:2px;max-height:230px;overflow:auto}
+.tapis-pilihan{display:flex;align-items:center;gap:8px;padding:5px 2px;font-size:12.5px;
+  color:#3d2a2e;cursor:pointer;border-radius:6px}
+.tapis-pilihan:hover{background:#faf4f5}
+.tapis-pilihan input{width:15px;height:15px;accent-color:#8a0b22;margin:0;flex:none}
+.tapis-set{width:100%;margin-top:14px;border:1px solid #d9bfc4;background:#fff;color:#6b0d20;
+  border-radius:8px;min-height:36px;font-size:12px;font-weight:800;letter-spacing:.05em;
+  text-transform:uppercase}
+.tapis-set:hover{background:#faf2f4}
+.klinik-hasil{min-width:0}
+
 /* Kad klinik: susunan berpusat - nama, lencana, pemisah, nama klinik, alamat, butang */
 .klinik{text-align:center}
 .klinik h2{font-size:20px;font-weight:700;color:#330911;line-height:1.25;letter-spacing:-.01em;margin:0}
@@ -1939,6 +1964,11 @@ a.chip-peta:hover{background:#fdf3f5;border-color:#dfbcc4;text-decoration:none}
 .mobile-nav a.mudah-cta{border:1.5px solid #8a0b22;border-radius:6px;margin:10px 0 4px;
   padding:13px 14px;text-align:center;color:#5c0818;font-weight:800}
 
+@media (max-width:900px){
+  .klinik-layout{grid-template-columns:1fr;gap:18px}
+  .klinik-tapis{position:static}
+  .tapis-senarai{max-height:180px}
+}
 @media (max-width:640px){
   .klinik h2{font-size:19px}
   .klinik .klinik-nama{font-size:15px}

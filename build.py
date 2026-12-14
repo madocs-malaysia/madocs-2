@@ -2729,8 +2729,15 @@ def bina_klinik():
         return
 
     negeri = sorted({k["negeri"] for k in senarai if k.get("negeri")})
-    chip = "".join('<button class="chip" type="button" data-negeri="%s" aria-pressed="false">%s</button>'
-                   % (esc(n), esc(n)) for n in negeri)
+    jenis_semua = [j for j in ("Klinik swasta", "Hospital swasta", "Hospital KKM",
+                               "Pejabat Kesihatan KKM", "Fasiliti lain")
+                   if any(k.get("jenis") == j for k in senarai)]
+    cb_negeri = "".join(
+        '<label class="tapis-pilihan"><input type="checkbox" data-tapis="negeri" value="%s">'
+        '<span>%s</span></label>' % (esc(n), esc(n)) for n in negeri)
+    cb_jenis = "".join(
+        '<label class="tapis-pilihan"><input type="checkbox" data-tapis="jenis" value="%s">'
+        '<span>%s</span></label>' % (esc(j), esc(j)) for j in jenis_semua)
 
     kad = []
     for k in senarai:
@@ -2810,14 +2817,14 @@ def bina_klinik():
             _tindakan = ('<div class="tindakan"><a class="utama" href="%s" target="_blank" '
                          'rel="noopener">%s</a></div>' % (peta, esc("Cari nama klinik di peta")))
         kad.append(
-            '<article class="klinik" data-negeri="%s" data-cari="%s">'
+            '<article class="klinik" data-negeri="%s" data-jenis="%s" data-cari="%s">'
             '<h2>%s</h2>%s'
             '<div class="klinik-pemisah"></div>'
             '<p class="klinik-nama">%s</p>'
             '<p class="alamat">%s</p>'
             '%s'
             '</article>' % (
-                esc(k.get("negeri", "")), esc(carian),
+                esc(k.get("negeri", "")), esc(k.get("jenis", "")), esc(carian),
                 "<br>".join(esc(x) for x in _semua_dr),           # nama doktor dahulu
                 caps(k),                                            # lencana di kanan nama
                 esc(k.get("klinik", "").upper()),                  # nama klinik sebagai baris kedua
@@ -2858,20 +2865,30 @@ def bina_klinik():
     isi = page_hero([("Utama", "/"), ("Klinik Ahli", None)], "Klinik Ahli MADOCS",
                     "Direktori klinik yang diuruskan oleh doktor yang menjadi ahli aktif MADOCS. Cari mengikut nama klinik, nama doktor atau negeri.") + f"""
 <section class="content-wrap">
-  <div class="shell">
-    <div class="cari-baris">
-      <input type="search" id="cari-klinik" placeholder="Cari nama klinik, doktor atau negeri…" aria-label="Cari klinik">
+  <div class="shell klinik-layout">
+    <aside class="klinik-tapis" aria-label="Tapis klinik">
+      <div class="tapis-cari">
+        <input type="search" id="cari-klinik" placeholder="Cari klinik atau doktor…" aria-label="Cari klinik">
+      </div>
+      <details class="tapis-blok" open>
+        <summary>Negeri</summary>
+        <div class="tapis-senarai">{cb_negeri}</div>
+      </details>
+      <details class="tapis-blok" open>
+        <summary>Jenis klinik</summary>
+        <div class="tapis-senarai">{cb_jenis}</div>
+      </details>
+      <button class="tapis-set" type="button" id="tapis-semula">Set semula</button>
+    </aside>
+    <div class="klinik-hasil">
+      <p class="hasil-kira"><span id="kira-klinik">{len(senarai)}</span> klinik dijumpai</p>
+      <div class="klinik-grid" id="senarai-klinik">
+        {"".join(kad)}
+      </div>
+      <p class="kosong-klinik" id="kosong-klinik" hidden>Tiada klinik sepadan. Cuba ejaan lain atau pilih tapisan lain.</p>
+      <p class="nota-kecil">Senarai ini hanya untuk ahli yang aktif. Ahli yang ingin mengemas kini alamat klinik boleh menggunakan bot @Madocs_Ahli_bot atau menghubungi urusetia MADOCS. MADOCS tidak mengendalikan klinik ini dan tidak menerima bayaran penyenaraian.</p>
+      {blok_tidak_aktif}
     </div>
-    <div class="chip-baris" id="chip-negeri">
-      <button class="chip" type="button" data-negeri="" aria-pressed="true">Semua</button>{chip}
-    </div>
-    <p class="hasil-kira"><span id="kira-klinik">{len(senarai)}</span> klinik dijumpai</p>
-    <div class="klinik-grid" id="senarai-klinik">
-      {"".join(kad)}
-    </div>
-    <p class="kosong-klinik" id="kosong-klinik" hidden>Tiada klinik sepadan. Cuba ejaan lain atau pilih negeri lain.</p>
-    <p class="nota-kecil">Senarai ini hanya untuk ahli yang aktif. Ahli yang ingin mengemas kini alamat klinik boleh menggunakan bot @Madocs_Ahli_bot atau menghubungi urusetia MADOCS. MADOCS tidak mengendalikan klinik ini dan tidak menerima bayaran penyenaraian.</p>
-    {blok_tidak_aktif}
   </div>
 </section>
 
