@@ -2722,17 +2722,26 @@ def _kemas_alamat(alamat: str, negeri: str = "") -> str:
     #   "…, MUAR, 84200 JOHOR"  -> "…, 84200 MUAR, JOHOR"
     _kata_jalan = ("jalan", "jln", "lorong", "lrg", "persiaran", "tingkat", "tkt", "blok",
                    "lot", "pt", "no", "aras", "ground", "floor", "bangunan", "menara")
+    def _nama_tempat(seg: str) -> bool:
+        """Segmen kelihatan seperti nama bandar/daerah (bukan jalan, bukan negeri)."""
+        if not seg or len(seg) < 3 or re.search(r"\d", seg):
+            return False
+        if any(k in seg.lower().split() for k in _kata_jalan):
+            return False
+        return not any(seg.strip().lower() == n.lower() for n in _SENARAI_NEGERI)
+
     for i, s in enumerate(keluar):
         if not re.fullmatch(r"\d{5}", s):
             continue
-        # kes A: poskod bersendirian, bandar di hadapannya
-        if i >= 1:
-            sebelum = keluar[i - 1]
-            ada_digit = bool(re.search(r"\d", sebelum))
-            kata_jalan = any(k in sebelum.lower().split() for k in _kata_jalan)
-            if not ada_digit and not kata_jalan and len(sebelum) > 2:
-                keluar[i - 1] = s + " " + sebelum
-                del keluar[i]
+        # Poskod berganding dengan BANDAR. Utamakan bandar selepas poskod
+        # ("43500, SEMENYIH" -> "43500 SEMENYIH"), kemudian bandar sebelumnya
+        # ("MUAR, 84200" -> "84200 MUAR").
+        if i + 1 < len(keluar) and _nama_tempat(keluar[i + 1]):
+            keluar[i] = s + " " + keluar[i + 1]
+            del keluar[i + 1]
+        elif i >= 1 and _nama_tempat(keluar[i - 1]):
+            keluar[i - 1] = s + " " + keluar[i - 1]
+            del keluar[i]
         break
     # "…, 81100, JOHOR" -> "…, 81100 JOHOR"
     if len(keluar) >= 2 and re.fullmatch(r"\d{5}", keluar[-2]) and \
@@ -2743,6 +2752,15 @@ def _kemas_alamat(alamat: str, negeri: str = "") -> str:
         for n in _SENARAI_NEGERI:
             if keluar[-1].strip().lower() == n.lower() and keluar[-2].lower().endswith(n.lower()):
                 keluar = keluar[:-1]
+                break
+    # Segmen terakhir "SEMENYIH SELANGOR" -> "SEMENYIH", "SELANGOR"
+    if keluar:
+        for n in _SENARAI_NEGERI:
+            s = keluar[-1]
+            if s.lower().endswith(" " + n.lower()):
+                depan = s[: -len(n)].strip(" ,")
+                if depan and not re.fullmatch(r"\d{5}", depan):
+                    keluar = keluar[:-1] + [depan, n]
                 break
     # Huruf besar seragam (majoriti alamat sedia ada dalam huruf besar)
     return ", ".join(keluar).upper()
