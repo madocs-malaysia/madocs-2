@@ -2728,6 +2728,10 @@ def bina_klinik():
         kurang("data/klinik.json kosong — jalankan scripts/sync-klinik.py")
         return
 
+    # Susunan: negeri, kemudian nama klinik (A–Z)
+    senarai = sorted(senarai, key=lambda k: (
+        (k.get("negeri") or "").lower().replace("wilayah persekutuan ", ""),
+        (k.get("klinik") or "").lower()))
     negeri = sorted({k["negeri"] for k in senarai if k.get("negeri")})
     jenis_semua = [j for j in ("Klinik swasta", "Hospital swasta", "Hospital KKM",
                                "Pejabat Kesihatan KKM", "Fasiliti lain")
