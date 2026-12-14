@@ -31,8 +31,8 @@ def norm(s: str) -> str:
 def nama_paparan(nama: str) -> str:
     n = re.sub(r"\s+", " ", nama).strip()
     n = n.replace(" A/L ", " a/l ").replace(" A/P ", " a/p ")
-    n = re.sub(r"\bBin\b", "bin", n)
-    n = re.sub(r"\bBinti\b", "binti", n)
+    n = re.sub(r"\bbin\b", "Bin", n)
+    n = re.sub(r"\bbinti\b", "Binti", n)
     if not n.lower().startswith("dr"):
         n = "Dr. " + n
     return n
@@ -56,7 +56,10 @@ ASAL = Path("/home/ubuntu/madocs-admin/klinik-asal.json")
 lama = json.loads((ASAL if ASAL.exists() else LAMA).read_text(encoding="utf-8"))
 lama_list = lama["klinik"]
 ahli = json.loads(RASMI.read_text(encoding="utf-8"))
-aktif = [a for a in ahli if a["status"].lower().startswith("active")]
+# Kes khas: penasihat utama kekal disenaraikan walaupun status "Inactive"
+PAKSA_AKTIF = {"KDN1"}          # Dr (Mr) Mohd Tarmizi Bin Md Nor
+aktif = [a for a in ahli
+         if a["status"].lower().startswith("active") or a["no_ahli"].upper() in PAKSA_AKTIF]
 
 # peta nama doktor -> entri klinik lama
 peta, peta_norm = {}, {}

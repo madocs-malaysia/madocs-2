@@ -1,7 +1,7 @@
 {
  "cara_edit": "DIJANA AUTOMATIK daripada daftar ahli (Google Sheet). Jangan sunting dengan tangan — kemas kini berlaku melalui sheet, kemudian jalankan scripts/sync-klinik.",
  "sumber": "Daftar ahli rasmi MADOCS (ahli aktif sahaja)",
- "jumlah": 93,
+ "jumlah": 94,
  "klinik": [
   {
    "id": "K01",
@@ -367,6 +367,27 @@
   },
   {
    "id": "K19",
+   "doktor": "Dr (Mr) Mohd Tarmizi Bin Md Nor",
+   "doktor_semua": [
+    "Dr (Mr) Mohd Tarmizi Bin Md Nor"
+   ],
+   "no_ahli": "KDN1",
+   "klinik": "Hospital Raja Perempuan Zainab II",
+   "negeri": "Kelantan",
+   "jenis": "Hospital Kerajaan",
+   "alamat": "Jalan Hospital",
+   "poskod": "15200",
+   "bandar": "Kota Bharu",
+   "daerah": "Kota Bharu",
+   "kawasan": "",
+   "alamat_ahli": true,
+   "status_alamat": "yakin",
+   "nama_unik": true,
+   "dikemas": "2026-12-15",
+   "penasihat": true
+  },
+  {
+   "id": "K20",
    "doktor": "Dr. Anees Binti Abdul Hamid",
    "doktor_semua": [
     "Dr. Anees Binti Abdul Hamid"
@@ -386,7 +407,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K20",
+   "id": "K21",
    "doktor": "Dr. Azmuneer Bin Muhammed Kifli",
    "doktor_semua": [
     "Dr. Azmuneer Bin Muhammed Kifli"
@@ -406,7 +427,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K21",
+   "id": "K22",
    "doktor": "Dr. Afif Bin Mohd Ridzwan",
    "doktor_semua": [
     "Dr. Afif Bin Mohd Ridzwan"
@@ -427,7 +448,7 @@
    "jawatan": "Ahli Jawatankuasa"
   },
   {
-   "id": "K22",
+   "id": "K23",
    "doktor": "Dr. Yeow Wei Bin",
    "doktor_semua": [
     "Dr. Yeow Wei Bin"
@@ -447,7 +468,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K23",
+   "id": "K24",
    "doktor": "Dr. Ahmad Hasif Bin Mohd Nor Apandi",
    "doktor_semua": [
     "Dr. Ahmad Hasif Bin Mohd Nor Apandi"
@@ -467,7 +488,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K24",
+   "id": "K25",
    "doktor": "Dr. Tee Lian Choon",
    "doktor_semua": [
     "Dr. Tee Lian Choon"
@@ -487,7 +508,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K25",
+   "id": "K26",
    "doktor": "Dr. Syed Muhammad Syamim Bin Syed Abdul Aziz",
    "doktor_semua": [
     "Dr. Syed Muhammad Syamim Bin Syed Abdul Aziz"
@@ -507,7 +528,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K26",
+   "id": "K27",
    "doktor": "Dr. Kamaliah Haron",
    "doktor_semua": [
     "Dr. Kamaliah Haron"
@@ -527,7 +548,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K27",
+   "id": "K28",
    "doktor": "Dr. Mohd Hidayathullah Bin Sikkandar Bacha",
    "doktor_semua": [
     "Dr. Mohd Hidayathullah Bin Sikkandar Bacha"
@@ -547,7 +568,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K28",
+   "id": "K29",
    "doktor": "Dr. Luqmanul Hakim Bin Baharuddin",
    "doktor_semua": [
     "Dr. Luqmanul Hakim Bin Baharuddin"
@@ -567,7 +588,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K29",
+   "id": "K30",
    "doktor": "Dr. Azfar Hakim Bin Abdol Rashid",
    "doktor_semua": [
     "Dr. Azfar Hakim Bin Abdol Rashid"
@@ -589,7 +610,7 @@
    "instructor": true
   },
   {
-   "id": "K30",
+   "id": "K31",
    "doktor": "Dr. Naveenkumar Thanggaya",
    "doktor_semua": [
     "Dr. Naveenkumar Thanggaya"
@@ -609,7 +630,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K31",
+   "id": "K32",
    "doktor": "Dr. Muhammad Nadzri Bin Husain",
    "doktor_semua": [
     "Dr. Muhammad Nadzri Bin Husain"
@@ -629,7 +650,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K32",
+   "id": "K33",
    "doktor": "Dr. Mohd Shafiz Bin Mohd Zaini",
    "doktor_semua": [
     "Dr. Mohd Shafiz Bin Mohd Zaini"
@@ -651,7 +672,7 @@
    "instructor": true
   },
   {
-   "id": "K33",
+   "id": "K34",
    "doktor": "Dr. Nabil Asyran Bin Md Nor",
    "doktor_semua": [
     "Dr. Nabil Asyran Bin Md Nor"
@@ -671,7 +692,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K34",
+   "id": "K35",
    "doktor": "Dr. Ong Li Wen",
    "doktor_semua": [
     "Dr. Ong Li Wen"
@@ -691,7 +712,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K35",
+   "id": "K36",
    "doktor": "Dr. Rosziman Bin M Ali",
    "doktor_semua": [
     "Dr. Rosziman Bin M Ali"
@@ -711,7 +732,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K36",
+   "id": "K37",
    "doktor": "Dr. Ahmad b Abdul Wahid",
    "doktor_semua": [
     "Dr. Ahmad b Abdul Wahid"
@@ -731,7 +752,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K37",
+   "id": "K38",
    "doktor": "Dr. Mohamad Saiful Bin Mohd. Said",
    "doktor_semua": [
     "Dr. Mohamad Saiful Bin Mohd. Said"
@@ -752,7 +773,7 @@
    "jawatan": "Ahli Jawatankuasa"
   },
   {
-   "id": "K38",
+   "id": "K39",
    "doktor": "Dr. Othman Bin Suleiman",
    "doktor_semua": [
     "Dr. Othman Bin Suleiman"
@@ -772,7 +793,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K39",
+   "id": "K40",
    "doktor": "Dr. Azizul Hakim Bin Mahdi",
    "doktor_semua": [
     "Dr. Azizul Hakim Bin Mahdi"
@@ -792,7 +813,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K40",
+   "id": "K41",
    "doktor": "Dr. Mohamad Aizuddin Ahmad",
    "doktor_semua": [
     "Dr. Mohamad Aizuddin Ahmad"
@@ -812,7 +833,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K41",
+   "id": "K42",
    "doktor": "Dr. Che Ahmad Muttaqin Bin Che Salim",
    "doktor_semua": [
     "Dr. Che Ahmad Muttaqin Bin Che Salim"
@@ -832,7 +853,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K42",
+   "id": "K43",
    "doktor": "Dr. Syahir Bin Johari",
    "doktor_semua": [
     "Dr. Syahir Bin Johari"
@@ -852,7 +873,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K43",
+   "id": "K44",
    "doktor": "Dr. Ahmed Bin Kamarulzaman",
    "doktor_semua": [
     "Dr. Ahmed Bin Kamarulzaman"
@@ -872,7 +893,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K44",
+   "id": "K45",
    "doktor": "Dr. Tauhid Bin Tarmuin",
    "doktor_semua": [
     "Dr. Tauhid Bin Tarmuin"
@@ -892,7 +913,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K45",
+   "id": "K46",
    "doktor": "Dr. Mohammad Shahrawi Bin Hamzah",
    "doktor_semua": [
     "Dr. Mohammad Shahrawi Bin Hamzah"
@@ -912,7 +933,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K46",
+   "id": "K47",
    "doktor": "Dr. Syed Badaruddin Bin Syed Ali",
    "doktor_semua": [
     "Dr. Syed Badaruddin Bin Syed Ali"
@@ -932,7 +953,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K47",
+   "id": "K48",
    "doktor": "Dr. Tangaraju Warataraju",
    "doktor_semua": [
     "Dr. Tangaraju Warataraju"
@@ -952,7 +973,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K48",
+   "id": "K49",
    "doktor": "Dr. Rohemi Bin Abu Bakar",
    "doktor_semua": [
     "Dr. Rohemi Bin Abu Bakar"
@@ -972,7 +993,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K49",
+   "id": "K50",
    "doktor": "Dr. Tinny Binti Bindamin",
    "doktor_semua": [
     "Dr. Tinny Binti Bindamin"
@@ -992,7 +1013,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K50",
+   "id": "K51",
    "doktor": "Dr. Mohd Zul Akmal Bin Md Zubir",
    "doktor_semua": [
     "Dr. Mohd Zul Akmal Bin Md Zubir"
@@ -1012,7 +1033,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K51",
+   "id": "K52",
    "doktor": "Dr. Suaran Singh a/l Gurcharan Singh",
    "doktor_semua": [
     "Dr. Suaran Singh a/l Gurcharan Singh"
@@ -1032,7 +1053,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K52",
+   "id": "K53",
    "doktor": "Dr. Cheng Wai Woo",
    "doktor_semua": [
     "Dr. Cheng Wai Woo"
@@ -1053,7 +1074,7 @@
    "jawatan": "Ahli Jawatankuasa"
   },
   {
-   "id": "K53",
+   "id": "K54",
    "doktor": "Dr. Salek Munhar Bin Abd Latif",
    "doktor_semua": [
     "Dr. Salek Munhar Bin Abd Latif"
@@ -1073,7 +1094,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K54",
+   "id": "K55",
    "doktor": "Dr. Shah Reza Bin Khelikuzaman",
    "doktor_semua": [
     "Dr. Shah Reza Bin Khelikuzaman"
@@ -1093,7 +1114,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K55",
+   "id": "K56",
    "doktor": "Dr. Anwar Azhari Bin Abdul Karim",
    "doktor_semua": [
     "Dr. Anwar Azhari Bin Abdul Karim"
@@ -1113,7 +1134,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K56",
+   "id": "K57",
    "doktor": "Dr. Ryan A Gilbert",
    "doktor_semua": [
     "Dr. Ryan A Gilbert"
@@ -1133,7 +1154,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K57",
+   "id": "K58",
    "doktor": "Dr. Ajie Prasastie",
    "doktor_semua": [
     "Dr. Ajie Prasastie"
@@ -1153,7 +1174,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K58",
+   "id": "K59",
    "doktor": "Dr. Ruhaizad Daud",
    "doktor_semua": [
     "Dr. Ruhaizad Daud"
@@ -1173,7 +1194,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K59",
+   "id": "K60",
    "doktor": "Dr. Mohamad Faisal Bin Bakar",
    "doktor_semua": [
     "Dr. Mohamad Faisal Bin Bakar"
@@ -1193,7 +1214,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K60",
+   "id": "K61",
    "doktor": "Dr. Ikmaluddin Bin Mohd Yusup",
    "doktor_semua": [
     "Dr. Ikmaluddin Bin Mohd Yusup"
@@ -1213,7 +1234,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K61",
+   "id": "K62",
    "doktor": "Dr. Abdul Hakim Bin Norgi",
    "doktor_semua": [
     "Dr. Abdul Hakim Bin Norgi"
@@ -1233,7 +1254,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K62",
+   "id": "K63",
    "doktor": "Dr. Mohamad Afif Fauzan Bin Embong",
    "doktor_semua": [
     "Dr. Mohamad Afif Fauzan Bin Embong"
@@ -1253,7 +1274,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K63",
+   "id": "K64",
    "doktor": "Dr. Md Azhari Md Zhahir",
    "doktor_semua": [
     "Dr. Md Azhari Md Zhahir"
@@ -1273,7 +1294,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K64",
+   "id": "K65",
    "doktor": "Dr. Muhammad Irsyad Bin Mohamed Noor",
    "doktor_semua": [
     "Dr. Muhammad Irsyad Bin Mohamed Noor"
@@ -1293,7 +1314,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K65",
+   "id": "K66",
    "doktor": "Datuk Dr. Hj. Hasbi Bin Harun",
    "doktor_semua": [
     "Datuk Dr. Hj. Hasbi Bin Harun"
@@ -1315,7 +1336,7 @@
    "instructor": true
   },
   {
-   "id": "K66",
+   "id": "K67",
    "doktor": "Dr. Muhammad Syazwan Shah Bin Mohd Shihabuddin",
    "doktor_semua": [
     "Dr. Muhammad Syazwan Shah Bin Mohd Shihabuddin"
@@ -1335,7 +1356,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K67",
+   "id": "K68",
    "doktor": "Dr. Munawwarah Binti Mohd Isamudin",
    "doktor_semua": [
     "Dr. Munawwarah Binti Mohd Isamudin"
@@ -1355,7 +1376,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K68",
+   "id": "K69",
    "doktor": "Dr. Wan Noorasmara Bin Mohd Noor",
    "doktor_semua": [
     "Dr. Wan Noorasmara Bin Mohd Noor"
@@ -1376,7 +1397,7 @@
    "jawatan": "Penolong Setiausaha"
   },
   {
-   "id": "K69",
+   "id": "K70",
    "doktor": "Dr. Norzaidi Bin Zakaria",
    "doktor_semua": [
     "Dr. Norzaidi Bin Zakaria"
@@ -1397,7 +1418,7 @@
    "jawatan": "Timbalan Presiden"
   },
   {
-   "id": "K70",
+   "id": "K71",
    "doktor": "Dr. Mohd Nasarudin Bin Che Fa",
    "doktor_semua": [
     "Dr. Mohd Nasarudin Bin Che Fa"
@@ -1417,7 +1438,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K71",
+   "id": "K72",
    "doktor": "Dr. Fauzan hj omar",
    "doktor_semua": [
     "Dr. Fauzan hj omar"
@@ -1437,7 +1458,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K72",
+   "id": "K73",
    "doktor": "Dr. Rosmawati Binti Mohamed",
    "doktor_semua": [
     "Dr. Rosmawati Binti Mohamed"
@@ -1457,7 +1478,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K73",
+   "id": "K74",
    "doktor": "Dr. Muhammad Ghazali Bin Md Nor",
    "doktor_semua": [
     "Dr. Muhammad Ghazali Bin Md Nor"
@@ -1477,7 +1498,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K74",
+   "id": "K75",
    "doktor": "Mej (Dr) Muhammad Suhail Bin Satri (B)",
    "doktor_semua": [
     "Mej (Dr) Muhammad Suhail Bin Satri (B)"
@@ -1498,7 +1519,7 @@
    "jawatan": "Ahli Jawatankuasa"
   },
   {
-   "id": "K75",
+   "id": "K76",
    "doktor": "Dr. Ahmad Fickrey Bin Abd Wahab",
    "doktor_semua": [
     "Dr. Ahmad Fickrey Bin Abd Wahab"
@@ -1518,7 +1539,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K76",
+   "id": "K77",
    "doktor": "Dr. Abdol Rashid Bin Masrom",
    "doktor_semua": [
     "Dr. Abdol Rashid Bin Masrom"
@@ -1540,7 +1561,7 @@
    "instructor": true
   },
   {
-   "id": "K77",
+   "id": "K78",
    "doktor": "Dr. Ali Husaini Bin Adzmi",
    "doktor_semua": [
     "Dr. Ali Husaini Bin Adzmi"
@@ -1560,7 +1581,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K78",
+   "id": "K79",
    "doktor": "Dr. Mohammad Afiq Mohd Puzi",
    "doktor_semua": [
     "Dr. Mohammad Afiq Mohd Puzi"
@@ -1580,7 +1601,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K79",
+   "id": "K80",
    "doktor": "Dr (Mr) Shalizan Bin Torman",
    "doktor_semua": [
     "Dr (Mr) Shalizan Bin Torman"
@@ -1602,7 +1623,7 @@
    "instructor": true
   },
   {
-   "id": "K80",
+   "id": "K81",
    "doktor": "Dr. Ahmad Bin Sufian",
    "doktor_semua": [
     "Dr. Ahmad Bin Sufian"
@@ -1622,7 +1643,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K81",
+   "id": "K82",
    "doktor": "Dr. Mohd Anis Bin Mohd Shariff",
    "doktor_semua": [
     "Dr. Mohd Anis Bin Mohd Shariff"
@@ -1642,7 +1663,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K82",
+   "id": "K83",
    "doktor": "Dr. Chen Tai Ho",
    "doktor_semua": [
     "Dr. Chen Tai Ho"
@@ -1662,7 +1683,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K83",
+   "id": "K84",
    "doktor": "Dr (Mr) Muhammad Taufiq Khalila Bin Razali",
    "doktor_semua": [
     "Dr (Mr) Muhammad Taufiq Khalila Bin Razali"
@@ -1683,7 +1704,7 @@
    "penasihat": true
   },
   {
-   "id": "K84",
+   "id": "K85",
    "doktor": "Dr. Azizul Hakim Bin Zainurin",
    "doktor_semua": [
     "Dr. Azizul Hakim Bin Zainurin"
@@ -1703,7 +1724,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K85",
+   "id": "K86",
    "doktor": "Dr. Shahmi Shakri Bin Mohd Salleh",
    "doktor_semua": [
     "Dr. Shahmi Shakri Bin Mohd Salleh"
@@ -1723,7 +1744,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K86",
+   "id": "K87",
    "doktor": "Dr. Mohamad Razmi Ihsan Bin Mohamed Razi",
    "doktor_semua": [
     "Dr. Mohamad Razmi Ihsan Bin Mohamed Razi"
@@ -1743,7 +1764,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K87",
+   "id": "K88",
    "doktor": "Dr. Muhammad Noor Hakimin Bin Che Sulaiman",
    "doktor_semua": [
     "Dr. Muhammad Noor Hakimin Bin Che Sulaiman"
@@ -1763,7 +1784,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K88",
+   "id": "K89",
    "doktor": "Dr. Mohd Irfan Aqli Bin Abdullah",
    "doktor_semua": [
     "Dr. Mohd Irfan Aqli Bin Abdullah"
@@ -1783,7 +1804,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K89",
+   "id": "K90",
    "doktor": "Dr. Mohd Rodzi Bin Rashid",
    "doktor_semua": [
     "Dr. Mohd Rodzi Bin Rashid"
@@ -1803,7 +1824,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K90",
+   "id": "K91",
    "doktor": "Dr. Muhamad Fathi Bin Abdul Latif",
    "doktor_semua": [
     "Dr. Muhamad Fathi Bin Abdul Latif"
@@ -1823,7 +1844,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K91",
+   "id": "K92",
    "doktor": "Dr. Mohammad Nazif Fahzlin Bin Mohd Fahrughazi",
    "doktor_semua": [
     "Dr. Mohammad Nazif Fahzlin Bin Mohd Fahrughazi"
@@ -1843,7 +1864,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K92",
+   "id": "K93",
    "doktor": "Dr. Noriza Binti Ab Ghani",
    "doktor_semua": [
     "Dr. Noriza Binti Ab Ghani"
@@ -1864,7 +1885,7 @@
    "associate": true
   },
   {
-   "id": "K93",
+   "id": "K94",
    "doktor": "Dr. Wan Bazli Bin Wan Semani",
    "doktor_semua": [
     "Dr. Wan Bazli Bin Wan Semani"
