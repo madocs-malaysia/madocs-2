@@ -138,10 +138,14 @@
    "negeri": "Johor",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "tiada",
-   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
+   "status_alamat": "yakin",
+   "sebab_alamat": "",
    "nama_unik": false,
-   "id": "K08"
+   "id": "K08",
+   "alamat": "4, Jalan Lingkaran 3, Taman Sri Lambak, 86000 Kluang, Johor",
+   "alamat_ahli": true,
+   "poskod": "86000",
+   "bandar": ""
   },
   {
    "klinik": "Klinik Renga, Bandar Baru Permas Jaya",
@@ -278,13 +282,17 @@
    "negeri": "Kedah",
    "kawasan": "",
    "jenis": "Hospital swasta",
-   "status_alamat": "tiada",
-   "sebab_alamat": "Tiada padanan dalam senarai MOH",
+   "status_alamat": "yakin",
+   "sebab_alamat": "",
    "nama_unik": true,
-   "id": "K16"
+   "id": "K16",
+   "alamat": "1, Persiaran Cempaka, Bandar Amanjaya, 08000 Sungai Petani, Kedah",
+   "alamat_ahli": true,
+   "poskod": "08000",
+   "bandar": ""
   },
   {
-   "klinik": "JKN Kelantan’s",
+   "klinik": "Jabatan Kesihatan Negeri Kelantan",
    "doktor": "Dr. Anees binti Abdul Hamid",
    "doktor_semua": [
     "Dr. Anees binti Abdul Hamid"
@@ -292,10 +300,14 @@
    "negeri": "Kelantan",
    "kawasan": "",
    "jenis": "Pejabat Kesihatan KKM",
-   "status_alamat": "tiada",
-   "sebab_alamat": "Tiada padanan dalam senarai MOH",
+   "status_alamat": "yakin",
+   "sebab_alamat": "",
    "nama_unik": true,
-   "id": "K17"
+   "id": "K17",
+   "alamat": "Aras 5, Wisma Persekutuan, Jalan Bayam, Bandar Kota Bharu, 15590 Kota Bharu, Kelantan",
+   "alamat_ahli": true,
+   "poskod": "15590",
+   "bandar": ""
   },
   {
    "klinik": "Klinik Primee Gua Musang Sdn Bhd Taman Mesra",
@@ -315,7 +327,7 @@
    "id": "K18"
   },
   {
-   "klinik": "Pejabat Timbalan Pengarah (infrastruktur&aset) Hospital Pakar Universiti Sains Malaysia",
+   "klinik": "Pejabat Timbalan Pengarah, Hospital Pakar Universiti Sains Malaysia",
    "doktor": "Dr. Mohamed Ashraf bin Mohamed Daud",
    "doktor_semua": [
     "Dr. Mohamed Ashraf bin Mohamed Daud"
@@ -323,10 +335,14 @@
    "negeri": "Kelantan",
    "kawasan": "",
    "jenis": "Hospital KKM",
-   "status_alamat": "tiada",
-   "sebab_alamat": "Tiada padanan dalam senarai MOH",
+   "status_alamat": "yakin",
+   "sebab_alamat": "",
    "nama_unik": true,
-   "id": "K19"
+   "id": "K19",
+   "alamat": "Jalan Raja Perempuan Zainab 2, Kubang Kerian, 16150 Kota Bharu, Kelantan",
+   "alamat_ahli": true,
+   "poskod": "16150",
+   "bandar": ""
   },
   {
    "klinik": "Pusat Rawatan Alfarhain 24jam Kok Lanas",
@@ -486,13 +502,14 @@
    "negeri": "Kuala Lumpur",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "alamat": "NO. 198 JALAN BPJ 1/2 BANDAR PUTERI JAYA",
-   "poskod": "8000",
-   "bandar": "SUNGAI PETANI",
-   "status_alamat": "tiada",
+   "alamat": "NO 48, JALAN DWITASIK, DATARAN DWITASIK, BANDAR SRI PERMAISURI, 56000, CHERAS, WILAYAH PERSEKUTUAN KUALA LUMPUR",
+   "poskod": "56000",
+   "bandar": "",
+   "status_alamat": "yakin",
    "nama_unik": true,
-   "sebab_alamat": "Poskod tidak lengkap — alamat tidak dapat disahkan",
-   "id": "K28"
+   "sebab_alamat": "",
+   "id": "K28",
+   "alamat_ahli": true
   },
   {
    "klinik": "Premier Clinic",
@@ -500,16 +517,20 @@
    "doktor_semua": [
     "Dr. Chen Tai Ho"
    ],
-   "negeri": "Kuala Lumpur",
+   "negeri": "Selangor",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "tiada",
-   "sebab_alamat": "Poskod MOH 86000 ialah Johor, bukan Kuala Lumpur",
+   "status_alamat": "yakin",
+   "sebab_alamat": "",
    "nama_unik": true,
-   "id": "K29"
+   "id": "K29",
+   "alamat": "G-15, IOI BOULEVARD, JALAN KENARI 5, BANDAR PUCHONG JAYA, 47100, PUCHONG, SELANGOR",
+   "alamat_ahli": true,
+   "poskod": "47100",
+   "bandar": ""
   },
   {
-   "klinik": "We-Care Clinic( Hq & Surgical Centre) Kuala Lumpur.",
+   "klinik": "We-Care Clinic (HQ & Surgical Centre) Kuala Lumpur",
    "doktor": "Dr. Nabil Asyran bin Md Nor",
    "doktor_semua": [
     "Dr. Nabil Asyran bin Md Nor"
@@ -517,10 +538,14 @@
    "negeri": "Kuala Lumpur",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "tiada",
-   "sebab_alamat": "Tiada padanan dalam senarai MOH",
+   "status_alamat": "yakin",
+   "sebab_alamat": "",
    "nama_unik": true,
-   "id": "K30"
+   "id": "K30",
+   "alamat": "No.13A-G, Ground Floor, Ukay Boulevard, Jln Lingkaran Tengah 2, 54200 Ampang, Wilayah Persekutuan Kuala Lumpur",
+   "alamat_ahli": true,
+   "poskod": "54200",
+   "bandar": ""
   },
   {
    "klinik": "We-Care Clinic, Ukay Boulevard",
@@ -690,7 +715,7 @@
    "id": "K39"
   },
   {
-   "klinik": "Hospital Tengku Ampuan Afzan (Htaa)",
+   "klinik": "Hospital Tengku Ampuan Afzan",
    "doktor": "Dr. Che Ahmad Muttaqin bin Che Salim",
    "doktor_semua": [
     "Dr. Che Ahmad Muttaqin bin Che Salim"
@@ -698,10 +723,14 @@
    "negeri": "Pahang",
    "kawasan": "",
    "jenis": "Hospital KKM",
-   "status_alamat": "tiada",
-   "sebab_alamat": "Tiada padanan dalam senarai MOH",
+   "status_alamat": "yakin",
+   "sebab_alamat": "",
    "nama_unik": true,
-   "id": "K40"
+   "id": "K40",
+   "alamat": "Jalan Tanah Putih, 25100 Kuantan, Pahang",
+   "alamat_ahli": true,
+   "poskod": "25100",
+   "bandar": ""
   },
   {
    "klinik": "Klinik As-Salam Indera Mahkota",
@@ -750,10 +779,14 @@
    "negeri": "Pahang",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "tiada",
-   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
+   "status_alamat": "yakin",
+   "sebab_alamat": "",
    "nama_unik": false,
-   "id": "K43"
+   "id": "K43",
+   "alamat": "26 & 28, Jalan Pak Sako 4, Taman Kenangan, 28000 Temerloh, Pahang",
+   "alamat_ahli": true,
+   "poskod": "28000",
+   "bandar": ""
   },
   {
    "klinik": "Klinik Syed Badaruddin Sdn Bhd",
@@ -764,10 +797,14 @@
    "negeri": "Pahang",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "tiada",
-   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
+   "status_alamat": "yakin",
+   "sebab_alamat": "",
    "nama_unik": false,
-   "id": "K44"
+   "id": "K44",
+   "alamat": "B-16 & 18, Pusat Perkhidmatan Balok, Balok 26100 Kuantan, Pahang, Malaysia",
+   "alamat_ahli": true,
+   "poskod": "26100",
+   "bandar": ""
   },
   {
    "klinik": "Klinik Pantai Medic",
@@ -859,7 +896,7 @@
    "id": "K49"
   },
   {
-   "klinik": "Penang General Hospital",
+   "klinik": "Hospital Pulau Pinang",
    "doktor": "Dr. Suaran Singh a/l Gurcharan Singh",
    "doktor_semua": [
     "Dr. Suaran Singh a/l Gurcharan Singh"
@@ -867,13 +904,17 @@
    "negeri": "Pulau Pinang",
    "kawasan": "",
    "jenis": "Hospital KKM",
-   "status_alamat": "tiada",
-   "sebab_alamat": "Tiada padanan dalam senarai MOH",
+   "status_alamat": "yakin",
+   "sebab_alamat": "",
    "nama_unik": true,
-   "id": "K50"
+   "id": "K50",
+   "alamat": "Jalan Residensi, 10450 George Town, Pulau Pinang",
+   "alamat_ahli": true,
+   "poskod": "10450",
+   "bandar": ""
   },
   {
-   "klinik": "Iclear Wellness, Ioi Conezion",
+   "klinik": "I Clear Wellness (Putrajaya Branch)",
    "doktor": "Dr. Shah Reza bin Khelikuzaman",
    "doktor_semua": [
     "Dr. Shah Reza bin Khelikuzaman"
@@ -881,10 +922,14 @@
    "negeri": "Putrajaya",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "tiada",
-   "sebab_alamat": "Tiada padanan dalam senarai MOH",
+   "status_alamat": "yakin",
+   "sebab_alamat": "",
    "nama_unik": true,
-   "id": "K51"
+   "id": "K51",
+   "alamat": "No 25, 1st Flr, Jln Dahlia 2/2, IOI Resort City 62502 PUTRAJAYA",
+   "alamat_ahli": true,
+   "poskod": "62502",
+   "bandar": ""
   },
   {
    "klinik": "Klinik Medinoura",
@@ -1012,7 +1057,7 @@
    "id": "K58"
   },
   {
-   "klinik": "Greenland Clinic",
+   "klinik": "Klinik Greenland",
    "doktor": "Dr. Wan Noorasmara bin Mohd Noor",
    "doktor_semua": [
     "Dr. Wan Noorasmara bin Mohd Noor"
@@ -1021,10 +1066,14 @@
    "kawasan": "",
    "jenis": "Klinik swasta",
    "jawatan": "Penolong Setiausaha",
-   "status_alamat": "tiada",
-   "sebab_alamat": "Tiada padanan dalam senarai MOH",
+   "status_alamat": "yakin",
+   "sebab_alamat": "",
    "nama_unik": true,
-   "id": "K59"
+   "id": "K59",
+   "alamat": "3/9, Kota Damansara, 47810 Petaling Jaya, Selangor",
+   "alamat_ahli": true,
+   "poskod": "47810",
+   "bandar": ""
   },
   {
    "klinik": "Klinik Amani, Semenyih",
@@ -1264,7 +1313,7 @@
    "status_alamat": "yakin",
    "sebab_alamat": "",
    "nama_unik": false,
-   "alamat": "3495, Garden Street, Jinjang North",
+   "alamat": "3495, Garden Street, Jinjang North, 52000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur",
    "poskod": "52000",
    "bandar": "",
    "alamat_ahli": true,
@@ -1291,7 +1340,7 @@
    "id": "K73"
   },
   {
-   "klinik": "Klinik tuah shah alam",
+   "klinik": "Klinik Tuah Shah Alam",
    "doktor": "Dr. Ali Husaini bin Adzmi",
    "doktor_semua": [
     "Dr. Ali Husaini bin Adzmi"
@@ -1299,10 +1348,14 @@
    "negeri": "Selangor",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "tiada",
-   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
+   "status_alamat": "yakin",
+   "sebab_alamat": "",
    "nama_unik": false,
-   "id": "K74"
+   "id": "K74",
+   "alamat": "9, Jalan Plumbum P7/P, Seksyen 7, 40000 Shah Alam, Selangor",
+   "alamat_ahli": true,
+   "poskod": "40000",
+   "bandar": ""
   },
   {
    "klinik": "Klinik Utama 24 Jam Seksyen 7 Bangi",
@@ -1533,13 +1586,17 @@
    "doktor_semua": [
     "Dr. Mohd Syafwan bin Mohd Soffian"
    ],
-   "negeri": "Terengganu",
+   "negeri": "Johor",
    "kawasan": "",
    "jenis": "Hospital swasta",
-   "status_alamat": "tiada",
-   "sebab_alamat": "Tiada padanan dalam senarai MOH",
+   "status_alamat": "yakin",
+   "sebab_alamat": "",
    "nama_unik": true,
-   "id": "K87"
+   "id": "K87",
+   "alamat": "PTD 91374, Jalan Saujana Utama, Taman Saujana, 86000 Kluang, Johor",
+   "alamat_ahli": true,
+   "poskod": "91374",
+   "bandar": ""
   },
   {
    "klinik": "Unit penjagaan luka hospital kemaman",
