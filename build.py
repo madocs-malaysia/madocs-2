@@ -683,6 +683,8 @@ def bina_bahasa_inggeris():
         # og:image:alt ditulis sebagai atribut meta (bukan nod teks), jadi kamus tidak menyentuhnya.
         html_en = html_en.replace('content="MADOCS — Pertubuhan Doktor Khatan Malaysia"',
                                   'content="MADOCS — Malaysian Doctors of Circumcision Society"')
+        # Istilah alamat generik diterjemah untuk halaman EN (nama jalan/taman kekal)
+        html_en = re.sub(r"\bSEKSYEN\b", "SECTION", html_en)
         html_en = ketat_meta(html_en)
         _tulis_fail(en, html_en)
         PAGES.append(en)
