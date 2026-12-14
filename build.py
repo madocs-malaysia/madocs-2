@@ -2796,16 +2796,18 @@ def bina_klinik():
 
         _bahagian = [_bersih_teks(_al)] if _al else []
         _poskod_bandar = " ".join(x for x in (_poskod, _bandar) if x)
-        if _poskod_bandar:
-            _bahagian.append(_bersih_teks(_poskod_bandar).upper())
-        # Wilayah Persekutuan: jika bandar sudah "Kuala Lumpur"/"Putrajaya", negeri
-        # tidak diulang; jika bandar lain (cth. Ampang), tulis "W.P. KUALA LUMPUR".
+        # Poskod + bandar + negeri pada SATU baris: "08000 SUNGAI PETANI, KEDAH"
+        _negeri_baris = ""
         if _negeri.lower().startswith("wilayah persekutuan"):
             _wp_bandar = _negeri.replace("Wilayah Persekutuan ", "").strip().lower()
             if _bandar.strip().lower() != _wp_bandar:
-                _bahagian.append("W.P. " + _wp_bandar.upper())
+                _negeri_baris = "W.P. " + _wp_bandar.upper()
         elif _negeri:
-            _bahagian.append(_bersih_teks(_negeri).upper())
+            _negeri_baris = _bersih_teks(_negeri).upper()
+
+        _baris_bawah = ", ".join(x for x in (_bersih_teks(_poskod_bandar).upper(), _negeri_baris) if x)
+        if _baris_bawah:
+            _bahagian.append(_baris_bawah)
         _bahagian = [x for x in _bahagian if x]
         alamat_penuh = ", ".join(_bahagian)
         if not _al:
