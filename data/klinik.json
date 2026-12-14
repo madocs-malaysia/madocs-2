@@ -229,7 +229,7 @@
    "kawasan": "",
    "jenis": "Klinik swasta",
    "alamat": "NO 1 DAN 1A, JALAN CINDAI JAYA 1A, TAMAN CINDAI JAYA",
-   "poskod": "8000",
+   "poskod": "08000",
    "bandar": "SUNGAI PETANI",
    "status_alamat": "yakin",
    "nama_unik": true,
@@ -436,7 +436,7 @@
    "doktor_semua": [
     "Dr (Mr) Shalizan bin Torman"
    ],
-   "negeri": "Kuala Lumpur",
+   "negeri": "Selangor",
    "kawasan": "",
    "jenis": "Hospital swasta",
    "alamat": "PANTAI HOSPITAL KLANG, LOT 5921, PERSIARAN RAJA MUDA MUSA, KLANG",
@@ -462,9 +462,9 @@
    "alamat": "NO. 198 JALAN BPJ 1/2 BANDAR PUTERI JAYA",
    "poskod": "8000",
    "bandar": "SUNGAI PETANI",
-   "status_alamat": "yakin",
+   "status_alamat": "tiada",
    "nama_unik": true,
-   "sebab_alamat": ""
+   "sebab_alamat": "Poskod tidak lengkap — alamat tidak dapat disahkan"
   },
   {
    "klinik": "Premier Clinic",
@@ -498,7 +498,7 @@
    "doktor_semua": [
     "Dr. Ong Li Wen"
    ],
-   "negeri": "Kuala Lumpur",
+   "negeri": "Selangor",
    "kawasan": "",
    "jenis": "Klinik swasta",
    "alamat": "WE-CARE CLINIC, 13A-G, UKAY BOULEVARD, JALAN LINGKARAN TENGAH 2, HULU KELANG",
@@ -550,7 +550,7 @@
    "doktor_semua": [
     "Dr. Yeow Wei bin"
    ],
-   "negeri": "Negeri Sembilan",
+   "negeri": "Kuala Lumpur",
    "kawasan": "",
    "jenis": "Klinik swasta",
    "alamat": "CAREPLUS CHYE CLINIC,25 JALAN BUBUT,KEPONG,KL",
@@ -568,7 +568,7 @@
    "doktor_semua": [
     "Dr. Ahmad Hasif bin Mohd Nor Apandi"
    ],
-   "negeri": "Negeri Sembilan",
+   "negeri": "Kuala Lumpur",
    "kawasan": "Jalan Sri Hartamas",
    "jenis": "Klinik swasta",
    "alamat": "K CLINIC, LOT P23, PLAZA GROUND FLOOR, HARTAMAS SHOPPING CENTER, 60, JALAN SRI HARTAMAS, 50480, WILAYAH PERSEKUTUAN KL",
@@ -752,7 +752,7 @@
    "kawasan": "",
    "jenis": "Klinik swasta",
    "alamat": "NO 2, JALAN 1, TAMAN DESA REPOH",
-   "poskod": "1000",
+   "poskod": "01000",
    "bandar": "KANGAR",
    "status_alamat": "yakin",
    "nama_unik": true,
