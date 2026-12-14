@@ -149,6 +149,7 @@
  "Aktiviti seterusnya": "Next activities",
  "Aktiviti terkini": "Latest activities",
  "Aktiviti | MADOCS": "Activities | MADOCS",
+ "Alamat belum disahkan — sila hubungi urusetia MADOCS.": "Address not yet verified — please contact the MADOCS secretariat.",
  "Alamat e-mel": "Email address",
  "Alamat e-mel anda": "Your email address",
  "Alamat rumah dan pejabat (poskod kedua-duanya).": "Home and office addresses (postcode for both).",
@@ -358,12 +359,13 @@
  "CPD &amp;amp; Pembelajaran Berterusan": "CPD &amp;amp; Continuing Learning",
  "CPD &amp;amp;amp; Pembelajaran Berterusan": "CPD &amp;amp;amp; Continuing Learning",
  "Cari": "Search",
- "Cari di peta": "Find on map",
+ "Cari di peta": "Find on the map",
  "Cari kandungan": "Search content",
  "Cari kandungan laman MADOCS: kursus, aktiviti, berita dan sumber.": "Search MADOCS site content: courses, activities, news and resources.",
  "Cari klinik yang diuruskan doktor ahli aktif MADOCS mengikut nama klinik, doktor atau negeri.": "Find clinics run by active MADOCS member doctors by clinic name, doctor or state.",
  "Cari kursus, aktiviti, berita, sumber dan halaman MADOCS.": "Search MADOCS courses, activities, news, resources and pages.",
  "Cari kursus, berita, sumber atau aktiviti…": "Search courses, news, resources or activities…",
+ "Cari nama klinik di peta": "Search the clinic name on the map",
  "Cari nama klinik, doktor atau negeri…": "Search clinic name, doctor or state…",
  "Carian": "Search",
  "Carian pantas": "Quick search",
@@ -1817,6 +1819,7 @@
  "Train The Trainer (TTT) Teknoklem pada Sabtu 31 Mei 2025, sehari sebelum CCC6, di Hotel Maluri, Cheras.": "Train The Trainer (TTT) Teknoklem on Saturday 31 May 2025, a day before CCC6, at Hotel Maluri, Cheras.",
  "Train The Trainer (TTT) Teknoklem pada Sabtu 31 Mei 2025, sehari sebelum CCC6, di Hotel Maluri, Cheras. Sesi berpusat pada kaedah gam Teknoklem: penerangan slaid, demonstrasi kit dan latihan amali tangan peserta di meja.": "Teknoklem Train The Trainer (TTT) on Saturday 31 May 2025, the day before CCC6, at Hotel Maluri, Cheras. The session focused on the Teknoklem glue method: slide briefing, kit demonstration and hands-on practice by participants at their tables.",
  "Train The Trainer (TTT) Teknoklem pada Sabtu 31 Mei 2025, sehari sebelum CCC6, di Hotel Maluri, Cheras. Sesi berpusat pada kaedah gam Teknoklem: penerangan…": "Teknoklem Train The Trainer (TTT) on Saturday 31 May 2025, a day before CCC6, at Hotel Maluri, Cheras. The session focused on the Teknoklem glue method: explanation…",
+ "Trainer": "Trainer",
  "Tutup pendaftaran": "Registration closes",
  "Ucapan perasmian dan taklimat program — Dr Abdol Rashid Masrom": "Opening address and programme briefing — Dr Abdol Rashid Masrom",
  "Universiti Malaysia Sabah, Kota Kinabalu, Sabah": "Universiti Malaysia Sabah, Kota Kinabalu, Sabah",
@@ -1908,6 +1911,5 @@
  "untuk keahlian tahunan; keahlian seumur hidup tiada tarikh luput.": "for annual membership; lifetime membership has no expiry date.",
  "yang membuka halaman ini dengan nombor itu.": "who opens this page with that number.",
  "© 2026 Pertubuhan Doktor Khatan Malaysia. Hak cipta terpelihara.": "© 2026 Malaysian Doctors of Circumcision Society. All rights reserved.",
- "“Demi Keselamatan Khatan”": "“Towards Safe Circumcision”",
- "Trainer": "Trainer"
+ "“Demi Keselamatan Khatan”": "“Towards Safe Circumcision”"
 }

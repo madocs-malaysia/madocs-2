@@ -2722,18 +2722,24 @@ def bina_klinik():
         alamat_penuh = ", ".join(x for x in _bahagian if x)
         if not _al:
             alamat_penuh = ""
-        baris_alamat = alamat_penuh or "ALAMAT BELUM DIKEMAS KINI"
+        # Hanya alamat yang dipadankan dengan yakin (senarai fasiliti KKM) dipaparkan.
+        # Entri lain: jangan terbitkan alamat yang belum disahkan.
+        _yakin = (k.get("status_alamat") == "yakin") and bool(alamat_penuh)
+        if _yakin:
+            baris_alamat = alamat_penuh
+        else:
+            baris_alamat = "Alamat belum disahkan — sila hubungi urusetia MADOCS."
         peta = "https://www.google.com/maps/search/?api=1&query=" + \
-               urllib.parse.quote_plus(alamat_penuh or "%s, %s" % (k.get("klinik", ""), k.get("negeri", "")))
-        _boleh_peta = bool(alamat_penuh) or bool(k.get("nama_unik")) or (k.get("lat") and k.get("lng"))
+               urllib.parse.quote_plus(("%s %s %s" % (k.get("klinik", ""), k.get("kawasan", ""), k.get("negeri", ""))).strip())
+        _boleh_peta = bool(_yakin and alamat_penuh) or bool(k.get("lat") and k.get("lng"))
         if _boleh_peta:
             if k.get("lat") and k.get("lng"):
                 peta = "https://www.google.com/maps/search/?api=1&query=%s,%s" % (k["lat"], k["lng"])
             _tindakan = ('<div class="tindakan"><a class="utama" href="%s" target="_blank" '
                          'rel="noopener">%s</a></div>' % (peta, esc("Cari di peta")))
         else:
-            _tindakan = ('<div class="tindakan"><span class="nota-peta">%s</span></div>'
-                         % esc("Peta tersedia selepas alamat dikemas kini"))
+            _tindakan = ('<div class="tindakan"><a class="utama" href="%s" target="_blank" '
+                         'rel="noopener">%s</a></div>' % (peta, esc("Cari nama klinik di peta")))
         kad.append(
             '<article class="klinik" data-negeri="%s" data-cari="%s">'
             '<h2>%s</h2>'
