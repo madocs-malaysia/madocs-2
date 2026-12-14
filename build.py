@@ -2801,9 +2801,14 @@ def bina_klinik():
         # Alamat dari borang keahlian ahli sendiri = paling dipercayai; jika tiada,
         # hanya padanan KKM yang 'yakin' diterbitkan.
         _yakin = (bool(k.get("alamat_ahli")) or k.get("status_alamat") == "yakin") and bool(alamat_penuh)
+        def _elak_gantung(teks: str) -> str:
+            """Gabung dua perkataan terakhir dengan ruang tak-putus supaya baris
+            terakhir tidak tinggal satu perkataan atau satu nombor."""
+            return re.sub(r"\s+(\S+)$", "\u00a0\\1", teks)
+
         if _yakin:
             if len(_bahagian) > 1:
-                baris_alamat = (esc(_bahagian[0]) + '<span class="alamat-bawah">' +
+                baris_alamat = (_elak_gantung(esc(_bahagian[0])) + '<span class="alamat-bawah">' +
                                 "<br>".join(esc(x) for x in _bahagian[1:]) + "</span>")
             else:
                 baris_alamat = esc(_bahagian[0]) if _bahagian else ""
