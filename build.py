@@ -2804,17 +2804,16 @@ def bina_klinik():
                          'rel="noopener">%s</a></div>' % (peta, esc("Cari nama klinik di peta")))
         kad.append(
             '<article class="klinik" data-negeri="%s" data-cari="%s">'
-            '<h2>%s</h2>'
+            '<h2>%s%s</h2>' 
             '<p class="klinik-nama">%s</p>'
-            '%s'
             '<p class="alamat">%s</p>'
             '%s'
             '%s'
             '</article>' % (
                 esc(k.get("negeri", "")), esc(carian),
                 "<br>".join(esc(x) for x in _semua_dr),           # nama doktor dahulu
+                caps(k),                                            # lencana di kanan nama
                 esc(k.get("klinik", "").upper()),                  # nama klinik sebagai baris kedua
-                caps(k),
                 baris_alamat,
                 ('<div class="khidmat"><span>%s</span></div>' % esc(k["jenis"])) if k.get("jenis") else "",
                 _tindakan))

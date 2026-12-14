@@ -1915,7 +1915,8 @@ a.chip-peta:hover{background:#fdf3f5;border-color:#dfbcc4;text-decoration:none}
 .klinik h2{font-size:18px;font-weight:700;color:#330911;line-height:1.28;letter-spacing:-.01em;margin:0}
 .klinik .klinik-nama{margin:4px 0 0;font-size:14.5px;font-weight:700;letter-spacing:.04em;
   text-transform:uppercase;color:#8a0b22;line-height:1.35}
-.klinik .caps{margin:7px 0 0}
+.klinik h2 .caps{display:inline-flex;gap:6px;vertical-align:middle;margin:0 0 0 8px}
+.klinik .caps{margin:0}
 .klinik .alamat{margin:9px 0 0;line-height:1.55}
 .klinik .alamat .alamat-bawah{display:block;margin-top:3px;color:#5b4a4d}
 /* Butang berbingkai "Klinik Ahli" dalam navigasi */
