@@ -1234,26 +1234,6 @@
   },
   {
    "id": "K62",
-   "doktor": "Dr. Wan Bazli bin Wan Semani",
-   "doktor_semua": [
-    "Dr. Wan Bazli bin Wan Semani"
-   ],
-   "no_ahli": "SDE53",
-   "klinik": "Brunei",
-   "negeri": "Selangor",
-   "jenis": "Fasiliti lain",
-   "alamat": "",
-   "poskod": "",
-   "bandar": "",
-   "daerah": "",
-   "kawasan": "",
-   "alamat_ahli": false,
-   "status_alamat": "tiada",
-   "nama_unik": true,
-   "dikemas": "2026-12-15"
-  },
-  {
-   "id": "K63",
    "doktor": "Dr. Mohamad Afif Fauzan bin Embong",
    "doktor_semua": [
     "Dr. Mohamad Afif Fauzan bin Embong"
@@ -1273,7 +1253,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K64",
+   "id": "K63",
    "doktor": "Dr. Md Azhari Md Zhahir",
    "doktor_semua": [
     "Dr. Md Azhari Md Zhahir"
@@ -1293,7 +1273,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K65",
+   "id": "K64",
    "doktor": "Dr. Muhammad Irsyad bin Mohamed Noor",
    "doktor_semua": [
     "Dr. Muhammad Irsyad bin Mohamed Noor"
@@ -1313,7 +1293,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K66",
+   "id": "K65",
    "doktor": "Datuk Dr. Hj. Hasbi bin Harun",
    "doktor_semua": [
     "Datuk Dr. Hj. Hasbi bin Harun"
@@ -1335,7 +1315,7 @@
    "instructor": true
   },
   {
-   "id": "K67",
+   "id": "K66",
    "doktor": "Dr. Muhammad Syazwan Shah bin Mohd Shihabuddin",
    "doktor_semua": [
     "Dr. Muhammad Syazwan Shah bin Mohd Shihabuddin"
@@ -1355,7 +1335,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K68",
+   "id": "K67",
    "doktor": "Dr. Munawwarah binti Mohd Isamudin",
    "doktor_semua": [
     "Dr. Munawwarah binti Mohd Isamudin"
@@ -1375,7 +1355,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K69",
+   "id": "K68",
    "doktor": "Dr. Wan Noorasmara bin Mohd Noor",
    "doktor_semua": [
     "Dr. Wan Noorasmara bin Mohd Noor"
@@ -1396,7 +1376,7 @@
    "jawatan": "Penolong Setiausaha"
   },
   {
-   "id": "K70",
+   "id": "K69",
    "doktor": "Dr. Norzaidi bin Zakaria",
    "doktor_semua": [
     "Dr. Norzaidi bin Zakaria"
@@ -1417,7 +1397,7 @@
    "jawatan": "Timbalan Presiden"
   },
   {
-   "id": "K71",
+   "id": "K70",
    "doktor": "Dr. Mohd Nasarudin bin Che Fa",
    "doktor_semua": [
     "Dr. Mohd Nasarudin bin Che Fa"
@@ -1437,7 +1417,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K72",
+   "id": "K71",
    "doktor": "Dr. Fauzan hj omar",
    "doktor_semua": [
     "Dr. Fauzan hj omar"
@@ -1457,7 +1437,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K73",
+   "id": "K72",
    "doktor": "Dr. Rosmawati binti Mohamed",
    "doktor_semua": [
     "Dr. Rosmawati binti Mohamed"
@@ -1477,7 +1457,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K74",
+   "id": "K73",
    "doktor": "Dr. Muhammad Ghazali bin Md Nor",
    "doktor_semua": [
     "Dr. Muhammad Ghazali bin Md Nor"
@@ -1497,7 +1477,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K75",
+   "id": "K74",
    "doktor": "Mej (Dr) Muhammad Suhail bin Satri (B)",
    "doktor_semua": [
     "Mej (Dr) Muhammad Suhail bin Satri (B)"
@@ -1518,7 +1498,7 @@
    "jawatan": "Ahli Jawatankuasa"
   },
   {
-   "id": "K76",
+   "id": "K75",
    "doktor": "Dr. Ahmad Fickrey bin Abd Wahab",
    "doktor_semua": [
     "Dr. Ahmad Fickrey bin Abd Wahab"
@@ -1538,7 +1518,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K77",
+   "id": "K76",
    "doktor": "Dr. Abdol Rashid bin Masrom",
    "doktor_semua": [
     "Dr. Abdol Rashid bin Masrom"
@@ -1560,7 +1540,7 @@
    "instructor": true
   },
   {
-   "id": "K78",
+   "id": "K77",
    "doktor": "Dr. Ali Husaini bin Adzmi",
    "doktor_semua": [
     "Dr. Ali Husaini bin Adzmi"
@@ -1580,7 +1560,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K79",
+   "id": "K78",
    "doktor": "Dr. Mohammad Afiq Mohd Puzi",
    "doktor_semua": [
     "Dr. Mohammad Afiq Mohd Puzi"
@@ -1600,7 +1580,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K80",
+   "id": "K79",
    "doktor": "Dr (Mr) Shalizan bin Torman",
    "doktor_semua": [
     "Dr (Mr) Shalizan bin Torman"
@@ -1622,7 +1602,7 @@
    "instructor": true
   },
   {
-   "id": "K81",
+   "id": "K80",
    "doktor": "Dr. Ahmad bin Sufian",
    "doktor_semua": [
     "Dr. Ahmad bin Sufian"
@@ -1642,7 +1622,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K82",
+   "id": "K81",
    "doktor": "Dr. Mohd Anis bin Mohd Shariff",
    "doktor_semua": [
     "Dr. Mohd Anis bin Mohd Shariff"
@@ -1662,7 +1642,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K83",
+   "id": "K82",
    "doktor": "Dr. Chen Tai Ho",
    "doktor_semua": [
     "Dr. Chen Tai Ho"
@@ -1682,7 +1662,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K84",
+   "id": "K83",
    "doktor": "Dr (Mr) Muhammad Taufiq Khalila bin Razali",
    "doktor_semua": [
     "Dr (Mr) Muhammad Taufiq Khalila bin Razali"
@@ -1703,27 +1683,7 @@
    "penasihat": true
   },
   {
-   "id": "K85",
-   "doktor": "Dr. Noriza binti Ab Ghani",
-   "doktor_semua": [
-    "Dr. Noriza binti Ab Ghani"
-   ],
-   "no_ahli": "TDI17",
-   "klinik": "hospital kemaman",
-   "negeri": "Terengganu",
-   "jenis": "Hospital Kerajaan",
-   "alamat": "JALAN DA' OMAR, KEMAMAN",
-   "poskod": "24000",
-   "bandar": "CHUKAI",
-   "daerah": "CHUKAI",
-   "kawasan": "24000 Chukai Kemaman",
-   "alamat_ahli": true,
-   "status_alamat": "yakin",
-   "nama_unik": true,
-   "dikemas": "2026-12-15"
-  },
-  {
-   "id": "K86",
+   "id": "K84",
    "doktor": "Dr. Azizul Hakim bin Zainurin",
    "doktor_semua": [
     "Dr. Azizul Hakim bin Zainurin"
@@ -1743,7 +1703,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K87",
+   "id": "K85",
    "doktor": "Dr. Shahmi Shakri bin Mohd Salleh",
    "doktor_semua": [
     "Dr. Shahmi Shakri bin Mohd Salleh"
@@ -1763,7 +1723,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K88",
+   "id": "K86",
    "doktor": "Dr. Mohamad Razmi Ihsan bin Mohamed Razi",
    "doktor_semua": [
     "Dr. Mohamad Razmi Ihsan bin Mohamed Razi"
@@ -1783,7 +1743,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K89",
+   "id": "K87",
    "doktor": "Dr. Muhammad Noor Hakimin bin Che Sulaiman",
    "doktor_semua": [
     "Dr. Muhammad Noor Hakimin bin Che Sulaiman"
@@ -1803,7 +1763,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K90",
+   "id": "K88",
    "doktor": "Dr. Mohd Irfan Aqli bin Abdullah",
    "doktor_semua": [
     "Dr. Mohd Irfan Aqli bin Abdullah"
@@ -1823,7 +1783,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K91",
+   "id": "K89",
    "doktor": "Dr. Mohd Rodzi bin Rashid",
    "doktor_semua": [
     "Dr. Mohd Rodzi bin Rashid"
@@ -1843,7 +1803,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K92",
+   "id": "K90",
    "doktor": "Dr. Muhamad Fathi bin Abdul Latif",
    "doktor_semua": [
     "Dr. Muhamad Fathi bin Abdul Latif"
@@ -1863,7 +1823,7 @@
    "dikemas": "2026-12-15"
   },
   {
-   "id": "K93",
+   "id": "K91",
    "doktor": "Dr. Mohammad Nazif Fahzlin bin Mohd Fahrughazi",
    "doktor_semua": [
     "Dr. Mohammad Nazif Fahzlin bin Mohd Fahrughazi"
@@ -1881,6 +1841,48 @@
    "status_alamat": "yakin",
    "nama_unik": true,
    "dikemas": "2026-12-15"
+  },
+  {
+   "id": "K92",
+   "doktor": "Dr. Noriza binti Ab Ghani",
+   "doktor_semua": [
+    "Dr. Noriza binti Ab Ghani"
+   ],
+   "no_ahli": "TDI17",
+   "klinik": "Ahli Bersekutu",
+   "negeri": "Lain-lain",
+   "jenis": "",
+   "alamat": "",
+   "poskod": "",
+   "bandar": "",
+   "daerah": "",
+   "kawasan": "24000 Chukai Kemaman",
+   "alamat_ahli": false,
+   "status_alamat": "tiada",
+   "nama_unik": true,
+   "dikemas": "2026-12-15",
+   "associate": true
+  },
+  {
+   "id": "K93",
+   "doktor": "Dr. Wan Bazli bin Wan Semani",
+   "doktor_semua": [
+    "Dr. Wan Bazli bin Wan Semani"
+   ],
+   "no_ahli": "SDE53",
+   "klinik": "Ahli Bersekutu",
+   "negeri": "Lain-lain",
+   "jenis": "",
+   "alamat": "",
+   "poskod": "",
+   "bandar": "",
+   "daerah": "",
+   "kawasan": "",
+   "alamat_ahli": false,
+   "status_alamat": "tiada",
+   "nama_unik": true,
+   "dikemas": "2026-12-15",
+   "associate": true
   }
  ]
 }

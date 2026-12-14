@@ -122,6 +122,18 @@ for a in aktif:
         "nama_unik": True,
         "dikemas": "2026-12-15",
     }
+    # Ahli bersekutu (AM): bukan doktor / belum disahkan MADOCS.
+    # Negerinya jadi "Lain-lain", tiada nama klinik, tiada alamat/peta.
+    if (a.get("jenis_ahli") or "").strip().upper() == "AM":
+        entri["associate"] = True
+        entri["negeri"] = "Lain-lain"
+        entri["klinik"] = "Associate Member"
+        entri["alamat"] = entri["poskod"] = entri["bandar"] = entri["daerah"] = ""
+        entri["jenis"] = ""
+        entri["alamat_ahli"] = False
+        entri["status_alamat"] = "tiada"
+        for f in ("jawatan", "penasihat", "instructor"):
+            entri.pop(f, None)
     # lencana jawatan: cari pemilik asal mengikut nama (bukan lokasi klinik)
     for f, v in cari_lencana(n).items():
         entri[f] = v
@@ -132,8 +144,14 @@ for a in aktif:
             tak_padan.append(a["nama"])
     baharu.append(entri)
 
+def kunci_negeri(e):
+    n = (e.get("negeri") or "").lower().replace("wilayah persekutuan ", "")
+    return ("zzz lain-lain" if n.startswith("lain") else n)
+
+
 baharu.sort(key=lambda e: (
-    (e.get("negeri") or "").lower().replace("wilayah persekutuan ", ""),
+    1 if e.get("associate") else 0,          # ahli bersekutu di hujung sekali
+    kunci_negeri(e),
     (e.get("klinik") or "").lower(),
     (e.get("doktor") or "").lower()))
 for i, e in enumerate(baharu, start=1):

@@ -2730,12 +2730,20 @@ def bina_klinik():
         return
 
     # Susunan: negeri, kemudian nama klinik (A–Z)
+    def _kunci_negeri(k):
+        n = (k.get("negeri") or "").lower().replace("wilayah persekutuan ", "")
+        return ("zzz lain-lain" if n.startswith("lain") else n)
+
     senarai = sorted(senarai, key=lambda k: (
-        (k.get("negeri") or "").lower().replace("wilayah persekutuan ", ""),
-        (k.get("klinik") or "").lower()))
+        1 if k.get("associate") else 0,
+        _kunci_negeri(k),
+        (k.get("klinik") or "").lower(),
+        (k.get("doktor") or "").lower()))
     # Negeri: susun ikut bilangan ahli (banyak dahulu), kemudian abjad
     kira_negeri = collections.Counter(k["negeri"] for k in senarai if k.get("negeri"))
-    negeri = [n for n, _ in sorted(kira_negeri.items(), key=lambda x: (-x[1], x[0].lower()))]
+    negeri = [n for n, _ in sorted(
+        kira_negeri.items(),
+        key=lambda x: (1 if x[0].lower().startswith("lain") else 0, -x[1], x[0].lower()))]
     jenis_kira = collections.Counter(k.get("jenis") for k in senarai)
     jenis_semua = [j for j in ("Klinik swasta", "Hospital swasta", "Hospital Kerajaan",
                                "Pejabat Kesihatan KKM", "Fasiliti lain")
@@ -2806,13 +2814,18 @@ def bina_klinik():
         # Entri lain: jangan terbitkan alamat yang belum disahkan.
         # Alamat dari borang keahlian ahli sendiri = paling dipercayai; jika tiada,
         # hanya padanan KKM yang 'yakin' diterbitkan.
-        _yakin = (bool(k.get("alamat_ahli")) or k.get("status_alamat") == "yakin") and bool(alamat_penuh)
+        _assoc = bool(k.get("associate"))
+        if _assoc:
+            alamat_penuh = ""
+        _yakin = (not _assoc) and (bool(k.get("alamat_ahli")) or k.get("status_alamat") == "yakin") and bool(alamat_penuh)
         def _elak_gantung(teks: str) -> str:
             """Gabung dua perkataan terakhir dengan ruang tak-putus supaya baris
             terakhir tidak tinggal satu perkataan atau satu nombor."""
             return re.sub(r"\s+(\S+)$", "\u00a0\\1", teks)
 
-        if _yakin:
+        if _assoc:
+            baris_alamat = ""
+        elif _yakin:
             if len(_bahagian) > 1:
                 baris_alamat = (_elak_gantung(esc(_bahagian[0])) + '<span class="alamat-bawah">' +
                                 "<br>".join(esc(x) for x in _bahagian[1:]) + "</span>")
@@ -2823,7 +2836,9 @@ def bina_klinik():
         peta = "https://www.google.com/maps/search/?api=1&query=" + \
                urllib.parse.quote_plus(("%s %s %s" % (k.get("klinik", ""), k.get("kawasan", ""), k.get("negeri", ""))).strip())
         _boleh_peta = bool(_yakin and alamat_penuh) or bool(k.get("lat") and k.get("lng"))
-        if _boleh_peta:
+        if _assoc:
+            _tindakan = ""
+        elif _boleh_peta:
             if k.get("lat") and k.get("lng"):
                 peta = "https://www.google.com/maps/search/?api=1&query=%s,%s" % (k["lat"], k["lng"])
             _tindakan = ('<div class="tindakan"><a class="utama" href="%s" target="_blank" '
@@ -2837,7 +2852,7 @@ def bina_klinik():
             '<div class="klinik-pemisah"></div>'
             '<p class="klinik-nama">%s</p>'
             '%s'
-            '<p class="alamat">%s</p>'
+            '%s'
             '%s'
             '</article>' % (
                 esc(k.get("negeri", "")), esc(k.get("jenis", "")), esc(carian),
@@ -2846,7 +2861,7 @@ def bina_klinik():
                 esc(k.get("klinik", "").upper()),                  # nama klinik sebagai baris kedua
                 ('<p class="klinik-ahli"><span>%s</span> %s</p>'
                  % (esc("No. Ahli"), esc(k["no_ahli"]))) if k.get("no_ahli") else "",
-                baris_alamat,
+                ('<p class="alamat">%s</p>' % baris_alamat) if baris_alamat else "",
                 _tindakan))
 
     # --- kad nama ahli yang keahliannya telah tamat (galakan pembaharuan) ---
