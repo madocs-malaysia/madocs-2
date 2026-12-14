@@ -33,6 +33,8 @@ def nama_paparan(nama: str) -> str:
     n = " ".join((t[0].upper() + t[1:]) if t and t[0].islower() else t for t in n.split(" "))
     n = re.sub(r"\ba/l\b", "A/L", n, flags=re.I)
     n = re.sub(r"\ba/p\b", "A/P", n, flags=re.I)
+    n = re.sub(r"(?<=\s)[Bb]\.?(?=\s)", "Bin", n)      # "b" / "B." -> Bin
+    n = re.sub(r"(?<=\s)[Bb][Tt]\.?(?=\s)", "Binti", n)  # "bt" -> Binti
     n = re.sub(r"\bbin\b", "Bin", n)
     n = re.sub(r"\bbinti\b", "Binti", n)
     if not n.lower().startswith("dr"):
