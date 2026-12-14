@@ -2853,14 +2853,11 @@ def bina_klinik():
             '<p class="klinik-nama">%s</p>'
             '%s'
             '%s'
-            '%s'
             '</article>' % (
                 esc(k.get("negeri", "")), esc(k.get("jenis", "")), esc(carian),
                 "<br>".join(_elak_gantung(esc(x)) for x in _semua_dr),   # nama doktor dahulu
                 caps(k),                                            # lencana di kanan nama
                 esc(k.get("klinik", "")),                          # nama klinik (CSS uppercase)
-                ('<p class="klinik-ahli"><span>%s</span> %s</p>'
-                 % (esc("No. Ahli"), esc(k["no_ahli"]))) if k.get("no_ahli") else "",
                 ('<p class="alamat">%s</p>' % baris_alamat) if baris_alamat else "",
                 _tindakan))
 
