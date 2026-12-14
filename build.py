@@ -2841,7 +2841,7 @@ def bina_klinik():
             '%s'
             '</article>' % (
                 esc(k.get("negeri", "")), esc(k.get("jenis", "")), esc(carian),
-                "<br>".join(esc(x) for x in _semua_dr),           # nama doktor dahulu
+                "<br>".join(_elak_gantung(esc(x)) for x in _semua_dr),   # nama doktor dahulu
                 caps(k),                                            # lencana di kanan nama
                 esc(k.get("klinik", "").upper()),                  # nama klinik sebagai baris kedua
                 ('<p class="klinik-ahli"><span>%s</span> %s</p>'
