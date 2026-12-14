@@ -1877,7 +1877,7 @@ a.chip-peta:hover{background:#fdf3f5;border-color:#dfbcc4;text-decoration:none}
 /* Masonry diaktifkan oleh app.js selepas tinggi kad diukur (elak lompatan awal) */
 .klinik-grid.mason{grid-auto-rows:6px}
 .klinik-grid.mason > article.klinik{margin-bottom:14px}
-.klinik{border:1px solid #e7eaf0;border-radius:14px;padding:16px 17px;background:#fff;
+.klinik{border:1px solid #e7eaf0;border-radius:14px;padding:16px 17px 22px;background:#fff;
   display:flex;flex-direction:column;gap:7px}
 .klinik h2{margin:0;font-size:17px;color:#330911;letter-spacing:-.01em;line-height:1.25}
 .klinik .doktor{margin:0;font-size:13.5px;color:#8a1430;font-weight:600}
@@ -1960,8 +1960,14 @@ a.chip-peta:hover{background:#fdf3f5;border-color:#dfbcc4;text-decoration:none}
 .klinik .klinik-ahli{margin:5px 0 0;font-size:11.5px;letter-spacing:.06em;color:#a08b90;
   text-transform:uppercase}
 .klinik .khidmat,.klinik .tindakan{justify-content:center}
-.klinik .tindakan{margin-top:14px;padding-top:0}
-.klinik .tindakan a{font-size:15px;padding:11px 18px}
+.klinik .tindakan{margin:12px 0 6px;padding-top:0}
+/* Pautan peta: teks bergaris bawah, bukan butang penuh */
+.klinik .tindakan a,
+.klinik .tindakan a.utama{background:none;border:0;color:#8a0b22;text-decoration:underline;
+  text-underline-offset:3px;text-decoration-thickness:1px;font-size:13.5px;font-weight:600;
+  padding:0;letter-spacing:.01em}
+.klinik .tindakan a:hover,
+.klinik .tindakan a.utama:hover{color:#5c0818;text-decoration-thickness:2px}
 /* Butang pendaftaran yang sudah ditutup */
 .btn-tutup{display:inline-flex;align-items:center;justify-content:center;gap:8px;
   background:#d9cdd0;color:#6b5a5d;border:1px solid #c9b8bc;cursor:not-allowed;
