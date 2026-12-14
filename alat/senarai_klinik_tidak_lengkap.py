@@ -16,9 +16,9 @@ ROOT = pathlib.Path("/home/ubuntu/madocs-site")
 D = json.loads((ROOT / "data" / "klinik.json").read_text(encoding="utf-8"))
 KL = D["klinik"]
 
-TAJUK = ["#", "Nama klinik", "Doktor", "Negeri", "Kawasan",
-         "Alamat dalam daftar (jika ada)", "Alamat betul (isi di sini)", "Catatan"]
-LEBAR = [4, 34, 26, 16, 16, 44, 44, 34]
+TAJUK = ["ID", "Nama klinik", "Doktor", "Negeri", "Alamat dalam daftar (rujukan)",
+         "Alamat betul (isi di sini)", "Catatan"]
+LEBAR = [7, 40, 30, 16, 46, 50, 40]
 
 
 def sumber(k):
@@ -35,19 +35,23 @@ def tulis(ws, baris):
         c.font = Font(bold=True, color="FFFFFF")
         c.fill = PatternFill("solid", fgColor="8A0B22")
         c.alignment = Alignment(vertical="center", wrap_text=True)
-    for i, k in enumerate(baris, 1):
-        ws.append([i, k.get("klinik", ""), k.get("doktor", ""), k.get("negeri", ""),
-                   k.get("kawasan", ""), (k.get("alamat") or "").strip(), "",
-                   k.get("sebab_alamat") or ""])
+    for k in baris:
+        ws.append([k.get("id", ""), k.get("klinik", ""), k.get("doktor", ""), k.get("negeri", ""),
+                   (k.get("alamat") or "").strip(), "", k.get("sebab_alamat") or ""])
     sempadan = Border(*[Side(style="thin", color="D9C7CB")] * 4)
+    isi_al = PatternFill("solid", fgColor="FFF6E5")
     for r in ws.iter_rows(min_row=2, max_row=ws.max_row):
         for c in r:
             c.alignment = Alignment(vertical="top", wrap_text=True)
             c.border = sempadan
+        r[0].font = Font(bold=True, color="8A0B22")   # ID — jangan ubah
+        r[1].font = Font(bold=True)                    # nama klinik — boleh ubah
+        r[5].fill = isi_al                             # ruang alamat
     for i, w in enumerate(LEBAR, 1):
         ws.column_dimensions[get_column_letter(i)].width = w
-    ws.freeze_panes = "A2"
-    ws.row_dimensions[1].height = 30
+    ws.freeze_panes = "B2"
+    ws.row_dimensions[1].height = 32
+    ws.auto_filter.ref = ws.dimensions
 
 
 def main() -> int:

@@ -19,7 +19,8 @@
    "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
    "status_alamat": "tiada",
    "nama_unik": false,
-   "bandar": ""
+   "bandar": "",
+   "id": "K01"
   },
   {
    "klinik": "Klinik Adham (Cawangan Bandar Baru Uda)",
@@ -35,7 +36,8 @@
    "bandar": "JOHOR BAHRU",
    "status_alamat": "yakin",
    "nama_unik": false,
-   "sebab_alamat": ""
+   "sebab_alamat": "",
+   "id": "K02"
   },
   {
    "klinik": "Klinik Afaf",
@@ -51,7 +53,8 @@
    "bandar": "JOHOR BAHRU",
    "status_alamat": "yakin",
    "nama_unik": true,
-   "sebab_alamat": ""
+   "sebab_alamat": "",
+   "id": "K03"
   },
   {
    "klinik": "Klinik An-Najjah, Taman Cantik",
@@ -67,7 +70,8 @@
    "bandar": "KULAI",
    "status_alamat": "yakin",
    "nama_unik": true,
-   "sebab_alamat": ""
+   "sebab_alamat": "",
+   "id": "K04"
   },
   {
    "klinik": "Klinik Haafilah Taman Sri Kluang",
@@ -83,7 +87,8 @@
    "bandar": "KLUANG",
    "status_alamat": "yakin",
    "nama_unik": false,
-   "sebab_alamat": ""
+   "sebab_alamat": "",
+   "id": "K05"
   },
   {
    "klinik": "Klinik Kurnia, Taman Orchard Heights",
@@ -102,7 +107,8 @@
    "status_alamat": "tiada",
    "nama_unik": false,
    "jawatan": "Ahli Jawatankuasa",
-   "bandar": ""
+   "bandar": "",
+   "id": "K06"
   },
   {
    "klinik": "Klinik Mutalib, Yong Peng",
@@ -120,7 +126,8 @@
    "poskod": "83700",
    "bandar": "YONG PENG",
    "alamat_ahli": true,
-   "dikemas": "2026-12-09"
+   "dikemas": "2026-12-09",
+   "id": "K07"
   },
   {
    "klinik": "Klinik Nur Jannah",
@@ -133,7 +140,8 @@
    "jenis": "Klinik swasta",
    "status_alamat": "tiada",
    "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
-   "nama_unik": false
+   "nama_unik": false,
+   "id": "K08"
   },
   {
    "klinik": "Klinik Renga, Bandar Baru Permas Jaya",
@@ -149,7 +157,8 @@
    "bandar": "MASAI",
    "status_alamat": "yakin",
    "nama_unik": false,
-   "sebab_alamat": ""
+   "sebab_alamat": "",
+   "id": "K09"
   },
   {
    "klinik": "Medica Clinic & Surgery 71",
@@ -167,7 +176,8 @@
    "dikemas": "2026-12-10",
    "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
    "status_alamat": "tiada",
-   "nama_unik": false
+   "nama_unik": false,
+   "id": "K10"
   },
   {
    "klinik": "Poliklinik Bio-Sucinas, Johor Bahru",
@@ -183,7 +193,8 @@
    "bandar": "JOHOR BAHRU",
    "status_alamat": "yakin",
    "nama_unik": false,
-   "sebab_alamat": ""
+   "sebab_alamat": "",
+   "id": "K11"
   },
   {
    "klinik": "Poliklinik QMS Pontian",
@@ -199,7 +210,8 @@
    "bandar": "BENUT",
    "status_alamat": "yakin",
    "nama_unik": false,
-   "sebab_alamat": ""
+   "sebab_alamat": "",
+   "id": "K12"
   },
   {
    "klinik": "U.n.i Klinik Bakri, Muar",
@@ -217,7 +229,8 @@
    "poskod": "84200",
    "bandar": "",
    "alamat_ahli": true,
-   "dikemas": "2026-12-09"
+   "dikemas": "2026-12-09",
+   "id": "K13"
   },
   {
    "klinik": "Hawa Lavender Clinic Pinang Tunggal",
@@ -233,7 +246,8 @@
    "bandar": "SUNGAI PETANI",
    "status_alamat": "yakin",
    "nama_unik": true,
-   "sebab_alamat": ""
+   "sebab_alamat": "",
+   "id": "K14"
   },
   {
    "klinik": "Pantai Hospital Laguna Merbok",
@@ -252,7 +266,8 @@
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
    "status_alamat": "tiada",
    "nama_unik": true,
-   "jawatan": "Ahli Jawatankuasa"
+   "jawatan": "Ahli Jawatankuasa",
+   "id": "K15"
   },
   {
    "klinik": "Pantai Hospital Sungai Petani",
@@ -265,7 +280,8 @@
    "jenis": "Hospital swasta",
    "status_alamat": "tiada",
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
-   "nama_unik": true
+   "nama_unik": true,
+   "id": "K16"
   },
   {
    "klinik": "JKN Kelantan’s",
@@ -278,7 +294,8 @@
    "jenis": "Pejabat Kesihatan KKM",
    "status_alamat": "tiada",
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
-   "nama_unik": true
+   "nama_unik": true,
+   "id": "K17"
   },
   {
    "klinik": "Klinik Primee Gua Musang Sdn Bhd Taman Mesra",
@@ -294,7 +311,8 @@
    "bandar": "KOTA BHARU",
    "status_alamat": "yakin",
    "nama_unik": true,
-   "sebab_alamat": ""
+   "sebab_alamat": "",
+   "id": "K18"
   },
   {
    "klinik": "Pejabat Timbalan Pengarah (infrastruktur&aset) Hospital Pakar Universiti Sains Malaysia",
@@ -307,7 +325,8 @@
    "jenis": "Hospital KKM",
    "status_alamat": "tiada",
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
-   "nama_unik": true
+   "nama_unik": true,
+   "id": "K19"
   },
   {
    "klinik": "Pusat Rawatan Alfarhain 24jam Kok Lanas",
@@ -324,7 +343,8 @@
    "status_alamat": "yakin",
    "nama_unik": true,
    "jawatan": "Ahli Jawatankuasa",
-   "sebab_alamat": ""
+   "sebab_alamat": "",
+   "id": "K20"
   },
   {
    "klinik": "Klinik Archimed",
@@ -340,7 +360,8 @@
    "bandar": "KUALA LUMPUR",
    "status_alamat": "yakin",
    "nama_unik": true,
-   "sebab_alamat": ""
+   "sebab_alamat": "",
+   "id": "K21"
   },
   {
    "klinik": "Klinik As-Salam 24 Jam Lembah Keramat",
@@ -358,7 +379,8 @@
    "dikemas": "2026-12-08",
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
    "status_alamat": "tiada",
-   "nama_unik": true
+   "nama_unik": true,
+   "id": "K22"
   },
   {
    "klinik": "Klinik Mediviron, Klang",
@@ -376,7 +398,8 @@
    "sebab_alamat": "Poskod MOH 81100 ialah Johor, bukan Kuala Lumpur",
    "status_alamat": "tiada",
    "nama_unik": true,
-   "bandar": ""
+   "bandar": "",
+   "id": "K23"
   },
   {
    "klinik": "Klinik Pertama @ Wangsa Maju",
@@ -394,7 +417,8 @@
    "dikemas": "2026-12-10",
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
    "status_alamat": "tiada",
-   "nama_unik": true
+   "nama_unik": true,
+   "id": "K24"
   },
   {
    "klinik": "Klinik Pusrawi Batu Muda",
@@ -412,7 +436,8 @@
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
    "status_alamat": "tiada",
    "nama_unik": true,
-   "bandar": ""
+   "bandar": "",
+   "id": "K25"
   },
   {
    "klinik": "Klinik Zenmed",
@@ -428,7 +453,8 @@
    "bandar": "KUALA LUMPUR",
    "status_alamat": "yakin",
    "nama_unik": true,
-   "sebab_alamat": ""
+   "sebab_alamat": "",
+   "id": "K26"
   },
   {
    "klinik": "Pantai Hospital Klang",
@@ -448,7 +474,8 @@
    "nama_unik": true,
    "jawatan": "Ahli Jawatankuasa",
    "instructor": true,
-   "bandar": ""
+   "bandar": "",
+   "id": "K27"
   },
   {
    "klinik": "Poliklinik An-Nisa, Cheras",
@@ -464,7 +491,8 @@
    "bandar": "SUNGAI PETANI",
    "status_alamat": "tiada",
    "nama_unik": true,
-   "sebab_alamat": "Poskod tidak lengkap — alamat tidak dapat disahkan"
+   "sebab_alamat": "Poskod tidak lengkap — alamat tidak dapat disahkan",
+   "id": "K28"
   },
   {
    "klinik": "Premier Clinic",
@@ -477,7 +505,8 @@
    "jenis": "Klinik swasta",
    "status_alamat": "tiada",
    "sebab_alamat": "Poskod MOH 86000 ialah Johor, bukan Kuala Lumpur",
-   "nama_unik": true
+   "nama_unik": true,
+   "id": "K29"
   },
   {
    "klinik": "We-Care Clinic( Hq & Surgical Centre) Kuala Lumpur.",
@@ -490,7 +519,8 @@
    "jenis": "Klinik swasta",
    "status_alamat": "tiada",
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
-   "nama_unik": true
+   "nama_unik": true,
+   "id": "K30"
   },
   {
    "klinik": "We-Care Clinic, Ukay Boulevard",
@@ -508,7 +538,8 @@
    "sebab_alamat": "Poskod MOH 30020 ialah Perak, bukan Kuala Lumpur",
    "status_alamat": "tiada",
    "nama_unik": true,
-   "bandar": ""
+   "bandar": "",
+   "id": "K31"
   },
   {
    "klinik": "Klinik Amal dan Surgeri Sdn. Bhd",
@@ -524,7 +555,8 @@
    "bandar": "MELAKA",
    "status_alamat": "yakin",
    "nama_unik": true,
-   "sebab_alamat": ""
+   "sebab_alamat": "",
+   "id": "K32"
   },
   {
    "klinik": "Poliklinik Hidayah Batu Berendam",
@@ -542,7 +574,8 @@
    "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
    "status_alamat": "tiada",
    "nama_unik": false,
-   "bandar": ""
+   "bandar": "",
+   "id": "K33"
   },
   {
    "klinik": "Careplus Chye Clinic, Kepong, Kl",
@@ -560,7 +593,8 @@
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
    "status_alamat": "tiada",
    "nama_unik": true,
-   "bandar": ""
+   "bandar": "",
+   "id": "K34"
   },
   {
    "klinik": "K Clinic",
@@ -578,7 +612,8 @@
    "sebab_alamat": "Poskod MOH 98700 ialah Sarawak, bukan Negeri Sembilan",
    "status_alamat": "tiada",
    "nama_unik": true,
-   "bandar": ""
+   "bandar": "",
+   "id": "K35"
   },
   {
    "klinik": "Klinik Dr Othman",
@@ -596,7 +631,8 @@
    "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
    "status_alamat": "tiada",
    "nama_unik": false,
-   "bandar": ""
+   "bandar": "",
+   "id": "K36"
   },
   {
    "klinik": "Klinik Dr. Mohd Saiful",
@@ -615,7 +651,8 @@
    "status_alamat": "tiada",
    "nama_unik": true,
    "jawatan": "Ahli Jawatankuasa",
-   "bandar": ""
+   "bandar": "",
+   "id": "K37"
   },
   {
    "klinik": "Klinik Usraa Taman Bandar Senawang, Seremban",
@@ -631,7 +668,8 @@
    "bandar": "SEREMBAN",
    "status_alamat": "yakin",
    "nama_unik": false,
-   "sebab_alamat": ""
+   "sebab_alamat": "",
+   "id": "K38"
   },
   {
    "klinik": "Klinik Usraa, Taman Bandar Senawang, Seremban",
@@ -648,7 +686,8 @@
    "alamat_ahli": true,
    "dikemas": "2026-12-08",
    "status_alamat": "yakin",
-   "nama_unik": false
+   "nama_unik": false,
+   "id": "K39"
   },
   {
    "klinik": "Hospital Tengku Ampuan Afzan (Htaa)",
@@ -661,7 +700,8 @@
    "jenis": "Hospital KKM",
    "status_alamat": "tiada",
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
-   "nama_unik": true
+   "nama_unik": true,
+   "id": "K40"
   },
   {
    "klinik": "Klinik As-Salam Indera Mahkota",
@@ -679,7 +719,8 @@
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
    "status_alamat": "tiada",
    "nama_unik": true,
-   "bandar": ""
+   "bandar": "",
+   "id": "K41"
   },
   {
    "klinik": "Klinik Perubatan Hijraa Kuantan",
@@ -697,7 +738,8 @@
    "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
    "status_alamat": "tiada",
    "nama_unik": false,
-   "bandar": ""
+   "bandar": "",
+   "id": "K42"
   },
   {
    "klinik": "Klinik Sulaiman Temerloh",
@@ -710,7 +752,8 @@
    "jenis": "Klinik swasta",
    "status_alamat": "tiada",
    "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
-   "nama_unik": false
+   "nama_unik": false,
+   "id": "K43"
   },
   {
    "klinik": "Klinik Syed Badaruddin Sdn Bhd",
@@ -723,7 +766,8 @@
    "jenis": "Klinik swasta",
    "status_alamat": "tiada",
    "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
-   "nama_unik": false
+   "nama_unik": false,
+   "id": "K44"
   },
   {
    "klinik": "Klinik Pantai Medic",
@@ -739,7 +783,8 @@
    "bandar": "PANTAI REMIS",
    "status_alamat": "yakin",
    "nama_unik": true,
-   "sebab_alamat": ""
+   "sebab_alamat": "",
+   "id": "K45"
   },
   {
    "klinik": "Klinik Refflesia",
@@ -756,7 +801,8 @@
    "bandar": "KANGAR",
    "status_alamat": "yakin",
    "nama_unik": true,
-   "sebab_alamat": ""
+   "sebab_alamat": "",
+   "id": "K46"
   },
   {
    "klinik": "Hospital Kepala Batas",
@@ -774,7 +820,8 @@
    "poskod": "13200",
    "bandar": "",
    "alamat_ahli": true,
-   "dikemas": "2026-12-09"
+   "dikemas": "2026-12-09",
+   "id": "K47"
   },
   {
    "klinik": "Klinik Brunei",
@@ -791,7 +838,8 @@
    "status_alamat": "yakin",
    "nama_unik": true,
    "jawatan": "Ahli Jawatankuasa",
-   "sebab_alamat": ""
+   "sebab_alamat": "",
+   "id": "K48"
   },
   {
    "klinik": "Klinik Rawatan Dr Mahmud Butterworth",
@@ -807,7 +855,8 @@
    "bandar": "BUTTERWORTH",
    "status_alamat": "yakin",
    "nama_unik": false,
-   "sebab_alamat": ""
+   "sebab_alamat": "",
+   "id": "K49"
   },
   {
    "klinik": "Penang General Hospital",
@@ -820,7 +869,8 @@
    "jenis": "Hospital KKM",
    "status_alamat": "tiada",
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
-   "nama_unik": true
+   "nama_unik": true,
+   "id": "K50"
   },
   {
    "klinik": "Iclear Wellness, Ioi Conezion",
@@ -833,7 +883,8 @@
    "jenis": "Klinik swasta",
    "status_alamat": "tiada",
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
-   "nama_unik": true
+   "nama_unik": true,
+   "id": "K51"
   },
   {
    "klinik": "Klinik Medinoura",
@@ -851,7 +902,8 @@
    "sebab_alamat": "Poskod MOH 71800 ialah Negeri Sembilan, bukan Putrajaya",
    "status_alamat": "tiada",
    "nama_unik": true,
-   "bandar": ""
+   "bandar": "",
+   "id": "K52"
   },
   {
    "klinik": "Carepoint Clinic, Universiti Plaza",
@@ -867,7 +919,8 @@
    "bandar": "KOTA KINABALU",
    "status_alamat": "yakin",
    "nama_unik": false,
-   "sebab_alamat": ""
+   "sebab_alamat": "",
+   "id": "K53"
   },
   {
    "klinik": "Klinik Dr Ajie",
@@ -885,7 +938,8 @@
    "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
    "status_alamat": "tiada",
    "nama_unik": false,
-   "bandar": ""
+   "bandar": "",
+   "id": "K54"
   },
   {
    "klinik": "Klinik Sabah Kota Kinabalu",
@@ -901,7 +955,8 @@
    "nama_unik": true,
    "alamat": "8 JALAN PANTAI (TINGKAT 1)",
    "poskod": "88000",
-   "bandar": "KOTA KINABALU"
+   "bandar": "KOTA KINABALU",
+   "id": "K55"
   },
   {
    "klinik": "Poliklinik Tmc Sdn Bhd",
@@ -917,7 +972,8 @@
    "bandar": "KENINGAU",
    "status_alamat": "yakin",
    "nama_unik": false,
-   "sebab_alamat": ""
+   "sebab_alamat": "",
+   "id": "K56"
   },
   {
    "klinik": "U.n.i Klinik Kota Kinabalu",
@@ -933,7 +989,8 @@
    "bandar": "KOTA KINABALU",
    "status_alamat": "yakin",
    "nama_unik": false,
-   "sebab_alamat": ""
+   "sebab_alamat": "",
+   "id": "K57"
   },
   {
    "klinik": "U.n.i Klinik Miri",
@@ -951,7 +1008,8 @@
    "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
    "status_alamat": "tiada",
    "nama_unik": false,
-   "bandar": ""
+   "bandar": "",
+   "id": "K58"
   },
   {
    "klinik": "Greenland Clinic",
@@ -965,7 +1023,8 @@
    "jawatan": "Penolong Setiausaha",
    "status_alamat": "tiada",
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
-   "nama_unik": true
+   "nama_unik": true,
+   "id": "K59"
   },
   {
    "klinik": "Klinik Amani, Semenyih",
@@ -983,7 +1042,8 @@
    "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
    "status_alamat": "tiada",
    "nama_unik": false,
-   "bandar": ""
+   "bandar": "",
+   "id": "K60"
   },
   {
    "klinik": "Klinik Careclinics Bandar Baru Bangi",
@@ -999,7 +1059,8 @@
    "bandar": "BANDAR BARU BANGI",
    "status_alamat": "yakin",
    "nama_unik": false,
-   "sebab_alamat": ""
+   "sebab_alamat": "",
+   "id": "K61"
   },
   {
    "klinik": "Klinik Daddy Selayang",
@@ -1017,7 +1078,8 @@
    "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
    "status_alamat": "tiada",
    "nama_unik": false,
-   "bandar": ""
+   "bandar": "",
+   "id": "K62"
   },
   {
    "klinik": "Klinik Dr Hasbi Puchong",
@@ -1037,7 +1099,8 @@
    "nama_unik": true,
    "jawatan": "Ahli Jawatankuasa",
    "instructor": true,
-   "bandar": ""
+   "bandar": "",
+   "id": "K63"
   },
   {
    "klinik": "Klinik Golden, Taman Sri Gombak",
@@ -1055,7 +1118,8 @@
    "alamat_ahli": true,
    "dikemas": "2026-12-09",
    "status_alamat": "yakin",
-   "nama_unik": false
+   "nama_unik": false,
+   "id": "K64"
   },
   {
    "klinik": "Klinik Kaseh Ampang",
@@ -1072,7 +1136,8 @@
    "status_alamat": "yakin",
    "nama_unik": false,
    "jawatan": "Timbalan Presiden",
-   "sebab_alamat": ""
+   "sebab_alamat": "",
+   "id": "K65"
   },
   {
    "klinik": "Klinik Medi Pesona",
@@ -1090,7 +1155,8 @@
    "sebab_alamat": "Poskod MOH 59000 ialah Kuala Lumpur, bukan Selangor",
    "status_alamat": "tiada",
    "nama_unik": true,
-   "bandar": ""
+   "bandar": "",
+   "id": "K66"
   },
   {
    "klinik": "Klinik Noorhajar",
@@ -1108,7 +1174,8 @@
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
    "status_alamat": "tiada",
    "nama_unik": true,
-   "bandar": ""
+   "bandar": "",
+   "id": "K67"
   },
   {
    "klinik": "Klinik Ros dan Rakan-Rakan, Sepang",
@@ -1124,7 +1191,8 @@
    "bandar": "SEPANG",
    "status_alamat": "yakin",
    "nama_unik": false,
-   "sebab_alamat": ""
+   "sebab_alamat": "",
+   "id": "K68"
   },
   {
    "klinik": "Klinik Rumi Prima Saujana",
@@ -1142,7 +1210,8 @@
    "dikemas": "2026-12-08",
    "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
    "status_alamat": "tiada",
-   "nama_unik": false
+   "nama_unik": false,
+   "id": "K69"
   },
   {
    "klinik": "Klinik Safamedic Hulu Langat",
@@ -1160,7 +1229,8 @@
    "dikemas": "2026-12-08",
    "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
    "status_alamat": "tiada",
-   "jawatan": "Ahli Jawatankuasa"
+   "jawatan": "Ahli Jawatankuasa",
+   "id": "K70"
   },
   {
    "klinik": "Klinik Salam Kajang Utama",
@@ -1177,7 +1247,8 @@
    "alamat_ahli": true,
    "dikemas": "2026-12-08",
    "status_alamat": "yakin",
-   "nama_unik": false
+   "nama_unik": false,
+   "id": "K71"
   },
   {
    "klinik": "Klinik Sejahtera Jinjang Utara",
@@ -1196,7 +1267,8 @@
    "alamat": "3495, Garden Street, Jinjang North",
    "poskod": "52000",
    "bandar": "",
-   "alamat_ahli": true
+   "alamat_ahli": true,
+   "id": "K72"
   },
   {
    "klinik": "Klinik Sejahtera Rawang",
@@ -1215,7 +1287,8 @@
    "jawatan": "Presiden",
    "instructor": true,
    "sebab_alamat": "",
-   "alamat_ahli": true
+   "alamat_ahli": true,
+   "id": "K73"
   },
   {
    "klinik": "Klinik tuah shah alam",
@@ -1228,7 +1301,8 @@
    "jenis": "Klinik swasta",
    "status_alamat": "tiada",
    "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
-   "nama_unik": false
+   "nama_unik": false,
+   "id": "K74"
   },
   {
    "klinik": "Klinik Utama 24 Jam Seksyen 7 Bangi",
@@ -1246,7 +1320,8 @@
    "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
    "status_alamat": "tiada",
    "nama_unik": false,
-   "bandar": ""
+   "bandar": "",
+   "id": "K75"
   },
   {
    "klinik": "Poliklinik & Surgeri DR Halimah",
@@ -1264,7 +1339,8 @@
    "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
    "status_alamat": "tiada",
    "nama_unik": false,
-   "bandar": ""
+   "bandar": "",
+   "id": "K76"
   },
   {
    "klinik": "Poliklinik Anis Subang Jaya",
@@ -1282,7 +1358,8 @@
    "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
    "status_alamat": "tiada",
    "nama_unik": false,
-   "bandar": ""
+   "bandar": "",
+   "id": "K77"
   },
   {
    "klinik": "We-Care Clinic Ampang",
@@ -1301,7 +1378,8 @@
    "lat": 3.205801,
    "lng": 101.757023,
    "jawatan": "Setiausaha Agung",
-   "instructor": true
+   "instructor": true,
+   "id": "K78"
   },
   {
    "klinik": "Work AT Brunei",
@@ -1314,7 +1392,8 @@
    "jenis": "Fasiliti lain",
    "status_alamat": "tiada",
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
-   "nama_unik": true
+   "nama_unik": true,
+   "id": "K79"
   },
   {
    "klinik": "Hospital Kemaman",
@@ -1333,7 +1412,8 @@
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
    "status_alamat": "tiada",
    "nama_unik": true,
-   "penasihat": true
+   "penasihat": true,
+   "id": "K80"
   },
   {
    "klinik": "Klinik ihsan",
@@ -1351,7 +1431,8 @@
    "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
    "status_alamat": "tiada",
    "nama_unik": false,
-   "bandar": ""
+   "bandar": "",
+   "id": "K81"
   },
   {
    "klinik": "Klinik Ikram Gong Badak",
@@ -1369,7 +1450,8 @@
    "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
    "status_alamat": "tiada",
    "nama_unik": false,
-   "bandar": ""
+   "bandar": "",
+   "id": "K82"
   },
   {
    "klinik": "Klinik Nurfa",
@@ -1385,7 +1467,8 @@
    "bandar": "KUALA BERANG",
    "status_alamat": "yakin",
    "nama_unik": true,
-   "sebab_alamat": ""
+   "sebab_alamat": "",
+   "id": "K83"
   },
   {
    "klinik": "Klinik Perubatan Hijraa Batu Rakit",
@@ -1403,7 +1486,8 @@
    "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
    "status_alamat": "tiada",
    "nama_unik": false,
-   "bandar": ""
+   "bandar": "",
+   "id": "K84"
   },
   {
    "klinik": "Klinik Perubatan Hijraa Chendering",
@@ -1421,7 +1505,8 @@
    "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
    "status_alamat": "tiada",
    "nama_unik": false,
-   "bandar": ""
+   "bandar": "",
+   "id": "K85"
   },
   {
    "klinik": "Klinik Perubatan Hijraa, Jerteh",
@@ -1439,7 +1524,8 @@
    "nama_unik": false,
    "alamat": "LOT 60175 & 60176, TINGKAT BAWAH, JLN GONG NERING, KG DARANG BUAYA",
    "poskod": "22000",
-   "bandar": "JERTEH"
+   "bandar": "JERTEH",
+   "id": "K86"
   },
   {
    "klinik": "KPJ Kluang Specialist Hospital",
@@ -1452,7 +1538,8 @@
    "jenis": "Hospital swasta",
    "status_alamat": "tiada",
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
-   "nama_unik": true
+   "nama_unik": true,
+   "id": "K87"
   },
   {
    "klinik": "Unit penjagaan luka hospital kemaman",
@@ -1470,7 +1557,8 @@
    "dikemas": "2026-12-09",
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
    "status_alamat": "tiada",
-   "nama_unik": true
+   "nama_unik": true,
+   "id": "K88"
   }
  ],
  "alamat_diisi": 70
