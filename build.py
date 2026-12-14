@@ -2666,6 +2666,13 @@ def srcset_galeri(src: str) -> tuple:
     return _calon_srcset(src, "(max-width: 640px) 45vw, (max-width: 1024px) 31vw, 320px")
 
 
+def _bersih_teks(s: str) -> str:
+    """Buang ruang berganda dan koma bertindan di hujung segmen alamat."""
+    s = re.sub(r"\s+", " ", (s or "")).strip()
+    s = re.sub(r"\s*,\s*", ", ", s)
+    return s.strip(" ,")
+
+
 def _tanpa_nama_klinik(alamat: str, nama: str) -> str:
     """Buang nama klinik di awal alamat (sudah dipaparkan sebagai baris sendiri)."""
     if not alamat or not nama:
@@ -2752,10 +2759,10 @@ def bina_klinik():
                 break
             _al = ", ".join(_seg)
 
-        _bahagian = [_al] if _al else []
+        _bahagian = [_bersih_teks(_al)] if _al else []
         _poskod_bandar = " ".join(x for x in (_poskod, _bandar) if x)
         if _poskod_bandar:
-            _bahagian.append(_poskod_bandar.upper())
+            _bahagian.append(_bersih_teks(_poskod_bandar).upper())
         # Wilayah Persekutuan: jika bandar sudah "Kuala Lumpur"/"Putrajaya", negeri
         # tidak diulang; jika bandar lain (cth. Ampang), tulis "W.P. KUALA LUMPUR".
         if _negeri.lower().startswith("wilayah persekutuan"):
@@ -2763,8 +2770,9 @@ def bina_klinik():
             if _bandar.strip().lower() != _wp_bandar:
                 _bahagian.append("W.P. " + _wp_bandar.upper())
         elif _negeri:
-            _bahagian.append(_negeri.upper())
-        alamat_penuh = ", ".join(x for x in _bahagian if x)
+            _bahagian.append(_bersih_teks(_negeri).upper())
+        _bahagian = [x for x in _bahagian if x]
+        alamat_penuh = ", ".join(_bahagian)
         if not _al:
             alamat_penuh = ""
         # Hanya alamat yang dipadankan dengan yakin (senarai fasiliti KKM) dipaparkan.
@@ -2773,9 +2781,13 @@ def bina_klinik():
         # hanya padanan KKM yang 'yakin' diterbitkan.
         _yakin = (bool(k.get("alamat_ahli")) or k.get("status_alamat") == "yakin") and bool(alamat_penuh)
         if _yakin:
-            baris_alamat = alamat_penuh
+            if len(_bahagian) > 1:
+                baris_alamat = (esc(_bahagian[0]) + '<span class="alamat-bawah">' +
+                                "<br>".join(esc(x) for x in _bahagian[1:]) + "</span>")
+            else:
+                baris_alamat = esc(_bahagian[0]) if _bahagian else ""
         else:
-            baris_alamat = "Alamat belum disahkan — sila hubungi urusetia MADOCS."
+            baris_alamat = esc("Alamat belum disahkan — sila hubungi urusetia MADOCS.")
         peta = "https://www.google.com/maps/search/?api=1&query=" + \
                urllib.parse.quote_plus(("%s %s %s" % (k.get("klinik", ""), k.get("kawasan", ""), k.get("negeri", ""))).strip())
         _boleh_peta = bool(_yakin and alamat_penuh) or bool(k.get("lat") and k.get("lng"))
@@ -2800,7 +2812,7 @@ def bina_klinik():
                 "<br>".join(esc(x) for x in _semua_dr),           # nama doktor dahulu
                 esc(k.get("klinik", "").upper()),                  # nama klinik sebagai baris kedua
                 caps(k),
-                esc(baris_alamat),
+                baris_alamat,
                 ('<div class="khidmat"><span>%s</span></div>' % esc(k["jenis"])) if k.get("jenis") else "",
                 _tindakan))
 

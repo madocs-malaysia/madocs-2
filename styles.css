@@ -1919,7 +1919,8 @@ a.chip-peta:hover{background:#fdf3f5;border-color:#dfbcc4;text-decoration:none}
 .klinik .klinik-nama{margin:3px 0 0;font-size:12px;font-weight:700;letter-spacing:.05em;
   text-transform:uppercase;color:#8a0b22;line-height:1.35}
 .klinik .caps{margin:7px 0 0}
-.klinik .alamat{margin:9px 0 0}
+.klinik .alamat{margin:9px 0 0;line-height:1.55}
+.klinik .alamat .alamat-bawah{display:block;margin-top:3px;color:#5b4a4d}
 @media (max-width:640px){
   .klinik h2{font-size:15.5px}
   .klinik .klinik-nama{font-size:11px}
