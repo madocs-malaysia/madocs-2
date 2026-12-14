@@ -2729,6 +2729,12 @@ def _kemas_alamat(alamat: str, negeri: str = "") -> str:
     if len(keluar) >= 2 and re.fullmatch(r"\d{5}", keluar[-2]) and \
             any(keluar[-1].lower().endswith(n.lower()) for n in _SENARAI_NEGERI):
         keluar = keluar[:-2] + [keluar[-2] + " " + keluar[-1]]
+    # "52100 KUALA LUMPUR, KUALA LUMPUR" -> buang negeri berulang di hujung
+    if len(keluar) >= 2:
+        for n in _SENARAI_NEGERI:
+            if keluar[-1].strip().lower() == n.lower() and keluar[-2].lower().endswith(n.lower()):
+                keluar = keluar[:-1]
+                break
     # Huruf besar seragam (majoriti alamat sedia ada dalam huruf besar)
     return ", ".join(keluar).upper()
 
