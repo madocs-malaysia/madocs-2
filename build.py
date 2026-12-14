@@ -2811,7 +2811,7 @@ def bina_klinik():
                          'rel="noopener">%s</a></div>' % (peta, esc("Cari nama klinik di peta")))
         kad.append(
             '<article class="klinik" data-negeri="%s" data-cari="%s">'
-            '<h2>%s%s</h2>'
+            '<h2>%s</h2>%s'
             '<div class="klinik-pemisah"></div>'
             '<p class="klinik-nama">%s</p>'
             '<p class="alamat">%s</p>'

@@ -1911,24 +1911,24 @@ a.chip-peta:hover{background:#fdf3f5;border-color:#dfbcc4;text-decoration:none}
 .cap-tamat{background:#f0f0f0;color:#6b6b6b;border:1px solid #d8d8d8}
 .kad-tamat .tindakan .utama{background:#8a1430;color:#fff}
 
-/* Kad klinik: nama doktor dahulu dan lebih besar, nama klinik sebagai baris kedua */
-.klinik h2{font-size:18px;font-weight:700;color:#330911;line-height:1.28;letter-spacing:-.01em;margin:0}
-.klinik .klinik-nama{margin:4px 0 0;font-size:14.5px;font-weight:700;letter-spacing:.04em;
+/* Kad klinik: susunan berpusat - nama, lencana, pemisah, nama klinik, alamat, butang */
+.klinik{text-align:center}
+.klinik h2{font-size:20px;font-weight:700;color:#330911;line-height:1.25;letter-spacing:-.01em;margin:0}
+.klinik .caps{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin:7px 0 0}
+.klinik .cap{font-size:12.5px;padding:4px 11px}
+.klinik .klinik-pemisah{border-top:1px solid #ece1e4;margin:8px -17px 9px}
+.klinik .klinik-nama{margin:0;font-size:16px;font-weight:700;letter-spacing:.04em;
   text-transform:uppercase;color:#8a0b22;line-height:1.35}
+.klinik .alamat{margin:7px 0 0;font-size:14px;line-height:1.5;color:#5b4a4d;
+  text-transform:uppercase;letter-spacing:.01em}
+.klinik .alamat .alamat-bawah{display:block;margin-top:3px;color:#6b5a5d}
+.klinik .khidmat,.klinik .tindakan{justify-content:center}
+.klinik .tindakan{margin-top:14px;padding-top:0}
+.klinik .tindakan a{font-size:15px;padding:11px 18px}
 /* Butang pendaftaran yang sudah ditutup */
 .btn-tutup{display:inline-flex;align-items:center;justify-content:center;gap:8px;
   background:#d9cdd0;color:#6b5a5d;border:1px solid #c9b8bc;cursor:not-allowed;
   pointer-events:none;text-decoration:none}
-.klinik{text-align:center}
-.klinik .klinik-pemisah{border-top:1px solid #ece1e4;margin:7px -17px 8px}
-.klinik h2{font-size:18.5px}
-.klinik .alamat{margin:6px 0 0}
-.klinik .tindakan{margin-top:12px;padding-top:0}
-.klinik h2 .caps{display:inline-flex;gap:6px;vertical-align:middle;margin:0 0 0 8px;justify-content:center}
-.klinik .khidmat,.klinik .tindakan{justify-content:center}
-.klinik .caps{margin:0}
-.klinik .alamat{margin:9px 0 0;line-height:1.55;font-size:12.5px;text-transform:uppercase;letter-spacing:.01em}
-.klinik .alamat .alamat-bawah{display:block;margin-top:3px;color:#5b4a4d}
 /* Butang berbingkai "Klinik Ahli" dalam navigasi */
 .desktop-nav a.nav-cta{border:1.5px solid #8a0b22;border-radius:6px;background:#fff;
   color:#5c0818;padding:11px 16px;line-height:1;letter-spacing:.05em}
@@ -1940,7 +1940,9 @@ a.chip-peta:hover{background:#fdf3f5;border-color:#dfbcc4;text-decoration:none}
   padding:13px 14px;text-align:center;color:#5c0818;font-weight:800}
 
 @media (max-width:640px){
-  .klinik h2{font-size:17px}
-  .klinik .klinik-nama{font-size:13.5px}
-  .klinik .alamat{font-size:12px}
+  .klinik h2{font-size:19px}
+  .klinik .klinik-nama{font-size:15px}
+  .klinik .alamat{font-size:13.5px}
+  .klinik .cap{font-size:12px}
+  .klinik .tindakan a{font-size:14.5px}
 }
