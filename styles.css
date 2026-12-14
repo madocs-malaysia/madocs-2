@@ -1918,16 +1918,23 @@ a.chip-peta:hover{background:#fdf3f5;border-color:#dfbcc4;text-decoration:none}
 .klinik h2{font-size:18px;font-weight:700;color:#330911;line-height:1.28;letter-spacing:-.01em;margin:0}
 .klinik .klinik-nama{margin:4px 0 0;font-size:14.5px;font-weight:700;letter-spacing:.04em;
   text-transform:uppercase;color:#8a0b22;line-height:1.35}
-.klinik h2 .caps{display:inline-flex;gap:6px;vertical-align:middle;margin:0 0 0 8px}
+/* Butang pendaftaran yang sudah ditutup */
+.btn-tutup{display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  background:#d9cdd0;color:#6b5a5d;border:1px solid #c9b8bc;cursor:not-allowed;
+  pointer-events:none;text-decoration:none}
+.klinik{text-align:center}
+.klinik h2 .caps{display:inline-flex;gap:6px;vertical-align:middle;margin:0 0 0 8px;justify-content:center}
+.klinik .khidmat,.klinik .tindakan{justify-content:center}
 .klinik .caps{margin:0}
 .klinik .alamat{margin:9px 0 0;line-height:1.55;font-size:12.5px;text-transform:uppercase;letter-spacing:.01em}
 .klinik .alamat .alamat-bawah{display:block;margin-top:3px;color:#5b4a4d}
 /* Butang berbingkai "Klinik Ahli" dalam navigasi */
 .desktop-nav a.nav-cta{border:1.5px solid #8a0b22;border-radius:6px;background:#fff;
   color:#5c0818;padding:11px 16px;line-height:1;letter-spacing:.05em}
-.desktop-nav a.nav-cta:hover{background:#5c0818;border-color:#5c0818;color:#fff}
 .desktop-nav a.nav-cta.active{color:#5c0818}
 .desktop-nav a.nav-cta.active:after{display:none}
+.desktop-nav a.nav-cta:hover,
+.desktop-nav a.nav-cta.active:hover{background:#5c0818;border-color:#5c0818;color:#fff}
 .mobile-nav a.mudah-cta{border:1.5px solid #8a0b22;border-radius:6px;margin:10px 0 4px;
   padding:13px 14px;text-align:center;color:#5c0818;font-weight:800}
 

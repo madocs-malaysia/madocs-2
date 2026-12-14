@@ -1645,7 +1645,14 @@ def bina_kursus_detail(k):
                                                       "address": {"@type": "PostalAddress", "addressCountry": "MY"}}}})
 
     borang = ""
-    if k.get("daftar_url") and not selesai:
+    _tutup = (k.get("status") or "").lower() in ("closed", "tutup", "batal")
+    if k.get("daftar_url") and _tutup:
+        borang = f"""<div class="card" id="daftar">
+        <h2>Pendaftaran</h2>
+        <p class="nota-isi">{esc(k.get("nota_status") or "Pendaftaran kursus ini telah ditutup.")}</p>
+        <p style="margin-top:16px"><span class="btn-hantar btn-tutup" aria-disabled="true" role="link">Pendaftaran Ditutup</span></p>
+      </div>"""
+    elif k.get("daftar_url") and not selesai:
         benam = ""
         if k.get("borang_embed"):
             benam = ('<div class="borang-embed"><iframe src="%s" title="Borang pendaftaran %s" '
