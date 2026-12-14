@@ -2724,7 +2724,9 @@ def bina_klinik():
             alamat_penuh = ""
         # Hanya alamat yang dipadankan dengan yakin (senarai fasiliti KKM) dipaparkan.
         # Entri lain: jangan terbitkan alamat yang belum disahkan.
-        _yakin = (k.get("status_alamat") == "yakin") and bool(alamat_penuh)
+        # Alamat dari borang keahlian ahli sendiri = paling dipercayai; jika tiada,
+        # hanya padanan KKM yang 'yakin' diterbitkan.
+        _yakin = (bool(k.get("alamat_ahli")) or k.get("status_alamat") == "yakin") and bool(alamat_penuh)
         if _yakin:
             baris_alamat = alamat_penuh
         else:
