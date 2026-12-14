@@ -2739,8 +2739,12 @@ def bina_klinik():
         _gabung = " ".join(x for x in (_pos, _ban) if x)
         if _gabung:
             _bahagian.append(_gabung)
-        if k.get("negeri") and k["negeri"].lower() not in _al.lower():
-            _bahagian.append(k["negeri"].upper())
+        _negeri = (k.get("negeri") or "").strip()
+        # Wilayah Persekutuan: bandar sudah membawa nama itu (52000 KUALA LUMPUR),
+        # jadi negeri tidak diulang pada baris alamat; ia kekal untuk penapis negeri.
+        if _negeri and not _negeri.lower().startswith("wilayah persekutuan") \
+                and _negeri.lower() not in _al.lower():
+            _bahagian.append(_negeri.upper())
         alamat_penuh = ", ".join(x for x in _bahagian if x)
         if not _al:
             alamat_penuh = ""

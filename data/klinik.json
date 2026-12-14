@@ -368,12 +368,12 @@
    "doktor_semua": [
     "Dr. Tee Lian Choon"
    ],
-   "negeri": "Kuala Lumpur",
+   "negeri": "Wilayah Persekutuan Kuala Lumpur",
    "kawasan": "",
    "jenis": "Klinik swasta",
    "alamat": "01-05, MEGAN LEGASI, NO. 357, JALAN KELANG LAMA",
    "poskod": "58000",
-   "bandar": "",
+   "bandar": "Kuala Lumpur",
    "status_alamat": "yakin",
    "nama_unik": true,
    "sebab_alamat": "",
@@ -385,12 +385,12 @@
    "doktor_semua": [
     "Dr. Syed Muhammad Syamim bin Syed Abdul Aziz"
    ],
-   "negeri": "Kuala Lumpur",
+   "negeri": "Wilayah Persekutuan Kuala Lumpur",
    "kawasan": "",
    "jenis": "Klinik swasta",
    "alamat": "NO. 16, JALAN AU 5C/14, TAMAN LEMBAH KERAMAT, 54200 KUALA LUMPUR",
    "poskod": "54200",
-   "bandar": "",
+   "bandar": "Kuala Lumpur",
    "alamat_ahli": true,
    "dikemas": "2026-12-08",
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
@@ -404,7 +404,7 @@
    "doktor_semua": [
     "Dr. Kamaliah Haron"
    ],
-   "negeri": "Kuala Lumpur",
+   "negeri": "Wilayah Persekutuan Kuala Lumpur",
    "kawasan": "",
    "jenis": "Klinik swasta",
    "alamat": "KLINIK MEDIVIRON , NO 4, JALAN DAMAI PERDANA 5/1A, BANDAR DAMAI PERDANA, CHERAS",
@@ -414,7 +414,7 @@
    "sebab_alamat": "Poskod MOH 81100 ialah Johor, bukan Kuala Lumpur",
    "status_alamat": "tiada",
    "nama_unik": true,
-   "bandar": "",
+   "bandar": "Kuala Lumpur",
    "id": "K23"
   },
   {
@@ -423,12 +423,12 @@
    "doktor_semua": [
     "Dr. Mohd Hidayathullah bin Sikkandar Bacha"
    ],
-   "negeri": "Kuala Lumpur",
+   "negeri": "Wilayah Persekutuan Kuala Lumpur",
    "kawasan": "",
    "jenis": "Klinik swasta",
    "alamat": "KLINIK PERTAMA NO. 20, JALAN 1A/27A, SEKSYEN 1, WANGSA MAJU, 53300 KUALA LUMPUR.",
    "poskod": "53300",
-   "bandar": "",
+   "bandar": "Kuala Lumpur",
    "alamat_ahli": true,
    "dikemas": "2026-12-10",
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
@@ -442,7 +442,7 @@
    "doktor_semua": [
     "Dr. Luqmanul Hakim bin Baharuddin"
    ],
-   "negeri": "Kuala Lumpur",
+   "negeri": "Wilayah Persekutuan Kuala Lumpur",
    "kawasan": "",
    "jenis": "Klinik swasta",
    "alamat": "KLINIK PUSRAWI BATU MUDA, NO 2A JALAN BATU MUDA TAMBAHAN 5, KAMPUNG BATU MUDA TAMBAHAN, 51100 KUALA LUMPUR",
@@ -452,7 +452,7 @@
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
    "status_alamat": "tiada",
    "nama_unik": true,
-   "bandar": "",
+   "bandar": "Kuala Lumpur",
    "id": "K25"
   },
   {
@@ -461,12 +461,12 @@
    "doktor_semua": [
     "Dr. Naveenkumar Thanggaya"
    ],
-   "negeri": "Kuala Lumpur",
+   "negeri": "Wilayah Persekutuan Kuala Lumpur",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "alamat": "36 (GF), MEDAN MAKMUR, JLN USAHAWAN, 53200 SETAPAK, WILAYAH PERSEKUTUAN KUALA LUMPUR",
+   "alamat": "36 (GF), MEDAN MAKMUR, JLN USAHAWAN, 53200 SETAPAK",
    "poskod": "53200",
-   "bandar": "",
+   "bandar": "Kuala Lumpur",
    "status_alamat": "yakin",
    "nama_unik": true,
    "sebab_alamat": "",
@@ -499,12 +499,12 @@
    "doktor_semua": [
     "Dr. Muhammad Nadzri bin Husain"
    ],
-   "negeri": "Kuala Lumpur",
+   "negeri": "Wilayah Persekutuan Kuala Lumpur",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "alamat": "NO 48, JALAN DWITASIK, DATARAN DWITASIK, BANDAR SRI PERMAISURI, 56000, CHERAS, WILAYAH PERSEKUTUAN KUALA LUMPUR",
+   "alamat": "NO 48, JALAN DWITASIK, DATARAN DWITASIK, BANDAR SRI PERMAISURI, 56000, CHERAS",
    "poskod": "56000",
-   "bandar": "",
+   "bandar": "Kuala Lumpur",
    "status_alamat": "yakin",
    "nama_unik": true,
    "sebab_alamat": "",
@@ -535,17 +535,17 @@
    "doktor_semua": [
     "Dr. Nabil Asyran bin Md Nor"
    ],
-   "negeri": "Kuala Lumpur",
+   "negeri": "Wilayah Persekutuan Kuala Lumpur",
    "kawasan": "",
    "jenis": "Klinik swasta",
    "status_alamat": "yakin",
    "sebab_alamat": "",
    "nama_unik": true,
    "id": "K30",
-   "alamat": "No.13A-G, Ground Floor, Ukay Boulevard, Jln Lingkaran Tengah 2, 54200 Ampang, Wilayah Persekutuan Kuala Lumpur",
+   "alamat": "No.13A-G, Ground Floor, Ukay Boulevard, Jln Lingkaran Tengah 2, 54200 Ampang",
    "alamat_ahli": true,
    "poskod": "54200",
-   "bandar": ""
+   "bandar": "Kuala Lumpur"
   },
   {
    "klinik": "We-Care Clinic, Ukay Boulevard",
@@ -608,7 +608,7 @@
    "doktor_semua": [
     "Dr. Yeow Wei bin"
    ],
-   "negeri": "Kuala Lumpur",
+   "negeri": "Wilayah Persekutuan Kuala Lumpur",
    "kawasan": "",
    "jenis": "Klinik swasta",
    "alamat": "CAREPLUS CHYE CLINIC,25 JALAN BUBUT,KEPONG,KL",
@@ -618,7 +618,7 @@
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
    "status_alamat": "tiada",
    "nama_unik": true,
-   "bandar": "",
+   "bandar": "Kuala Lumpur",
    "id": "K34"
   },
   {
@@ -627,17 +627,17 @@
    "doktor_semua": [
     "Dr. Ahmad Hasif bin Mohd Nor Apandi"
    ],
-   "negeri": "Kuala Lumpur",
+   "negeri": "Wilayah Persekutuan Kuala Lumpur",
    "kawasan": "Jalan Sri Hartamas",
    "jenis": "Klinik swasta",
-   "alamat": "K CLINIC, LOT P23, PLAZA GROUND FLOOR, HARTAMAS SHOPPING CENTER, 60, JALAN SRI HARTAMAS, 50480, WILAYAH PERSEKUTUAN KL",
+   "alamat": "K CLINIC, LOT P23, PLAZA GROUND FLOOR, HARTAMAS SHOPPING CENTER, 60, JALAN SRI HARTAMAS, 50480",
    "poskod": "50480",
    "alamat_ahli": true,
    "dikemas": "2026-12-09",
    "sebab_alamat": "Poskod MOH 98700 ialah Sarawak, bukan Negeri Sembilan",
    "status_alamat": "tiada",
    "nama_unik": true,
-   "bandar": "",
+   "bandar": "Kuala Lumpur",
    "id": "K35"
   },
   {
@@ -919,7 +919,7 @@
    "doktor_semua": [
     "Dr. Shah Reza bin Khelikuzaman"
    ],
-   "negeri": "Putrajaya",
+   "negeri": "Wilayah Persekutuan Putrajaya",
    "kawasan": "",
    "jenis": "Klinik swasta",
    "status_alamat": "yakin",
@@ -929,7 +929,7 @@
    "alamat": "No 25, 1st Flr, Jln Dahlia 2/2, IOI Resort City 62502 PUTRAJAYA",
    "alamat_ahli": true,
    "poskod": "62502",
-   "bandar": ""
+   "bandar": "Putrajaya"
   },
   {
    "klinik": "Klinik Medinoura",
@@ -937,7 +937,7 @@
    "doktor_semua": [
     "Dr. Anwar Azhari bin Abdul Karim"
    ],
-   "negeri": "Putrajaya",
+   "negeri": "Wilayah Persekutuan Putrajaya",
    "kawasan": "",
    "jenis": "Klinik swasta",
    "alamat": "KLINIO MEDINOURA, 5, JALAN PULAU PINANG P15, PRESINT 15, 62050 PUTRAJAYA",
@@ -947,7 +947,7 @@
    "sebab_alamat": "Poskod MOH 71800 ialah Negeri Sembilan, bukan Putrajaya",
    "status_alamat": "tiada",
    "nama_unik": true,
-   "bandar": "",
+   "bandar": "Putrajaya",
    "id": "K52"
   },
   {
@@ -1305,7 +1305,7 @@
    "doktor_semua": [
     "Dr. Azfar Hakim bin Abdol Rashid"
    ],
-   "negeri": "Kuala Lumpur",
+   "negeri": "Wilayah Persekutuan Kuala Lumpur",
    "kawasan": "",
    "jenis": "Klinik swasta",
    "jawatan": "Bendahari Kehormat",
@@ -1315,7 +1315,7 @@
    "nama_unik": false,
    "alamat": "3495, Garden Street, Jinjang North, 52000 Kuala Lumpur",
    "poskod": "52000",
-   "bandar": "",
+   "bandar": "Kuala Lumpur",
    "alamat_ahli": true,
    "id": "K72"
   },
