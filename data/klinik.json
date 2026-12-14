@@ -601,11 +601,11 @@
    "sebab_alamat": "",
    "nama_unik": true,
    "id": "K30",
-   "alamat": "No.13A-G, Ukay Boulevard, Jalan Lingkaran Tengah 2",
+   "alamat": "No.13A-G, Ground Floor, Ukay Boulevard, Jalan Lingkaran Tengah 2",
    "alamat_ahli": true,
    "poskod": "54200",
-   "bandar": "Kuala Lumpur",
-   "daerah": "Kuala Lumpur",
+   "bandar": "Ampang",
+   "daerah": "Ampang",
    "dikemas": "2026-12-14"
   },
   {
@@ -617,16 +617,16 @@
    "negeri": "Wilayah Persekutuan Kuala Lumpur",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "alamat": "No.13A-G, Ukay Boulevard, Jalan Lingkaran Tengah 2",
+   "alamat": "No.13A-G, Ground Floor, Ukay Boulevard, Jalan Lingkaran Tengah 2",
    "poskod": "54200",
    "alamat_ahli": true,
    "dikemas": "2026-12-14",
    "sebab_alamat": "",
    "status_alamat": "yakin",
    "nama_unik": true,
-   "bandar": "AMPANG",
+   "bandar": "Ampang",
    "id": "K31",
-   "daerah": "AMPANG"
+   "daerah": "Ampang"
   },
   {
    "klinik": "Klinik Amal dan Surgeri Sdn Bhd",
@@ -1570,9 +1570,9 @@
    "negeri": "Wilayah Persekutuan Kuala Lumpur",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "alamat": "No.13A-G, Ukay Boulevard, Jalan Lingkaran Tengah 2",
+   "alamat": "No.13A-G, Ground Floor, Ukay Boulevard, Jalan Lingkaran Tengah 2",
    "poskod": "54200",
-   "bandar": "AMPANG",
+   "bandar": "Ampang",
    "alamat_ahli": true,
    "dikemas": "2026-12-14",
    "lat": 3.205801,
@@ -1583,7 +1583,7 @@
    "status_alamat": "yakin",
    "sebab_alamat": "",
    "nama_unik": true,
-   "daerah": "AMPANG"
+   "daerah": "Ampang"
   },
   {
    "klinik": "Brunei",
