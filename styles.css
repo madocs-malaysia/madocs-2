@@ -1875,7 +1875,8 @@ a.chip-peta:hover{background:#fdf3f5;border-color:#dfbcc4;text-decoration:none}
   color:#46536b;cursor:pointer;font-family:inherit}
 .chip[aria-pressed="true"]{background:#510716;border-color:#510716;color:#fff;font-weight:600}
 .hasil-kira{font-size:13px;color:#6b7280;margin:0 0 12px}
-.klinik-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.klinik-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;
+  align-items:start;grid-auto-rows:min-content}
 .klinik{border:1px solid #e7eaf0;border-radius:14px;padding:16px 17px;background:#fff;
   display:flex;flex-direction:column;gap:7px}
 .klinik h2{margin:0;font-size:17px;color:#330911;letter-spacing:-.01em;line-height:1.25}
@@ -1928,11 +1929,16 @@ a.chip-peta:hover{background:#fdf3f5;border-color:#dfbcc4;text-decoration:none}
 .tapis-blok summary::-webkit-details-marker{display:none}
 .tapis-blok summary:after{content:"\2013";font-size:16px;color:#b08b92}
 .tapis-blok:not([open]) summary:after{content:"+"}
-.tapis-senarai{margin-top:9px;display:grid;gap:2px;max-height:230px;overflow:auto}
-.tapis-pilihan{display:flex;align-items:center;gap:8px;padding:5px 2px;font-size:12.5px;
-  color:#3d2a2e;cursor:pointer;border-radius:6px}
+.tapis-senarai{margin-top:8px;display:grid;gap:0;max-height:300px;overflow:auto;align-content:start}
+.tapis-pilihan{display:flex;align-items:center;gap:7px;padding:1px 2px;font-size:12.5px;
+  line-height:1.3;color:#3d2a2e;cursor:pointer;border-radius:6px;white-space:nowrap;
+  overflow:hidden;text-overflow:ellipsis;min-height:0}
+.tapis-pilihan span{display:block;flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.tapis-pilihan i{font-style:normal;color:#a08b90;font-size:11.5px;flex:none;
+  font-variant-numeric:tabular-nums}
 .tapis-pilihan:hover{background:#faf4f5}
-.tapis-pilihan input{width:15px;height:15px;accent-color:#8a0b22;margin:0;flex:none}
+.tapis-pilihan input{width:15px;height:15px;min-height:0;max-height:15px;accent-color:#8a0b22;
+  margin:0;flex:none}
 .tapis-set{width:100%;margin-top:14px;border:1px solid #d9bfc4;background:#fff;color:#6b0d20;
   border-radius:8px;min-height:36px;font-size:12px;font-weight:800;letter-spacing:.05em;
   text-transform:uppercase}

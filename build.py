@@ -11,6 +11,7 @@ Kandungan yang boleh diubah terletak dalam folder data/*.json.
 Jangan sunting fail .html terus, ia ditulis semula oleh skrip ini.
 """
 
+import collections
 import json
 import html
 import re
@@ -2732,16 +2733,21 @@ def bina_klinik():
     senarai = sorted(senarai, key=lambda k: (
         (k.get("negeri") or "").lower().replace("wilayah persekutuan ", ""),
         (k.get("klinik") or "").lower()))
-    negeri = sorted({k["negeri"] for k in senarai if k.get("negeri")})
-    jenis_semua = [j for j in ("Klinik swasta", "Hospital swasta", "Hospital KKM",
+    # Negeri: susun ikut bilangan ahli (banyak dahulu), kemudian abjad
+    kira_negeri = collections.Counter(k["negeri"] for k in senarai if k.get("negeri"))
+    negeri = [n for n, _ in sorted(kira_negeri.items(), key=lambda x: (-x[1], x[0].lower()))]
+    jenis_kira = collections.Counter(k.get("jenis") for k in senarai)
+    jenis_semua = [j for j in ("Klinik swasta", "Hospital swasta", "Hospital Kerajaan",
                                "Pejabat Kesihatan KKM", "Fasiliti lain")
-                   if any(k.get("jenis") == j for k in senarai)]
+                   if jenis_kira.get(j)]
     cb_negeri = "".join(
         '<label class="tapis-pilihan"><input type="checkbox" data-tapis="negeri" value="%s">'
-        '<span>%s</span></label>' % (esc(n), esc(n)) for n in negeri)
+        '<span>%s <i>%d</i></span></label>'
+        % (esc(n), esc(n.replace("Wilayah Persekutuan ", "W.P. ")), kira_negeri[n]) for n in negeri)
     cb_jenis = "".join(
         '<label class="tapis-pilihan"><input type="checkbox" data-tapis="jenis" value="%s">'
-        '<span>%s</span></label>' % (esc(j), esc(j)) for j in jenis_semua)
+        '<span>%s <i>%d</i></span></label>' % (esc(j), esc(j.title().replace("Kkm", "KKM")), jenis_kira[j])
+        for j in jenis_semua)
 
     kad = []
     for k in senarai:
