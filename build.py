@@ -2666,6 +2666,47 @@ def srcset_galeri(src: str) -> tuple:
     return _calon_srcset(src, "(max-width: 640px) 45vw, (max-width: 1024px) 31vw, 320px")
 
 
+_SENARAI_NEGERI = ("Wilayah Persekutuan Kuala Lumpur", "Wilayah Persekutuan Putrajaya",
+                   "Kuala Lumpur", "Putrajaya", "Labuan", "Pulau Pinang", "Negeri Sembilan",
+                   "Terengganu", "Kelantan", "Selangor", "Perak", "Pahang", "Johor",
+                   "Kedah", "Melaka", "Perlis", "Sabah", "Sarawak")
+
+
+def _kemas_alamat(alamat: str, negeri: str = "") -> str:
+    """Seragamkan format: buang segmen berulang, noktah hujung, dan letak negeri di hujung."""
+    if not alamat:
+        return alamat
+    seg = [s.strip(" .") for s in alamat.split(",") if s.strip(" .")]
+    keluar = []
+    for s in seg:
+        if not keluar or keluar[-1].lower() != s.lower():
+            keluar.append(s)
+    # Negeri yang terlekat pada nama bandar ("MUAR JOHOR") -> pisahkan, pindah ke hujung
+    negeri_hujung = None
+    for i, s in enumerate(keluar[:-1]):
+        for n in _SENARAI_NEGERI:
+            if s.lower().endswith(" " + n.lower()) and len(s) > len(n) + 2:
+                keluar[i] = s[: -len(n)].strip(" ,")
+                negeri_hujung = n
+                break
+    # Pastikan negeri di hujung
+    negeri = negeri_hujung or negeri
+    if negeri:
+        akhir = keluar[-1] if keluar else ""
+        ada_negeri = any(akhir.lower().endswith(n.lower()) for n in _SENARAI_NEGERI)
+        if not ada_negeri:
+            if re.fullmatch(r"\d{5}", akhir):
+                keluar.append(negeri.upper())
+            elif negeri.lower() not in akhir.lower():
+                keluar[-1] = akhir + " " + negeri
+    # "…, 81100, JOHOR" -> "…, 81100 JOHOR" (poskod + negeri sebagai satu segmen)
+    if len(keluar) >= 2 and re.fullmatch(r"\d{5}", keluar[-2]) and \
+            any(keluar[-1].lower().endswith(n.lower()) for n in _SENARAI_NEGERI):
+        keluar = keluar[:-2] + [keluar[-2] + " " + keluar[-1]]
+    # Huruf besar seragam (majoriti alamat sedia ada dalam huruf besar)
+    return ", ".join(keluar).upper()
+
+
 def _tanpa_nama_klinik(alamat: str, nama: str) -> str:
     """Buang nama klinik di awal alamat (sudah dipaparkan sebagai baris sendiri)."""
     if not alamat or not nama:
@@ -2744,6 +2785,7 @@ def bina_klinik():
         alamat_penuh = ", ".join(x for x in _bahagian if x)
         if not _al:
             alamat_penuh = ""
+        alamat_penuh = _kemas_alamat(alamat_penuh, k.get("negeri", ""))
         # Hanya alamat yang dipadankan dengan yakin (senarai fasiliti KKM) dipaparkan.
         # Entri lain: jangan terbitkan alamat yang belum disahkan.
         # Alamat dari borang keahlian ahli sendiri = paling dipercayai; jika tiada,
