@@ -2709,6 +2709,15 @@ def _kemas_alamat(alamat: str, negeri: str = "") -> str:
                 keluar.append(negeri.upper())
             elif negeri.lower() not in akhir.lower():
                 keluar[-1] = akhir + " " + negeri
+    # Pisahkan poskod yang terlekat pada hujung segmen ("TAMAN X 43500" -> dua segmen)
+    _baru = []
+    for s in keluar:
+        m = re.match(r"^(.*\D)\s+(\d{5})$", s)
+        if m:
+            _baru.extend([m.group(1).strip(), m.group(2)])
+        else:
+            _baru.append(s)
+    keluar = _baru
     # Format piawai: POSTCODE BANDAR, NEGERI
     #   "…, MUAR, 84200 JOHOR"  -> "…, 84200 MUAR, JOHOR"
     _kata_jalan = ("jalan", "jln", "lorong", "lrg", "persiaran", "tingkat", "tkt", "blok",
