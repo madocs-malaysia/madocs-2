@@ -3,42 +3,42 @@
  "sesi": "2026-2028",
  "jawatankuasa": [
   {
-   "nama": "Dr. Abdol Rashid bin Masrom",
+   "nama": "Dr. Abdol Rashid Bin Masrom",
    "jawatan": "Presiden",
    "gambar": "assets/jawatankuasa/abdol-rashid.webp"
   },
   {
-   "nama": "Dr. Norzaidi bin Zakaria",
+   "nama": "Dr. Norzaidi Bin Zakaria",
    "jawatan": "Timbalan Presiden",
    "gambar": "assets/jawatankuasa/norzaidi.webp"
   },
   {
-   "nama": "Dr. Mohd Shafiz bin Mohd Zaini",
+   "nama": "Dr. Mohd Shafiz Bin Mohd Zaini",
    "jawatan": "Setiausaha Agung",
    "gambar": "assets/jawatankuasa/mohd-shafiz.webp"
   },
   {
-   "nama": "Dr. Azfar Hakim bin Abdol Rashid",
+   "nama": "Dr. Azfar Hakim Bin Abdol Rashid",
    "jawatan": "Bendahari Kehormat",
    "gambar": "assets/jawatankuasa/azfar-hakim.webp"
   },
   {
-   "nama": "Dr. Wan Noorasmara bin Mohd Noor",
+   "nama": "Dr. Wan Noorasmara Bin Mohd Noor",
    "jawatan": "Penolong Setiausaha",
    "gambar": "assets/jawatankuasa/wan-noorasmara.webp"
   },
   {
-   "nama": "Dr (Mr) Shalizan bin Torman",
+   "nama": "Dr (Mr) Shalizan Bin Torman",
    "jawatan": "Ahli Jawatankuasa",
    "gambar": "assets/jawatankuasa/shalizan.webp"
   },
   {
-   "nama": "Datuk Dr. Hj. Hasbi bin Harun",
+   "nama": "Datuk Dr. Hj. Hasbi Bin Harun",
    "jawatan": "Ahli Jawatankuasa",
    "gambar": "assets/jawatankuasa/hasbi-harun.webp"
   },
   {
-   "nama": "Dr (Mr) Shazly bin Safian",
+   "nama": "Dr (Mr) Shazly Bin Safian",
    "jawatan": "Ahli Jawatankuasa",
    "gambar": "assets/jawatankuasa/shazly.webp"
   },
@@ -48,34 +48,34 @@
    "gambar": "assets/jawatankuasa/cheng-wai-woo.webp"
   },
   {
-   "nama": "Dr. Afif bin Mohd Ridzwan",
+   "nama": "Dr. Afif Bin Mohd Ridzwan",
    "jawatan": "Ahli Jawatankuasa",
    "gambar": "assets/jawatankuasa/afif.webp"
   },
   {
-   "nama": "Dr. Mohd Andalas Putra bin Mohamed Ismail",
+   "nama": "Dr. Mohd Andalas Putra Bin Mohamed Ismail",
    "jawatan": "Ahli Jawatankuasa",
    "gambar": "assets/jawatankuasa/mohd-andalas.webp"
   },
   {
-   "nama": "Mej (Dr) Muhammad Suhail bin Satri (B)",
+   "nama": "Mej (Dr) Muhammad Suhail Bin Satri (B)",
    "jawatan": "Ahli Jawatankuasa",
    "gambar": "assets/jawatankuasa/muhammad-suhail.webp"
   },
   {
-   "nama": "Dr. Mohamad Saiful bin Mohd. Said",
+   "nama": "Dr. Mohamad Saiful Bin Mohd. Said",
    "jawatan": "Ahli Jawatankuasa",
    "gambar": "assets/jawatankuasa/mohamad-saiful.webp"
   }
  ],
  "penasihat": [
   {
-   "nama": "Dr (Mr) Mohd Tarmizi bin Md Nor",
+   "nama": "Dr (Mr) Mohd Tarmizi Bin Md Nor",
    "jawatan": "Pakar Bedah Pediatrik · Hospital Raja Perempuan Zainab II, Kota Bharu, Kelantan",
    "gambar": "assets/jawatankuasa/tarmizi.webp"
   },
   {
-   "nama": "Dr (Mr) Muhammad Taufiq Khalila bin Razali",
+   "nama": "Dr (Mr) Muhammad Taufiq Khalila Bin Razali",
    "jawatan": "Pakar Bedah Am · Hospital Kemaman, Terengganu",
    "gambar": "assets/jawatankuasa/taufiq.webp"
   }
