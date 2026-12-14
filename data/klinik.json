@@ -1185,14 +1185,18 @@
    "doktor_semua": [
     "Dr. Azfar Hakim bin Abdol Rashid"
    ],
-   "negeri": "Selangor",
+   "negeri": "Kuala Lumpur",
    "kawasan": "",
    "jenis": "Klinik swasta",
    "jawatan": "Bendahari Kehormat",
    "instructor": true,
-   "status_alamat": "tiada",
-   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
-   "nama_unik": false
+   "status_alamat": "yakin",
+   "sebab_alamat": "",
+   "nama_unik": false,
+   "alamat": "3495, Garden Street, Jinjang North",
+   "poskod": "52000",
+   "bandar": "",
+   "alamat_ahli": true
   },
   {
    "klinik": "Klinik Sejahtera Rawang",
@@ -1203,14 +1207,15 @@
    "negeri": "Selangor",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "alamat": "26 JALAN MAXWELL",
+   "alamat": "61, Jalan Setia Rawang 1, Taman Setia Rawang",
    "poskod": "48000",
-   "bandar": "RAWANG",
+   "bandar": "",
    "status_alamat": "yakin",
    "nama_unik": false,
    "jawatan": "Presiden",
    "instructor": true,
-   "sebab_alamat": ""
+   "sebab_alamat": "",
+   "alamat_ahli": true
   },
   {
    "klinik": "Klinik tuah shah alam",
