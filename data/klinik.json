@@ -373,7 +373,7 @@
    "jenis": "Klinik swasta",
    "alamat": "01-05, MEGAN LEGASI, NO. 357, JALAN KELANG LAMA",
    "poskod": "58000",
-   "bandar": "KUALA LUMPUR",
+   "bandar": "",
    "status_alamat": "yakin",
    "nama_unik": true,
    "sebab_alamat": "",
@@ -390,7 +390,7 @@
    "jenis": "Klinik swasta",
    "alamat": "NO. 16, JALAN AU 5C/14, TAMAN LEMBAH KERAMAT, 54200 KUALA LUMPUR",
    "poskod": "54200",
-   "bandar": "KUALA LUMPUR",
+   "bandar": "",
    "alamat_ahli": true,
    "dikemas": "2026-12-08",
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
@@ -428,7 +428,7 @@
    "jenis": "Klinik swasta",
    "alamat": "KLINIK PERTAMA NO. 20, JALAN 1A/27A, SEKSYEN 1, WANGSA MAJU, 53300 KUALA LUMPUR.",
    "poskod": "53300",
-   "bandar": "Kuala Lumpur",
+   "bandar": "",
    "alamat_ahli": true,
    "dikemas": "2026-12-10",
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
@@ -452,7 +452,7 @@
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
    "status_alamat": "tiada",
    "nama_unik": true,
-   "bandar": "KUALA LUMPUR",
+   "bandar": "",
    "id": "K25"
   },
   {
@@ -466,7 +466,7 @@
    "jenis": "Klinik swasta",
    "alamat": "36 (GF), MEDAN MAKMUR, JLN USAHAWAN, 53200 SETAPAK, WILAYAH PERSEKUTUAN KUALA LUMPUR",
    "poskod": "53200",
-   "bandar": "KUALA LUMPUR",
+   "bandar": "",
    "status_alamat": "yakin",
    "nama_unik": true,
    "sebab_alamat": "",
@@ -545,7 +545,7 @@
    "alamat": "No.13A-G, Ground Floor, Ukay Boulevard, Jln Lingkaran Tengah 2, 54200 Ampang, Wilayah Persekutuan Kuala Lumpur",
    "alamat_ahli": true,
    "poskod": "54200",
-   "bandar": "KUALA LUMPUR"
+   "bandar": ""
   },
   {
    "klinik": "We-Care Clinic, Ukay Boulevard",
@@ -563,7 +563,7 @@
    "sebab_alamat": "Poskod MOH 30020 ialah Perak, bukan Kuala Lumpur",
    "status_alamat": "tiada",
    "nama_unik": true,
-   "bandar": "AMPANG",
+   "bandar": "",
    "id": "K31"
   },
   {
@@ -577,7 +577,7 @@
    "jenis": "Klinik swasta",
    "alamat": "NO.5 JALAN SP 1 TAMAN SEMABOK PERDANA",
    "poskod": "75050",
-   "bandar": "MELAKA",
+   "bandar": "",
    "status_alamat": "yakin",
    "nama_unik": true,
    "sebab_alamat": "",
@@ -618,7 +618,7 @@
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
    "status_alamat": "tiada",
    "nama_unik": true,
-   "bandar": "KUALA LUMPUR",
+   "bandar": "",
    "id": "K34"
   },
   {
@@ -637,7 +637,7 @@
    "sebab_alamat": "Poskod MOH 98700 ialah Sarawak, bukan Negeri Sembilan",
    "status_alamat": "tiada",
    "nama_unik": true,
-   "bandar": "KUALA LUMPUR",
+   "bandar": "",
    "id": "K35"
   },
   {
@@ -656,7 +656,7 @@
    "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
    "status_alamat": "tiada",
    "nama_unik": false,
-   "bandar": "PORT DICKSON",
+   "bandar": "",
    "id": "K36"
   },
   {
@@ -926,10 +926,10 @@
    "sebab_alamat": "",
    "nama_unik": true,
    "id": "K51",
-   "alamat": "No 25, 1st Flr, Jln Dahlia 2/2, IOI Resort City, 62502 Putrajaya",
+   "alamat": "No 25, 1st Flr, Jln Dahlia 2/2, IOI Resort City 62502 PUTRAJAYA",
    "alamat_ahli": true,
    "poskod": "62502",
-   "bandar": "PUTRAJAYA"
+   "bandar": ""
   },
   {
    "klinik": "Klinik Medinoura",
@@ -947,7 +947,7 @@
    "sebab_alamat": "Poskod MOH 71800 ialah Negeri Sembilan, bukan Putrajaya",
    "status_alamat": "tiada",
    "nama_unik": true,
-   "bandar": "PUTRAJAYA",
+   "bandar": "",
    "id": "K52"
   },
   {
@@ -1204,7 +1204,7 @@
    "sebab_alamat": "Poskod MOH 59000 ialah Kuala Lumpur, bukan Selangor",
    "status_alamat": "tiada",
    "nama_unik": true,
-   "bandar": "SHAH ALAM",
+   "bandar": "",
    "id": "K66"
   },
   {
@@ -1223,7 +1223,7 @@
    "sebab_alamat": "Tiada padanan dalam senarai MOH",
    "status_alamat": "tiada",
    "nama_unik": true,
-   "bandar": "SHAH ALAM",
+   "bandar": "",
    "id": "K67"
   },
   {
@@ -1313,7 +1313,7 @@
    "status_alamat": "yakin",
    "sebab_alamat": "",
    "nama_unik": false,
-   "alamat": "3495, Garden Street, Jinjang North, 52000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur",
+   "alamat": "3495, Garden Street, Jinjang North, 52000 Kuala Lumpur",
    "poskod": "52000",
    "bandar": "",
    "alamat_ahli": true,
@@ -1330,7 +1330,7 @@
    "jenis": "Klinik swasta",
    "alamat": "61, Jalan Setia Rawang 1, Taman Setia Rawang",
    "poskod": "48000",
-   "bandar": "RAWANG",
+   "bandar": "",
    "status_alamat": "yakin",
    "nama_unik": false,
    "jawatan": "Presiden",
@@ -1355,7 +1355,7 @@
    "alamat": "9, Jalan Plumbum P7/P, Seksyen 7, 40000 Shah Alam, Selangor",
    "alamat_ahli": true,
    "poskod": "40000",
-   "bandar": "SHAH ALAM"
+   "bandar": ""
   },
   {
    "klinik": "Klinik Utama 24 Jam Seksyen 7 Bangi",
@@ -1423,9 +1423,9 @@
    "negeri": "Selangor",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "alamat": "Jalan Lingkaran Tengah 2, Bukit Antarabangsa, 54200 Ampang",
+   "alamat": "JALAN LINGKARAN TENGAH 2, BUKIT ANTARABANGSA, 54200, MAJLIS PERBANDARAN AMPANG JAYA, SELANGOR",
    "poskod": "54200",
-   "bandar": "Ampang",
+   "bandar": "AMPANG",
    "alamat_ahli": true,
    "dikemas": "2026-12-08",
    "lat": 3.205801,

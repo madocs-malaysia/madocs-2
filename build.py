@@ -683,8 +683,6 @@ def bina_bahasa_inggeris():
         # og:image:alt ditulis sebagai atribut meta (bukan nod teks), jadi kamus tidak menyentuhnya.
         html_en = html_en.replace('content="MADOCS — Pertubuhan Doktor Khatan Malaysia"',
                                   'content="MADOCS — Malaysian Doctors of Circumcision Society"')
-        # Istilah alamat generik diterjemah untuk halaman EN (nama jalan/taman kekal)
-        html_en = re.sub(r"\bSEKSYEN\b", "SECTION", html_en)
         html_en = ketat_meta(html_en)
         _tulis_fail(en, html_en)
         PAGES.append(en)
@@ -2668,142 +2666,6 @@ def srcset_galeri(src: str) -> tuple:
     return _calon_srcset(src, "(max-width: 640px) 45vw, (max-width: 1024px) 31vw, 320px")
 
 
-# Nama bandar yang memang mengandungi nama negeri - jangan dipisahkan
-_BANDAR_NEGERI = ("kuala terengganu", "kuala lumpur", "melaka", "putrajaya", "labuan",
-                  "johor bahru", "alor setar", "kota bharu", "shah alam", "kuching",
-                  "kota kinabalu", "seremban", "ipoh", "kangar", "miri", "sandakan")
-
-_ALIAS_NEGERI = {
-    "wilayah persekutuan kl": "Kuala Lumpur", "wp kl": "Kuala Lumpur", "w.p. kl": "Kuala Lumpur",
-    "wilayah persekutuan": "Kuala Lumpur", "kl": "Kuala Lumpur", "k.l.": "Kuala Lumpur",
-    "wilayah persekutuan kuala lumpur": "Kuala Lumpur", "persekutuan kuala lumpur": "Kuala Lumpur",
-    "wilayah persekutuan putrajaya": "Putrajaya", "wp putrajaya": "Putrajaya",
-    "pulau pinang": "Pulau Pinang", "penang": "Pulau Pinang",
-    "negeri sembilan": "Negeri Sembilan", "n. sembilan": "Negeri Sembilan",
-}
-
-_SENARAI_NEGERI = ("Wilayah Persekutuan Kuala Lumpur", "Wilayah Persekutuan Putrajaya",
-                   "Kuala Lumpur", "Putrajaya", "Labuan", "Pulau Pinang", "Negeri Sembilan",
-                   "Terengganu", "Kelantan", "Selangor", "Perak", "Pahang", "Johor",
-                   "Kedah", "Melaka", "Perlis", "Sabah", "Sarawak")
-
-
-def _kemas_alamat(alamat: str, negeri: str = "", bandar: str = "") -> str:
-    """Seragamkan format: buang segmen berulang, noktah hujung, dan letak negeri di hujung."""
-    if not alamat:
-        return alamat
-    seg = [s.strip(" .") for s in alamat.split(",") if s.strip(" .")]
-    # Normalisasi singkatan negeri ("WILAYAH PERSEKUTUAN KL" -> "Kuala Lumpur")
-    seg = [_ALIAS_NEGERI.get(s.lower(), s) for s in seg]
-    # KL/Putrajaya/Labuan tiada "daerah": buang segmen "WILAYAH PERSEKUTUAN"
-    seg = [s for s in seg if s.strip().lower() not in
-           ("wilayah persekutuan", "wp", "persekutuan", "wilayah persekutuan malaysia")]
-    keluar = []
-    for s in seg:
-        if not keluar or keluar[-1].lower() != s.lower():
-            keluar.append(s)
-    # Negeri yang terlekat pada nama bandar ("MUAR JOHOR") -> pisahkan, pindah ke hujung
-    negeri_hujung = None
-    for i, s in enumerate(keluar[:-1]):
-        if s.strip().lower() in _BANDAR_NEGERI:
-            continue
-        for n in _SENARAI_NEGERI:
-            if s.lower().endswith(" " + n.lower()) and len(s) > len(n) + 2:
-                keluar[i] = s[: -len(n)].strip(" ,")
-                negeri_hujung = n
-                break
-    # Pastikan negeri di hujung
-    negeri = negeri_hujung or negeri
-    if negeri:
-        akhir = keluar[-1] if keluar else ""
-        ada_negeri = any(akhir.lower().endswith(n.lower()) for n in _SENARAI_NEGERI)
-        if not ada_negeri:
-            if re.fullmatch(r"\d{5}", akhir):
-                keluar.append(negeri.upper())
-            elif negeri.lower() not in akhir.lower():
-                keluar[-1] = akhir + " " + negeri
-    # Pisahkan poskod yang terlekat pada hujung segmen ("TAMAN X 43500" -> dua segmen)
-    _baru = []
-    for s in keluar:
-        m = re.match(r"^(.*\D)\s+(\d{5})$", s)
-        if m:
-            _baru.extend([m.group(1).strip(), m.group(2)])
-        else:
-            _baru.append(s)
-    keluar = _baru
-    # Format piawai: POSTCODE BANDAR, NEGERI
-    #   "…, MUAR, 84200 JOHOR"  -> "…, 84200 MUAR, JOHOR"
-    _kata_jalan = ("jalan", "jln", "lorong", "lrg", "persiaran", "tingkat", "tkt", "blok",
-                   "lot", "pt", "no", "aras", "ground", "floor", "bangunan", "menara")
-    def _nama_tempat(seg: str) -> bool:
-        """Segmen kelihatan seperti nama bandar/daerah (bukan jalan, bukan negeri)."""
-        if not seg or len(seg) < 3 or re.search(r"\d", seg):
-            return False
-        if any(k in seg.lower().split() for k in _kata_jalan):
-            return False
-        return not any(seg.strip().lower() == n.lower() for n in _SENARAI_NEGERI)
-
-    for i, s in enumerate(keluar):
-        if bandar or not re.fullmatch(r"\d{5}", s):
-            continue
-        # Poskod berganding dengan BANDAR. Utamakan bandar selepas poskod
-        # ("43500, SEMENYIH" -> "43500 SEMENYIH"), kemudian bandar sebelumnya
-        # ("MUAR, 84200" -> "84200 MUAR").
-        if i + 1 < len(keluar) and _nama_tempat(keluar[i + 1]):
-            keluar[i] = s + " " + keluar[i + 1]
-            del keluar[i + 1]
-        elif i >= 1 and _nama_tempat(keluar[i - 1]):
-            keluar[i - 1] = s + " " + keluar[i - 1]
-            del keluar[i]
-        break
-    # Poskod tanpa nama bandar: "48000, SELANGOR" -> "48000 RAWANG, SELANGOR"
-    if bandar:
-        b = bandar.strip(" .").upper()
-        for i, s in enumerate(keluar):
-            if not re.fullmatch(r"\d{5}", s):
-                continue
-            # buang bandar yang sudah disebut tepat sebelum poskod (elak berulang)
-            if i >= 1 and keluar[i - 1].strip().upper() == b:
-                del keluar[i - 1]
-                i -= 1
-            keluar[i] = s + " " + b
-            break
-    # "…, 81100, JOHOR" -> "…, 81100 JOHOR"
-    if len(keluar) >= 2 and re.fullmatch(r"\d{5}", keluar[-2]) and \
-            any(keluar[-1].lower().endswith(n.lower()) for n in _SENARAI_NEGERI):
-        keluar = keluar[:-2] + [keluar[-2] + " " + keluar[-1]]
-    # "52100 KUALA LUMPUR, KUALA LUMPUR" -> buang negeri berulang di hujung
-    if len(keluar) >= 2:
-        for n in _SENARAI_NEGERI:
-            if keluar[-1].strip().lower() == n.lower() and keluar[-2].lower().endswith(n.lower()):
-                keluar = keluar[:-1]
-                break
-    # KL/Putrajaya/Labuan tiada daerah: "56000 CHERAS, KUALA LUMPUR"
-    # -> "CHERAS, 56000 KUALA LUMPUR"  (poskod berganding terus dgn KL/Putrajaya)
-    if negeri.strip().lower() in ("kuala lumpur", "putrajaya", "labuan"):
-        nama_negeri = negeri.strip().upper()
-        for i, s in enumerate(keluar):
-            m = re.match(r"^(\d{5})\s+(.+)$", s)
-            if m and m.group(2).strip().upper() != nama_negeri:
-                keluar[i:i + 1] = [m.group(2).strip(), m.group(1) + " " + nama_negeri]
-                break
-        if len(keluar) >= 2 and keluar[-1].strip().upper() == nama_negeri and \
-                keluar[-2].upper().endswith(nama_negeri):
-            keluar = keluar[:-1]
-    # Segmen terakhir "SEMENYIH SELANGOR" -> "SEMENYIH", "SELANGOR"
-    _akhir_tanpa_poskod = re.sub(r"^\d{5}\s+", "", keluar[-1]).strip().lower() if keluar else ""
-    if keluar and _akhir_tanpa_poskod not in _BANDAR_NEGERI:
-        for n in _SENARAI_NEGERI:
-            s = keluar[-1]
-            if s.lower().endswith(" " + n.lower()):
-                depan = s[: -len(n)].strip(" ,")
-                if depan and not re.fullmatch(r"\d{5}", depan):
-                    keluar = keluar[:-1] + [depan, n]
-                break
-    # Huruf besar seragam (majoriti alamat sedia ada dalam huruf besar)
-    return ", ".join(keluar).upper()
-
-
 def _tanpa_nama_klinik(alamat: str, nama: str) -> str:
     """Buang nama klinik di awal alamat (sudah dipaparkan sebagai baris sendiri)."""
     if not alamat or not nama:
@@ -2882,7 +2744,6 @@ def bina_klinik():
         alamat_penuh = ", ".join(x for x in _bahagian if x)
         if not _al:
             alamat_penuh = ""
-        alamat_penuh = _kemas_alamat(alamat_penuh, k.get("negeri", ""), k.get("bandar", ""))
         # Hanya alamat yang dipadankan dengan yakin (senarai fasiliti KKM) dipaparkan.
         # Entri lain: jangan terbitkan alamat yang belum disahkan.
         # Alamat dari borang keahlian ahli sendiri = paling dipercayai; jika tiada,
