@@ -1920,6 +1920,10 @@ a.chip-peta:hover{background:#fdf3f5;border-color:#dfbcc4;text-decoration:none}
   background:#d9cdd0;color:#6b5a5d;border:1px solid #c9b8bc;cursor:not-allowed;
   pointer-events:none;text-decoration:none}
 .klinik{text-align:center}
+.klinik .klinik-pemisah{border-top:1px solid #ece1e4;margin:7px -17px 8px}
+.klinik h2{font-size:18.5px}
+.klinik .alamat{margin:6px 0 0}
+.klinik .tindakan{margin-top:12px;padding-top:0}
 .klinik h2 .caps{display:inline-flex;gap:6px;vertical-align:middle;margin:0 0 0 8px;justify-content:center}
 .klinik .khidmat,.klinik .tindakan{justify-content:center}
 .klinik .caps{margin:0}
