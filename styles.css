@@ -1914,4 +1914,15 @@ a.chip-peta:hover{background:#fdf3f5;border-color:#dfbcc4;text-decoration:none}
 .cap-tamat{background:#f0f0f0;color:#6b6b6b;border:1px solid #d8d8d8}
 .kad-tamat .tindakan .utama{background:#8a1430;color:#fff}
 
+/* Kad klinik: nama doktor dahulu dan lebih besar, nama klinik sebagai baris kedua */
+.klinik h2{font-size:16.5px;font-weight:700;color:#330911;line-height:1.28;letter-spacing:-.01em;margin:0}
+.klinik .klinik-nama{margin:3px 0 0;font-size:12px;font-weight:700;letter-spacing:.05em;
+  text-transform:uppercase;color:#8a0b22;line-height:1.35}
+.klinik .caps{margin:7px 0 0}
+.klinik .alamat{margin:9px 0 0}
+@media (max-width:640px){
+  .klinik h2{font-size:15.5px}
+  .klinik .klinik-nama{font-size:11px}
+}
+
 .ikon-ganti{display:inline-block;width:1em;height:1em}

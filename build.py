@@ -2666,6 +2666,27 @@ def srcset_galeri(src: str) -> tuple:
     return _calon_srcset(src, "(max-width: 640px) 45vw, (max-width: 1024px) 31vw, 320px")
 
 
+def _tanpa_nama_klinik(alamat: str, nama: str) -> str:
+    """Buang nama klinik di awal alamat (sudah dipaparkan sebagai baris sendiri)."""
+    if not alamat or not nama:
+        return alamat
+    def _n(s):
+        s = re.sub(r"[^a-z0-9 ]", " ", s.lower())
+        return re.sub(r"\s+", " ", s).strip()
+    a, n = _n(alamat), _n(nama)
+    if len(n) < 6:
+        return alamat
+    # Cuba nama penuh dahulu, kemudian bahagian depan nama (cth. "Klinik Kurnia"
+    # apabila nama sebenar "Klinik Kurnia, Taman Orchard Heights").
+    kata_nama = n.split()
+    for bil in range(len(kata_nama), 1, -1):
+        awal = " ".join(kata_nama[:bil])
+        if len(awal) >= 6 and a.startswith(awal):
+            sisa = " ".join(alamat.split()[bil:]).lstrip(" .,-–")
+            return sisa or alamat
+    return alamat
+
+
 def caps(k):
     """Capsule kecil: jawatan dalam MADOCS + status instructor."""
     keluar = []
@@ -2710,6 +2731,7 @@ def bina_klinik():
                            k.get("poskod", "")]).lower()
         # Alamat yang dihantar ahli sudah mengandungi poskod/bandar — elak ulangan.
         _al = (k.get("alamat", "") or "").strip().rstrip(",.")
+        _al = _tanpa_nama_klinik(_al, k.get("klinik", ""))
         _al = re.sub(r",?\s*Malaysia\.?$", "", _al, flags=re.I).strip()
         _bahagian = [_al] if _al else []
         _pos = k.get("poskod", "") if k.get("poskod") and k["poskod"] not in _al else ""
@@ -2745,13 +2767,16 @@ def bina_klinik():
         kad.append(
             '<article class="klinik" data-negeri="%s" data-cari="%s">'
             '<h2>%s</h2>'
-            '<p class="doktor">%s</p>'
+            '<p class="klinik-nama">%s</p>'
+            '%s'
             '<p class="alamat">%s</p>'
             '%s'
             '%s'
             '</article>' % (
-                esc(k.get("negeri", "")), esc(carian), esc(k.get("klinik", "").upper()),
-                "<br>".join(esc(x) for x in _semua_dr) + caps(k),
+                esc(k.get("negeri", "")), esc(carian),
+                "<br>".join(esc(x) for x in _semua_dr),           # nama doktor dahulu
+                esc(k.get("klinik", "").upper()),                  # nama klinik sebagai baris kedua
+                caps(k),
                 esc(baris_alamat),
                 ('<div class="khidmat"><span>%s</span></div>' % esc(k["jenis"])) if k.get("jenis") else "",
                 _tindakan))
