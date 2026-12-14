@@ -2893,6 +2893,8 @@ def bina_klinik():
                     "".join(_kad)))
     except Exception as _e:
         print("AMARAN kad tidak aktif:", _e)
+    # Dr Azfar (15 Dis 2026): jangan paparkan nama ahli yang keahliannya tamat.
+    blok_tidak_aktif = ""
 
     isi = page_hero([("Utama", "/"), ("Klinik Ahli", None)], "Klinik Ahli MADOCS",
                     "Direktori klinik yang diuruskan oleh doktor yang menjadi ahli aktif MADOCS. Cari mengikut nama klinik, nama doktor atau negeri.") + f"""
