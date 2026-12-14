@@ -2680,7 +2680,7 @@ _SENARAI_NEGERI = ("Wilayah Persekutuan Kuala Lumpur", "Wilayah Persekutuan Putr
                    "Kedah", "Melaka", "Perlis", "Sabah", "Sarawak")
 
 
-def _kemas_alamat(alamat: str, negeri: str = "") -> str:
+def _kemas_alamat(alamat: str, negeri: str = "", bandar: str = "") -> str:
     """Seragamkan format: buang segmen berulang, noktah hujung, dan letak negeri di hujung."""
     if not alamat:
         return alamat
@@ -2731,7 +2731,7 @@ def _kemas_alamat(alamat: str, negeri: str = "") -> str:
         return not any(seg.strip().lower() == n.lower() for n in _SENARAI_NEGERI)
 
     for i, s in enumerate(keluar):
-        if not re.fullmatch(r"\d{5}", s):
+        if bandar or not re.fullmatch(r"\d{5}", s):
             continue
         # Poskod berganding dengan BANDAR. Utamakan bandar selepas poskod
         # ("43500, SEMENYIH" -> "43500 SEMENYIH"), kemudian bandar sebelumnya
@@ -2743,6 +2743,18 @@ def _kemas_alamat(alamat: str, negeri: str = "") -> str:
             keluar[i - 1] = s + " " + keluar[i - 1]
             del keluar[i]
         break
+    # Poskod tanpa nama bandar: "48000, SELANGOR" -> "48000 RAWANG, SELANGOR"
+    if bandar:
+        b = bandar.upper()
+        for i, s in enumerate(keluar):
+            if not re.fullmatch(r"\d{5}", s):
+                continue
+            # buang bandar yang sudah disebut tepat sebelum poskod (elak berulang)
+            if i >= 1 and keluar[i - 1].strip().upper() == b:
+                del keluar[i - 1]
+                i -= 1
+            keluar[i] = s + " " + b
+            break
     # "…, 81100, JOHOR" -> "…, 81100 JOHOR"
     if len(keluar) >= 2 and re.fullmatch(r"\d{5}", keluar[-2]) and \
             any(keluar[-1].lower().endswith(n.lower()) for n in _SENARAI_NEGERI):
@@ -2844,7 +2856,7 @@ def bina_klinik():
         alamat_penuh = ", ".join(x for x in _bahagian if x)
         if not _al:
             alamat_penuh = ""
-        alamat_penuh = _kemas_alamat(alamat_penuh, k.get("negeri", ""))
+        alamat_penuh = _kemas_alamat(alamat_penuh, k.get("negeri", ""), k.get("bandar", ""))
         # Hanya alamat yang dipadankan dengan yakin (senarai fasiliti KKM) dipaparkan.
         # Entri lain: jangan terbitkan alamat yang belum disahkan.
         # Alamat dari borang keahlian ahli sendiri = paling dipercayai; jika tiada,
