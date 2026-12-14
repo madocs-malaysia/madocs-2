@@ -654,7 +654,35 @@
     });
     if (kira) { kira.textContent = n; }
     if (kosong) { kosong.hidden = n !== 0; }
+    mason();
   }
+
+  // Masonry ringan: setiap kad menduduki bilangan baris grid ikut tingginya,
+  // supaya kad pendek naik ke atas dan tidak tertinggal ruang kosong.
+  function mason() {
+    var unit = 6, jarak = 14;
+    var duaLajur = window.matchMedia("(min-width: 821px)").matches;
+    if (!duaLajur) {
+      kotak.classList.remove("mason");
+      kad.forEach(function (k) { k.style.gridRowEnd = ""; });
+      return;
+    }
+    kotak.classList.add("mason");
+    kad.forEach(function (k) {
+      k.style.gridRowEnd = "";
+      if (!duaLajur || k.hidden) { return; }
+      var h = k.getBoundingClientRect().height;
+      if (h > 0) { k.style.gridRowEnd = "span " + Math.ceil((h + jarak) / unit); }
+    });
+  }
+
+  window.addEventListener("load", mason);
+  if (document.fonts && document.fonts.ready) { document.fonts.ready.then(mason); }
+  var tunda;
+  window.addEventListener("resize", function () {
+    clearTimeout(tunda);
+    tunda = setTimeout(mason, 120);
+  });
 
   // Mudah alih: kumpulan tapisan ditutup dahulu supaya bar sisi kekal padat
   if (window.matchMedia && window.matchMedia("(max-width: 900px)").matches) {

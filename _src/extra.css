@@ -1872,8 +1872,11 @@ a.chip-peta:hover{background:#fdf3f5;border-color:#dfbcc4;text-decoration:none}
   color:#46536b;cursor:pointer;font-family:inherit}
 .chip[aria-pressed="true"]{background:#510716;border-color:#510716;color:#fff;font-weight:600}
 .hasil-kira{font-size:13px;color:#6b7280;margin:0 0 12px}
-.klinik-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;
-  align-items:start;grid-auto-rows:min-content}
+.klinik-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:14px;
+  row-gap:0;align-items:start}
+/* Masonry diaktifkan oleh app.js selepas tinggi kad diukur (elak lompatan awal) */
+.klinik-grid.mason{grid-auto-rows:6px}
+.klinik-grid.mason > article.klinik{margin-bottom:14px}
 .klinik{border:1px solid #e7eaf0;border-radius:14px;padding:16px 17px;background:#fff;
   display:flex;flex-direction:column;gap:7px}
 .klinik h2{margin:0;font-size:17px;color:#330911;letter-spacing:-.01em;line-height:1.25}
