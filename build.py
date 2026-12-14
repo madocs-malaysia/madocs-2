@@ -2666,6 +2666,14 @@ def srcset_galeri(src: str) -> tuple:
     return _calon_srcset(src, "(max-width: 640px) 45vw, (max-width: 1024px) 31vw, 320px")
 
 
+_ALIAS_NEGERI = {
+    "wilayah persekutuan kl": "Kuala Lumpur", "wp kl": "Kuala Lumpur", "w.p. kl": "Kuala Lumpur",
+    "wilayah persekutuan": "Kuala Lumpur", "kl": "Kuala Lumpur", "k.l.": "Kuala Lumpur",
+    "wilayah persekutuan putrajaya": "Putrajaya", "wp putrajaya": "Putrajaya",
+    "pulau pinang": "Pulau Pinang", "penang": "Pulau Pinang",
+    "negeri sembilan": "Negeri Sembilan", "n. sembilan": "Negeri Sembilan",
+}
+
 _SENARAI_NEGERI = ("Wilayah Persekutuan Kuala Lumpur", "Wilayah Persekutuan Putrajaya",
                    "Kuala Lumpur", "Putrajaya", "Labuan", "Pulau Pinang", "Negeri Sembilan",
                    "Terengganu", "Kelantan", "Selangor", "Perak", "Pahang", "Johor",
@@ -2677,6 +2685,8 @@ def _kemas_alamat(alamat: str, negeri: str = "") -> str:
     if not alamat:
         return alamat
     seg = [s.strip(" .") for s in alamat.split(",") if s.strip(" .")]
+    # Normalisasi singkatan negeri ("WILAYAH PERSEKUTUAN KL" -> "Kuala Lumpur")
+    seg = [_ALIAS_NEGERI.get(s.lower(), s) for s in seg]
     keluar = []
     for s in seg:
         if not keluar or keluar[-1].lower() != s.lower():
@@ -2699,7 +2709,23 @@ def _kemas_alamat(alamat: str, negeri: str = "") -> str:
                 keluar.append(negeri.upper())
             elif negeri.lower() not in akhir.lower():
                 keluar[-1] = akhir + " " + negeri
-    # "…, 81100, JOHOR" -> "…, 81100 JOHOR" (poskod + negeri sebagai satu segmen)
+    # Format piawai: POSTCODE BANDAR, NEGERI
+    #   "…, MUAR, 84200 JOHOR"  -> "…, 84200 MUAR, JOHOR"
+    _kata_jalan = ("jalan", "jln", "lorong", "lrg", "persiaran", "tingkat", "tkt", "blok",
+                   "lot", "pt", "no", "aras", "ground", "floor", "bangunan", "menara")
+    for i, s in enumerate(keluar):
+        if not re.fullmatch(r"\d{5}", s):
+            continue
+        # kes A: poskod bersendirian, bandar di hadapannya
+        if i >= 1:
+            sebelum = keluar[i - 1]
+            ada_digit = bool(re.search(r"\d", sebelum))
+            kata_jalan = any(k in sebelum.lower().split() for k in _kata_jalan)
+            if not ada_digit and not kata_jalan and len(sebelum) > 2:
+                keluar[i - 1] = s + " " + sebelum
+                del keluar[i]
+        break
+    # "…, 81100, JOHOR" -> "…, 81100 JOHOR"
     if len(keluar) >= 2 and re.fullmatch(r"\d{5}", keluar[-2]) and \
             any(keluar[-1].lower().endswith(n.lower()) for n in _SENARAI_NEGERI):
         keluar = keluar[:-2] + [keluar[-2] + " " + keluar[-1]]
