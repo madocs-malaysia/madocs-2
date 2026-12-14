@@ -2733,17 +2733,36 @@ def bina_klinik():
         _al = (k.get("alamat", "") or "").strip().rstrip(",.")
         _al = _tanpa_nama_klinik(_al, k.get("klinik", ""))
         _al = re.sub(r",?\s*Malaysia\.?$", "", _al, flags=re.I).strip()
-        _bahagian = [_al] if _al else []
-        _pos = k.get("poskod", "") if k.get("poskod") and k["poskod"] not in _al else ""
-        _ban = (k.get("bandar", "") or "").upper() if k.get("bandar") and k["bandar"].lower() not in _al.lower() else ""
-        _gabung = " ".join(x for x in (_pos, _ban) if x)
-        if _gabung:
-            _bahagian.append(_gabung)
+        # Alamat disusun daripada medan berasingan (Alamat 1/2, Poskod, Bandar, Negeri).
+        _poskod = (k.get("poskod") or "").strip()
+        _bandar = (k.get("bandar") or "").strip()
         _negeri = (k.get("negeri") or "").strip()
-        # Wilayah Persekutuan: bandar sudah membawa nama itu (52000 KUALA LUMPUR),
-        # jadi negeri tidak diulang pada baris alamat; ia kekal untuk penapis negeri.
-        if _negeri and not _negeri.lower().startswith("wilayah persekutuan") \
-                and _negeri.lower() not in _al.lower():
+
+        # Buang poskod/bandar/negeri yang sudah tertulis di hujung Alamat 1.
+        if _al:
+            _seg = [x.strip(" .") for x in _al.split(",") if x.strip(" .")]
+            while _seg:
+                _akhir = _seg[-1].strip().lower()
+                if (_akhir == _poskod.lower() or _akhir == _bandar.lower()
+                        or _akhir == _negeri.lower()
+                        or _akhir == _negeri.replace("Wilayah Persekutuan ", "").lower()
+                        or (_poskod and _akhir.startswith(_poskod + " "))):
+                    _seg.pop()
+                    continue
+                break
+            _al = ", ".join(_seg)
+
+        _bahagian = [_al] if _al else []
+        _poskod_bandar = " ".join(x for x in (_poskod, _bandar) if x)
+        if _poskod_bandar:
+            _bahagian.append(_poskod_bandar.upper())
+        # Wilayah Persekutuan: jika bandar sudah "Kuala Lumpur"/"Putrajaya", negeri
+        # tidak diulang; jika bandar lain (cth. Ampang), tulis "W.P. KUALA LUMPUR".
+        if _negeri.lower().startswith("wilayah persekutuan"):
+            _wp_bandar = _negeri.replace("Wilayah Persekutuan ", "").strip().lower()
+            if _bandar.strip().lower() != _wp_bandar:
+                _bahagian.append("W.P. " + _wp_bandar.upper())
+        elif _negeri:
             _bahagian.append(_negeri.upper())
         alamat_penuh = ", ".join(x for x in _bahagian if x)
         if not _al:
