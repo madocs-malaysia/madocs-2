@@ -467,13 +467,12 @@ NAV_KUMPULAN = [
         ("Semak Status Ahli", "/semak-ahli/", "ahli"),
         ("Sahkan Sijil", "/sahkan/", "sahkan"),
     ]),
-    ("Klinik Ahli", "/klinik/", "klinik", []),
     ("Aktiviti", "/aktiviti/", "aktiviti", [
         ("Aktiviti", "/aktiviti/", "aktiviti"),
         ("Galeri", "/galeri/", "galeri"),
         ("Berita terkini", "/berita/", "berita"),
     ]),
-    ("Hubungi", "/hubungi/", "hubungi", []),
+    ("Klinik Ahli", "/klinik/", "klinik", []),   # butang berbingkai di hujung nav
 ]
 
 
@@ -483,8 +482,11 @@ def header(aktif):
     for label, href, kunci, anak in NAV_KUMPULAN:
         aktif_kumpulan = kunci == aktif or any(a[2] == aktif for a in anak)
         if not anak:
+            _kelas = "nav-cta " if href == "/klinik/" else ""
+            if aktif_kumpulan:
+                _kelas += "active"
             blok.append('<a class="%s" href="%s"%s>%s</a>'
-                        % ("active" if aktif_kumpulan else "", href,
+                        % (_kelas.strip(), href,
                            ' aria-current="page"' if aktif_kumpulan else "", esc(label)))
             continue
         sub = "".join('<a href="%s"%s>%s</a>'
@@ -503,7 +505,8 @@ def header(aktif):
     blok_mudah = []
     for label, href, kunci, anak in NAV_KUMPULAN:
         if not anak:
-            blok_mudah.append('<a href="%s">%s</a>' % (href, esc(label)))
+            blok_mudah.append('<a class="%s" href="%s">%s</a>'
+                              % ("mudah-cta" if href == "/klinik/" else "", href, esc(label)))
             continue
         sub = "".join('<a href="%s">%s</a>' % (h, esc(l)) for l, h, k in anak)
         blok_mudah.append('<details class="mudah-kumpulan"><summary>%s%s</summary>'
