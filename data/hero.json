@@ -3,6 +3,16 @@
  "selang_saat": 6,
  "slaid": [
   {
+   "jenis": "berita",
+   "slug": "2026-12-13-ccc9-sunathon-masjid-al-sultan-abdullah",
+   "besar": "assets/hero/ccc9-sunathon-besar.webp",
+   "telefon": "assets/hero/ccc9-sunathon-telefon.webp",
+   "alt": "Peserta, jurulatih dan urusetia CCC 9 bergambar bersama sepanduk MADOCS di Masjid Al-Sultan Abdullah, Presint Merdeka 118, Kuala Lumpur",
+   "tajuk": "CCC 9 & Sunathon CSR: 22 doktor, 55 kanak-kanak",
+   "kicker": "Kursus · 13 Disember 2026",
+   "pautan": "/berita/2026-12-13-ccc9-sunathon-masjid-al-sultan-abdullah/"
+  },
+  {
    "jenis": "imej",
    "slug": "2026-11-13-ccc9-pendaftaran-dibuka",
    "besar": "assets/hero/berita-2026-11-13-ccc9-pendaftaran-dibuka-besar.webp",

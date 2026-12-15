@@ -2,384 +2,130 @@
  "cara_edit": "Aktiviti/aktiviti lepas. Tarikh = YYYY-MM-DD. Kategori bebas (CCC, PCC, TTT, dll). Gambar: letak fail dalam folder assets/.",
  "aktiviti": [
   {
-   "slug": "2023-02-18-ccc1",
+   "slug": "2026-12-13-ccc9-sunathon",
    "kategori": "CCC",
-   "tajuk": "Comprehensive Circumcision Course 1 (CCC 1)",
-   "tarikh": "2023-02-18",
-   "tempat": "Hotel Maluri Kuala Lumpur",
-   "gambar": "assets/galeri/program-2023/ccc1-02.webp",
-   "gambar_alt": "Penceramah di pentas CCC 1 dengan latar sepanduk MADOCS dan PERDIM",
-   "ringkas": "Kursus komprehensif pertama MADOCS, menampilkan empat kaedah berkhatan dengan 5 penceramah dan 12 jurulatih amali. Seramai 59 peserta mengikuti kursus dan 93 pesakit daripada golongan asnaf, fakir dan B40 menerima manfaat melalui program CSR tajaan PPZ Wilayah Persekutuan.",
+   "tajuk": "CCC 9 & Sunathon CSR, Masjid Al-Sultan Abdullah",
+   "tarikh": "2026-12-13",
+   "tempat": "Masjid Al-Sultan Abdullah, Presint Merdeka 118, Kuala Lumpur",
+   "gambar": "assets/galeri/ccc9-2026/01.webp",
+   "gambar_alt": "Peserta, jurulatih dan urusetia CCC 9 bergambar bersama sepanduk MADOCS di Masjid Al-Sultan Abdullah, Presint Merdeka 118, Kuala Lumpur",
+   "ringkas": "Comprehensive Circumcision Course Siri ke-9 (CCC 9) di Masjid Al-Sultan Abdullah, Kuala Lumpur: 22 doktor mengikuti latihan empat kaedah berkhatan moden. Pada hari yang sama, Sunathon CSR mengkhitankan 55 kanak-kanak secara percuma.",
    "laporan": [
-    "Empat kaedah berkhatan diperkenalkan dalam kursus ini, dengan gabungan sesi kuliah dan latihan amali yang dikendalikan 12 jurulatih.",
-    "Program CSR bersama PPZ Wilayah Persekutuan membolehkan 93 pesakit daripada golongan asnaf, fakir dan B40 menerima rawatan berkhatan tanpa bayaran."
+    "Kursus memberi tumpuan kepada kaedah berkhatan selain dorsal slit: forceps-guided, Smart Klamp, Tekno Klem (mould & glue) dan ZSR Stapler. Peserta mengikuti kuliah, demonstrasi serentak dan sesi hands-on di bawah bimbingan jurulatih berpengalaman.",
+    "Seramai 55 orang kanak-kanak telah dikhatankan secara selamat oleh pasukan doktor dan jururawat terlatih dalam program Sunathon CSR yang berlangsung serentak. Setiap peserta kursus berpeluang menjalankan kes demonstrasi dan hands-on yang direkodkan untuk tujuan Privileging Berkhatan Lain-lain Kaedah dalam sistem iHealth. Kursus diiktiraf 8 mata CPD.",
+    "MADOCS mengucapkan terima kasih kepada Masjid Al-Sultan Abdullah atas kerjasama dan kemudahan, kepada Nano Medic Care (NMC) atas tajaan peranti Tekno Klem dan ZSR, serta Ionic Global atas tajaan semburan Antaviro untuk setiap kanak-kanak."
    ],
-   "peta": "https://maps.app.goo.gl/AthV2RXuoTJWMm1z8"
+   "peta": "https://www.google.com/maps/search/?api=1&query=Masjid+Al-Sultan+Abdullah+Jalan+Stadium+Kuala+Lumpur"
   },
   {
-   "slug": "2023-02-26-micc-putrajaya",
-   "kategori": "Persidangan",
-   "tajuk": "Malaysian International Circumcision Conference 2023",
-   "tarikh": "2023-02-26",
-   "tempat": "The Everly Putrajaya",
-   "gambar": "assets/galeri/program-2023/micc-05.webp",
-   "gambar_alt": "Gambar berkumpulan peserta MICC 2023 di The Everly Hotel Putrajaya",
-   "ringkas": "MADOCS menyertai Malaysian International Circumcision Conference 2023 di Putrajaya. Presiden menyampaikan ceramah bertajuk \"Roles of MADOCS in Malaysia\" dan MADOCS turut mengadakan sesi bersama media.",
-   "laporan": [
-    "Ceramah \"Roles of MADOCS in Malaysia\" memperkenalkan peranan pertubuhan kepada peserta antarabangsa dan pengamal tempatan.",
-    "Kehadiran MADOCS dalam persidangan ini membuka ruang perbincangan dengan rakan NGO dan pihak berkepentingan industri berkhatan."
-   ],
-   "peta": "https://maps.app.goo.gl/UH8L94g7WADpR2w88"
-  },
-  {
-   "slug": "2023-03-31-agm-pertama",
-   "kategori": "AGM",
-   "tajuk": "Mesyuarat Agung Tahunan Pertama MADOCS",
-   "tarikh": "2023-03-31",
-   "tempat": "TAMU Hotel & Suites Kuala Lumpur",
-   "gambar": "assets/galeri/program-2023/agm1-04.webp",
-   "gambar_alt": "Gambar berkumpulan ahli selepas Mesyuarat Agung Tahunan Pertama MADOCS",
-   "ringkas": "Mesyuarat Agung Tahunan pertama diadakan di Hotel Tamu, Kampung Baru. Dalam mesyuarat ini, keahlian kumpulan pertama seramai 85 ahli diluluskan, menandakan bermulanya keanggotaan rasmi pertubuhan.",
-   "laporan": [
-    "Seramai 85 ahli kumpulan pertama diluluskan keahliannya dalam mesyuarat ini.",
-    "Mesyuarat turut membincangkan hala tuju program latihan dan penyeragaman caj berkhatan."
-   ],
-   "peta": "https://maps.app.goo.gl/BfsX5rmcokpeiQHc6"
-  },
-  {
-   "slug": "2023-12-31-mesyuarat-ajk-2023",
-   "kategori": "Mesyuarat",
-   "tajuk": "Mesyuarat Ahli Jawatankuasa MADOCS Sesi 2023",
-   "tarikh": "2023-07-02",
-   "tempat": "Pelbagai lokasi",
-   "gambar": "assets/galeri/program-2023/umum-01.webp",
-   "gambar_alt": "Ahli jawatankuasa MADOCS dalam perbincangan meja bulat",
-   "ringkas": "Sepanjang tahun pertama, tiga mesyuarat ahli jawatankuasa direkodkan iaitu pada 18 Februari di Hotel Maluri Cheras, 31 Mac di Hotel Tamu Kampung Baru dan 2 Julai di Yahala Restaurant, Kuala Lumpur. Urusan harian pula dibuat melalui kumpulan WhatsApp jawatankuasa.",
-   "laporan": [
-    "Mesyuarat dijalankan secara fizikal dengan pilihan hadir dalam talian bagi ahli yang berada jauh.",
-    "Keputusan harian dibincangkan dalam kumpulan WhatsApp jawatankuasa dan direkodkan secara rasmi dalam mesyuarat."
-   ],
-   "peta_lain": [
-    {
-     "label": "Hotel Maluri Kuala Lumpur",
-     "url": "https://maps.app.goo.gl/AthV2RXuoTJWMm1z8"
-    },
-    {
-     "label": "TAMU Hotel & Suites Kuala Lumpur",
-     "url": "https://maps.app.goo.gl/BfsX5rmcokpeiQHc6"
-    },
-    {
-     "label": "YaHala Restaurant (Chulan)",
-     "url": "https://maps.app.goo.gl/erBakqjkACrmRNpS9"
-    }
-   ]
-  },
-  {
-   "slug": "2023-08-27-ccc2",
-   "kategori": "CCC",
-   "tajuk": "Comprehensive Circumcision Course 2 (CCC 2)",
-   "tarikh": "2023-08-27",
-   "tempat": "Hotel Maluri Kuala Lumpur",
-   "gambar": "assets/galeri/program-2023/ccc2-03.webp",
-   "gambar_alt": "Penceramah menyampaikan kuliah di CCC 2",
-   "ringkas": "Kursus komprehensif kedua menampilkan lima kaedah berkhatan, 6 penceramah dan 12 jurulatih amali. Seramai 57 peserta menyertai kursus dan 76 pesakit menerima rawatan melalui program CSR tajaan PPZ Wilayah Persekutuan.",
-   "laporan": [
-    "Sebelas ahli baharu turut diluluskan keahliannya pada tarikh yang sama.",
-    "Sambutan peserta dan pesakit melebihi jangkaan, menyamai pencapaian kursus pertama."
-   ],
-   "peta": "https://maps.app.goo.gl/AthV2RXuoTJWMm1z8"
-  },
-  {
-   "slug": "2023-09-17-perak-circumcision-update",
-   "kategori": "Ceramah",
-   "tajuk": "Perak Circumcision Update 2023",
-   "tarikh": "2023-09-17",
-   "tempat": "Hotel Taiping Perdana Taiping",
-   "gambar": "assets/kad-aktiviti/2023-09-17-perak-circumcision-update.webp",
-   "gambar_alt": "Kad program Perak Circumcision Update 2023, 17 September 2023",
-   "ringkas": "Presiden MADOCS dijemput menyampaikan ceramah \"Introduction to MADOCS\" di Perak Circumcision Update 2023, menjadikan pertubuhan ini dikenali di peringkat negeri.",
-   "laporan": [
-    "Ceramah memperkenalkan peranan, program latihan dan pendekatan keselamatan berkhatan yang dibawa MADOCS."
-   ],
-   "peta": "https://maps.app.goo.gl/bjZKZ6p5qE2vUdrh9"
-  },
-  {
-   "slug": "2023-11-01-garis-panduan-khatan-kkm",
-   "kategori": "Dasar",
-   "tajuk": "Mesyuarat Semakan Garis Panduan Khatan Kementerian Kesihatan Malaysia",
-   "tarikh": "2023-11-01",
-   "tempat": "Kementerian Kesihatan Malaysia",
-   "gambar": "assets/kad-aktiviti/2023-11-01-garis-panduan-khatan-kkm.webp",
-   "gambar_alt": "Kad program Mesyuarat Semakan Garis Panduan Khatan Kementerian Kesihatan Malaysia, 1 November 2023",
-   "ringkas": "MADOCS mewakili sektor swasta dalam mesyuarat semakan Garis Panduan Khatan Kementerian Kesihatan Malaysia. Mesyuarat bersetuju menubuhkan Jawatankuasa Khatan Kebangsaan dan MADOCS diberi dua kerusi wakil.",
-   "laporan": [
-    "Mesyuarat dihadiri Bahagian Amalan Perubatan, Bahagian Perkembangan Kesihatan Awam, Bahagian Pembangunan Kesihatan Keluarga, pakar bedah KKM serta wakil NGO perubatan.",
-    "Jawatankuasa Khatan Kebangsaan ditubuhkan untuk merangka garis panduan berkhatan, termasuk teknik dorsal slit, khatan di premis KKM dan swasta, khatan beramai-ramai, aspek medico-legal dan mekanisme rujukan komplikasi.",
-    "Sektor swasta diwakili MADOCS (2 wakil), PERDIM, MMA dan APHM (seorang wakil setiap satu)."
-   ],
-   "peta": "https://maps.app.goo.gl/gw39eivvfVSP62TQ7"
-  },
-  {
-   "slug": "2024-01-30-garis-panduan-khatan-kkm-2024",
-   "kategori": "Dasar",
-   "tajuk": "Siri Mesyuarat Garis Panduan Khatan Kebangsaan 2024",
-   "tarikh": "2024-01-30",
-   "tempat": "Cyberjaya, Port Dickson, Genting Highlands dan Putrajaya",
-   "gambar": "assets/galeri/program-2024/2024-07.webp",
-   "gambar_alt": "Mesyuarat semakan garis panduan berkhatan bersama wakil Kementerian Kesihatan",
-   "ringkas": "MADOCS menyertai siri mesyuarat semakan Garis Panduan Berkhatan Kementerian Kesihatan Malaysia sepanjang 2024, termasuk mesyuarat Bil. 1/2024 di Cyberjaya, Bil. 2/2024 di Port Dickson dan Bil. 3/2024 di Genting Highlands. Technical Working Group turut bersidang bagi menyiapkan versi akhir garis panduan kebangsaan.",
-   "laporan": [
-    "Mesyuarat membincangkan semakan dokumen garis panduan khatan KKM untuk tujuan privileging khatan.",
-    "Mesyuarat Technical Working Group diadakan pada 14 Jun, 19 Julai, 27-28 Ogos dan 4-6 September 2024 bagi semakan akhir garis panduan serta perancangan Kursus Privileging dan simposium kebangsaan.",
-    "Pada 3 Oktober 2024, MADOCS turut serta dalam mesyuarat modul khatan dalam aplikasi MySejahtera di E1 KKM Putrajaya, membincangkan penggunaan aplikasi untuk data dan rekod khatan serta komplikasi."
-   ]
-  },
-  {
-   "slug": "2024-02-24-ccc3-pulau-pinang",
-   "kategori": "CCC",
-   "tajuk": "Comprehensive Circumcision Course 3 (CCC 3)",
-   "tarikh": "2024-02-24",
-   "tempat": "Bayview Hotel dan H-Medical Centre, Pulau Pinang",
-   "gambar": "assets/galeri/program-2024/2024-11.webp",
-   "gambar_alt": "Dewan kursus MADOCS dipenuhi peserta",
-   "ringkas": "Kursus komprehensif ketiga diadakan di Pulau Pinang dengan latihan teori dan amali berkhatan, melibatkan peserta doktor dari seluruh negara.",
-   "laporan": [
-    "Kursus dijalankan selama dua hari di Bayview Hotel untuk sesi teori dan H-Medical Centre untuk latihan amali."
-   ]
-  },
-  {
-   "slug": "2024-05-06-ttt-hrdc-sunway",
-   "kategori": "Latihan",
-   "tajuk": "Program Train The Trainer HRDC, Sunway Nexus",
-   "tarikh": "2024-05-06",
-   "tempat": "Sunway Nexus, Kota Damansara, Selangor",
-   "gambar": "assets/galeri/program-2024/2024-19.webp",
-   "gambar_alt": "Jurulatih berkhatan dalam sesi latihan amali",
-   "ringkas": "Dua siri Program Train The Trainer di bawah HRDC di Sunway Nexus, Kota Damansara, dikendalikan oleh barisan penceramah MADOCS bagi melahirkan jurulatih khatan bertauliah.",
-   "laporan": [
-    "Siri pertama berlangsung 6-10 Mei 2024 dan siri kedua 5-9 Ogos 2024, dengan penyertaan beberapa ahli jawatankuasa sebagai penceramah."
-   ]
-  },
-  {
-   "slug": "2024-05-18-agm-ke-2",
-   "kategori": "AGM",
-   "tajuk": "AGM ke-2 dan Persidangan Antarabangsa",
-   "tarikh": "2024-05-18",
-   "tempat": "Hotel Maluri, Taman Maluri, Kuala Lumpur",
-   "gambar": "assets/galeri/program-2024/2024-28.webp",
-   "gambar_alt": "Poster Mesyuarat Agung Tahunan ke-2 MADOCS 2024",
-   "ringkas": "Mesyuarat Agung Tahunan kedua diadakan di Hotel Maluri, Kuala Lumpur, dengan pembentangan laporan tahunan dan pemilihan ahli jawatankuasa sesi 2025-2026. Pada tarikh yang sama, Presiden membentangkan ceramah \"Role of MADOCS in Circumcision\" di persidangan antarabangsa.",
-   "laporan": [
-    "Keahlian diluluskan dalam sesi mesyuarat sepanjang 2024 berjumlah 168 ahli, terdiri daripada 36 Life Member dan 132 Ordinary Member sehingga 21 November 2024."
-   ]
-  },
-  {
-   "slug": "2024-08-27-latihan-dorsal-slit-jurulatih",
-   "kategori": "Latihan",
-   "tajuk": "Latihan Teknik Dorsal Slit untuk Jurulatih Khatan",
-   "tarikh": "2024-08-27",
-   "tempat": "",
-   "gambar": "assets/galeri/program-2024/2024-20.webp",
-   "gambar_alt": "Dewan besar semasa program latihan MADOCS",
-   "ringkas": "Seramai 100 jurulatih khatan menamatkan latihan teknik dorsal slit dengan jayanya, sebahagian daripada usaha menyediakan jurulatih bertauliah untuk kursus peringkat kebangsaan.",
-   "laporan": []
-  },
-  {
-   "slug": "2024-09-14-ccc5-kota-kinabalu",
-   "kategori": "CCC",
-   "tajuk": "Comprehensive Circumcision Course 5 (CCC 5)",
-   "tarikh": "2024-09-14",
-   "tempat": "Horizon Hotel, Kota Kinabalu, Sabah",
-   "gambar": "assets/galeri/program-2024/2024-13.webp",
-   "gambar_alt": "Sesi kuliah dalam kursus berkhatan MADOCS",
-   "ringkas": "Kursus CCC 5 di Kota Kinabalu menumpukan latihan penggunaan peranti ZSR generasi kedua dalam prosedur berkhatan, selain sesi teori asas khatan.",
-   "laporan": []
-  },
-  {
-   "slug": "2024-09-14-sunathon-madocs-ums",
+   "slug": "2026-09-17-pelancaran-garis-panduan",
    "kategori": "Program",
-   "tajuk": "Sunathon MADOCS–UMS, Kota Kinabalu",
-   "tarikh": "2024-09-14",
-   "tempat": "Universiti Malaysia Sabah, Kota Kinabalu, Sabah",
-   "gambar": "assets/galeri/program-2024/2024-21.webp",
-   "gambar_alt": "Ceramah khatan di hadapan sepanduk program jelajah khatan",
-   "ringkas": "Program khatan beramai-ramai bersama Universiti Malaysia Sabah, diteruskan sebagai sebahagian daripada tanggungjawab sosial MADOCS bersama rakan kerjasama di Sabah.",
-   "laporan": []
+   "tajuk": "Pelancaran Garis Panduan Berkhatan Kebangsaan",
+   "tarikh": "2026-09-17",
+   "tempat": "Hospital Shah Alam",
+   "gambar": "assets/galeri/pelancaran-2026/06.webp",
+   "gambar_alt": "Stand pelancaran Buku Garis Panduan Berkhatan (Lelaki) 2026 di majlis pelancaran rasmi Kementerian Kesihatan Malaysia",
+   "ringkas": "Garis Panduan Berkhatan Kebangsaan dilancarkan pada 17 September 2026 di Auditorium Hospital Shah Alam, bersempena sambutan Hari Keselamatan Pesakit Sedunia.",
+   "peta": "https://maps.app.goo.gl/bVJhsaYaRMocCLS66",
+   "isi": [
+    "Pada 17 September 2026, Garis Panduan Berkhatan Kebangsaan dilancarkan di Auditorium Hospital Shah Alam, bersempena sambutan Hari Keselamatan Pesakit Sedunia. Majlis itu dirasmikan oleh Ketua Pengarah Kesihatan.",
+    "MADOCS turut membuka booth sepanjang majlis, memberi penerangan kepada pengamal perubatan dan pelawat mengenai latihan serta program privileging berkhatan pertubuhan.",
+    "MADOCS mengucapkan terima kasih kepada Kementerian Kesihatan Malaysia dan semua pihak yang terlibat dalam menjayakan majlis tersebut."
+   ]
   },
   {
-   "slug": "2024-10-23-privileging-course-part-1",
+   "slug": "2026-09-16-mesyuarat-ajk-bil2",
+   "kategori": "Mesyuarat",
+   "tajuk": "Mesyuarat Ahli Jawatankuasa Bil. 2/2026",
+   "tarikh": "2026-09-16",
+   "tempat": "Restoran Qasar Balqis (Taman Melati)",
+   "gambar": "assets/galeri/mesyuarat-ajk-2026/01.webp",
+   "gambar_alt": "Ahli jawatankuasa dalam perbincangan mesyuarat",
+   "ringkas": "Mesyuarat Ahli Jawatankuasa Bil. 2 membincangkan perancangan program dan latihan MADOCS.",
+   "peta": "https://maps.app.goo.gl/d5GBzpPM69FCwx277"
+  },
+  {
+   "slug": "2026-06-18-pcc2-4-semporna",
    "kategori": "PCC",
-   "tajuk": "Privileging Course for Circumcision (Dorsal Slit) Part 1",
-   "tarikh": "2024-10-23",
-   "tempat": "Hotel Raia, Kuala Terengganu, Terengganu",
-   "gambar": "assets/galeri/program-2024/2024-23.webp",
-   "gambar_alt": "Slaid kursus Privileging for Circumcision (Dorsal Slit) 23 Oktober 2024",
-   "ringkas": "Kursus privileging khatan dorsal slit yang pertama dianjurkan bersama Kementerian Kesihatan untuk doktor swasta. Seramai 95 peserta menduduki kursus dan 92 lulus.",
-   "laporan": []
+   "tajuk": "PCC2-4 Semporna",
+   "tarikh": "2026-06-18",
+   "tempat": "Dewan Arena Masyarakat Semporna",
+   "gambar": "assets/aktiviti-pcc2-4-semporna.webp",
+   "gambar_alt": "Sepanduk kursus PCC2-4 dipasang di hadapan premis di Semporna",
+   "ringkas": "Kursus PCC2-4 dijalankan di Semporna, Sabah dengan sesi kuliah dan latihan amali.",
+   "peta": "https://maps.app.goo.gl/jj4YHSSC4fwZVuUr9"
   },
   {
-   "slug": "2024-10-24-national-circumcision-symposium",
-   "kategori": "Persidangan",
-   "tajuk": "National Circumcision Symposium 2024",
-   "tarikh": "2024-10-24",
-   "tempat": "Hotel Raia, Kuala Terengganu, Terengganu",
-   "gambar": "assets/galeri/program-2024/2024-24.webp",
-   "gambar_alt": "Gambar berkumpulan peserta National Circumcision Symposium 2024",
-   "ringkas": "Simposium khatan kebangsaan yang julung kali diadakan, anjuran Kementerian Kesihatan Malaysia dengan kerjasama MADOCS, PERDIM dan MMA.",
-   "laporan": [
-    "Simposium menjadi platform pertemuan penggubal dasar, pakar bedah dan pengamal khatan dari seluruh negara."
-   ]
-  },
-  {
-   "slug": "2025-02-09-ccc5",
+   "slug": "2026-05-31-ccc8-masjid-putra",
    "kategori": "CCC",
-   "tajuk": "Comprehensive Circumcision Course 5 (CCC 5)",
-   "tarikh": "2025-02-09",
-   "tempat": "",
-   "gambar": "assets/galeri/program-2025/2025-10.webp",
-   "gambar_alt": "Peserta kursus bergambar di hadapan bangunan",
-   "ringkas": "Kursus komprehensif berkhatan MADOCS diteruskan pada 2025 dengan siri kelima. Laporan Aktiviti 2025 merekodkan tarikh 9 Februari 2025.",
-   "laporan": [
-    "Nota: Laporan Aktiviti 2024 merekodkan CCC 5 pada 14 September 2024 di Horizon Hotel, Kota Kinabalu. Tarikh dan lokasi sebenar perlu disahkan oleh urusetia."
-   ]
+   "tajuk": "CCC8 Putrajaya",
+   "tarikh": "2026-05-31",
+   "tempat": "Masjid Putra Putrajaya",
+   "gambar": "assets/kad-aktiviti/2026-05-31-ccc8-masjid-putra.webp",
+   "ringkas": "Kursus CCC8 diadakan di Masjid Putra, Putrajaya, dengan sesi hands-on pada 48 kanak-kanak.",
+   "peta": "https://maps.app.goo.gl/VCBSGgNAEkTpvtua7",
+   "gambar_alt": "Kad program CCC8 Putrajaya, 31 Mei 2026",
+   "video": "assets/video/sunathon-putra-2026-05-31.mp4",
+   "video_poster": "assets/video/sunathon-putra-2026-05-31-poster.jpg",
+   "video_tajuk": "Video program",
+   "video_alt": "Video program Sunathon CCC 8 di Masjid Putra, Putrajaya — dewan kuliah dan gambar kumpulan peserta",
+   "video_nota": "24 saat · Dewan kuliah dan gambar kumpulan peserta CCC 8.",
+   "video_lebar": 640,
+   "video_tinggi": 352
   },
   {
-   "slug": "2025-04-13-mesyuarat-ajk-bil-2",
-   "kategori": "Mesyuarat",
-   "tajuk": "Mesyuarat Ahli Jawatankuasa Bil. 2/2025",
-   "tarikh": "2025-04-13",
-   "tempat": "YaHala Restaurant, Chulan, Kuala Lumpur",
-   "gambar": "assets/galeri/program-2025/2025-12.webp",
-   "gambar_alt": "Peserta mesyuarat di meja panjang",
-   "ringkas": "Mesyuarat ahli jawatankuasa kedua sesi 2025 diadakan di YaHala Restaurant, Chulan, dengan kehadiran 11 daripada 13 ahli jawatankuasa.",
-   "laporan": [
-    "Sepanjang 2025, empat mesyuarat ahli jawatankuasa direkodkan dengan kadar kehadiran antara 7 hingga 13 daripada 13 ahli."
-   ]
-  },
-  {
-   "slug": "2025-05-26-mesyuarat-pelaksanaan-ccc6",
-   "kategori": "Mesyuarat",
-   "tajuk": "Mesyuarat Pelaksanaan CCC 6",
-   "tarikh": "2025-05-26",
-   "tempat": "",
-   "gambar": "assets/kad-aktiviti/2025-05-26-mesyuarat-pelaksanaan-ccc6.webp",
-   "gambar_alt": "Kad program Mesyuarat Pelaksanaan CCC 6, 26 Mei 2025",
-   "ringkas": "Mesyuarat pelaksanaan bagi kursus CCC 6 yang diadakan di Hotel Maluri, Cheras pada 1 Jun 2025, meliputi pendaftaran peserta, tenaga pengajar dan persiapan latihan amali.",
-   "laporan": []
-  },
-  {
-   "slug": "2025-05-31-ttt-teknoklem-cheras",
-   "kategori": "TTT",
-   "tajuk": "TTT Teknoklem",
-   "tarikh": "2025-05-31",
-   "tempat": "Hotel Maluri Kuala Lumpur",
-   "gambar": "assets/galeri/ccc6-cheras-2025/33.webp",
-   "gambar_alt": "Pembentang menerangkan kaedah Teknoklem dengan slaid, Train The Trainer di Hotel Maluri Cheras",
-   "ringkas": "Train The Trainer (TTT) Teknoklem pada Sabtu 31 Mei 2025, sehari sebelum CCC6, di Hotel Maluri, Cheras. Sesi berpusat pada kaedah gam Teknoklem: penerangan slaid, demonstrasi kit dan latihan amali tangan peserta di meja.",
-   "peta": "https://maps.app.goo.gl/AthV2RXuoTJWMm1z8"
-  },
-  {
-   "slug": "2025-06-01-ccc6-hotel-maluri",
-   "kategori": "CCC",
-   "tajuk": "CCC6 Cheras",
-   "tarikh": "2025-06-01",
-   "tempat": "Hotel Maluri Kuala Lumpur",
-   "gambar": "assets/galeri/ccc6-cheras-2025/13.webp",
-   "gambar_alt": "Gambar kumpulan besar peserta CCC6 di atas pentas, Hotel Maluri Cheras",
-   "ringkas": "Comprehensive Circumcision Course 6 (CCC6) pada Ahad 1 Jun 2025 di Hotel Maluri, Cheras. Ceramah anatomi dan anestesia tempatan, kaedah Guillotine, Teknoklem dan stapler, demonstrasi prosedur secara langsung, serta latihan amali di tiga stesen dengan pesakit sebenar di bawah penyeliaan fasilitator. Sehari sebelum itu, Train The Trainer (TTT) Teknoklem diadakan di hotel yang sama.",
-   "peta": "https://maps.app.goo.gl/AthV2RXuoTJWMm1z8"
-  },
-  {
-   "slug": "2025-07-22-twg-bil-5-melaka",
-   "kategori": "Dasar",
-   "tajuk": "Mesyuarat TWG Panduan Berkhatan KKM Bil. 5/2025",
-   "tarikh": "2025-07-22",
-   "tempat": "Melaka",
-   "gambar": "assets/galeri/program-2025/2025-13.webp",
-   "gambar_alt": "Mesyuarat Technical Working Group bersama wakil Kementerian Kesihatan",
-   "ringkas": "Mesyuarat Technical Working Group Garis Panduan Berkhatan Kementerian Kesihatan Malaysia Bil. 5/2025 diadakan di Melaka selama tiga hari, menyambung semakan dokumen garis panduan kebangsaan.",
-   "laporan": []
-  },
-  {
-   "slug": "2025-08-10-lawatan-tapak-pcc2-1",
-   "kategori": "Mesyuarat",
-   "tajuk": "Mesyuarat Pelaksanaan dan Lawatan Tapak PCC 2-1, Batu Pahat",
-   "tarikh": "2025-08-10",
-   "tempat": "Klinik Kurnia, Batu Pahat, Johor",
-   "gambar": "assets/galeri/program-2025/2025-16.webp",
-   "gambar_alt": "Peserta melawat booth pameran semasa program",
-   "ringkas": "Mesyuarat pelaksanaan dan lawatan tapak bagi kursus PCC 2-1 di Batu Pahat, sekaligus menjadi mesyuarat ahli jawatankuasa Bil. 3/2025 di Klinik Kurnia.",
-   "laporan": [
-    "Lawatan tapak memastikan dewan kuliah, ruang latihan amali dan peralatan mencukupi sebelum kursus pada September 2025."
-   ]
-  },
-  {
-   "slug": "2025-09-13-pcc2-1-batu-pahat",
+   "slug": "2026-05-30-pcc2-3-putrajaya",
    "kategori": "PCC",
-   "tajuk": "PCC2-1 Batu Pahat",
-   "tarikh": "2025-09-13",
-   "tempat": "The Katerina Hotel Batu Pahat",
-   "gambar": "assets/galeri/batu-pahat-2025/01.webp",
-   "ringkas": "Privileging Course for Circumcision Part 2 (Siri 1) di Batu Pahat, Johor. Seramai 21 peserta lulus penilaian kursus. Pada hari yang sama, Memorandum Persefahaman (MoU) dengan Nano Medic Care ditandatangani.",
-   "gambar_alt": "Peserta, fasilitator dan urusetia PCC2-1 bergambar bersama sepanduk Privileging Course for Circumcision (Dorsal Slit) Part 2 di The Katerina Hotel, Batu Pahat",
-   "peta": "https://maps.app.goo.gl/H6T116kKbjhd6hnTA"
+   "tajuk": "PCC2-3 Putrajaya",
+   "tarikh": "2026-05-30",
+   "tempat": "Masjid Putra Putrajaya",
+   "gambar": "assets/aktiviti-pcc2-3-putrajaya.webp",
+   "gambar_alt": "Ruang pameran dan kaunter pendaftaran kursus PCC2-3 di Putrajaya",
+   "ringkas": "Kursus PCC2-3 diadakan di Masjid Putra, Putrajaya (8 mata CPD), dengan sekitar 82 kanak-kanak didaftarkan. Malam yang sama berlangsung Mesyuarat AJK Bil. 1.",
+   "peta": "https://maps.app.goo.gl/VCBSGgNAEkTpvtua7"
   },
   {
-   "slug": "2025-09-01-ccc7-ttt-batu-pahat",
-   "kategori": "CCC",
-   "tajuk": "CCC7, PCC2-1 dan TTT Touchstone, Batu Pahat",
-   "tarikh": "2025-09-13",
-   "tempat": "The Katerina Hotel Batu Pahat",
-   "gambar": "assets/galeri/batu-pahat-2025/20.webp",
-   "ringkas": "Privileging Course for Circumcision Part 2 (PCC2-1) dan Comprehensive Circumcision Course 7 (CCC7) berlangsung serentak pada 13 September 2025 di The Katerina Hotel, Batu Pahat, hotel dan tingkat sama, dewan berlainan, bersama Program Khatan Percuma Klinik Kurnia dan majlis menandatangani MoU dengan Nano Medic Care. Sesi Train The Trainer (TTT) Touchstone Circumcision Stapler diadakan pada 14 September 2025. Dr Darsono dari ASDOKI (Indonesia) turut hadir.",
-   "tarikh_papar": "13-14 September 2025",
-   "gambar_alt": "Sesi kuliah Comprehensive Circumcision Course 7 (CCC7): slaid kursus dipaparkan pada skrin dengan peserta duduk di meja bulat",
-   "peta": "https://maps.app.goo.gl/H6T116kKbjhd6hnTA",
-   "tamat": "2025-09-14"
+   "slug": "2026-05-21-webinar-penjagaan-luka",
+   "kategori": "Webinar",
+   "tajuk": "Webinar Penjagaan Luka Selepas Berkhatan",
+   "tarikh": "2026-05-21",
+   "tempat": "Dalam talian",
+   "gambar": "assets/kad-aktiviti/2026-05-21-webinar-penjagaan-luka.webp",
+   "ringkas": "Webinar penjagaan luka selepas berkhatan bersama Antaviro HOCl, dijalankan dalam talian pada 9-11 malam.",
+   "gambar_alt": "Kad program Webinar Penjagaan Luka Selepas Berkhatan, 21 Mei 2026"
   },
   {
-   "slug": "2025-10-01-mesyuarat-pelaksanaan-pcc2-2",
-   "kategori": "Mesyuarat",
-   "tajuk": "Mesyuarat Pelaksanaan PCC 2-2",
-   "tarikh": "2025-10-01",
-   "tempat": "Masjid Wilayah Persekutuan, Kuala Lumpur",
-   "gambar": "assets/kad-aktiviti/2025-10-01-mesyuarat-pelaksanaan-pcc2-2.webp",
-   "gambar_alt": "Kad program Mesyuarat Pelaksanaan PCC 2-2, 1 Oktober 2025",
-   "ringkas": "Mesyuarat pelaksanaan bagi kursus PCC 2-2 yang diadakan di Masjid Wilayah Persekutuan pada 27 Disember 2025.",
-   "laporan": []
+   "slug": "2026-04-26-program-madocs",
+   "kategori": "AGM",
+   "tajuk": "CME, Jamuan Aidilfitri dan AGM Ke-4",
+   "tarikh": "2026-04-26",
+   "tempat": "Howard Johnson By Wyndham Kuala Lumpur 118",
+   "gambar": "assets/aktiviti-agm-2026.webp",
+   "gambar_alt": "Dewan Program MADOCS 2026 di Howard Johnson by Wyndham, Kuala Lumpur",
+   "ringkas": "Program MADOCS 2026 (4 mata CPD) menggabungkan sesi CME, Jamuan Aidilfitri yang dihadiri 80 orang, dan AGM Ke-4 dengan pemilihan ahli jawatankuasa sesi 2026-2028.",
+   "peta": "https://maps.app.goo.gl/HNM9hMjC595CNJbc9"
   },
   {
-   "slug": "2025-10-21-twg-meeting",
-   "kategori": "Dasar",
-   "tajuk": "Mesyuarat Technical Working Group, Oktober 2025",
-   "tarikh": "2025-10-21",
-   "tempat": "",
-   "gambar": "assets/galeri/program-2025/2025-13.webp",
-   "gambar_alt": "Mesyuarat Technical Working Group bersama wakil Kementerian Kesihatan",
-   "ringkas": "Mesyuarat Technical Working Group selama tiga hari pada Oktober 2025 bagi meneruskan kerja penyiapan garis panduan khatan kebangsaan.",
-   "laporan": []
+   "slug": "2026-01-26-pcc1-2-kota-kinabalu",
+   "kategori": "PCC",
+   "tajuk": "PCC1-2 Kota Kinabalu",
+   "tarikh": "2026-01-26",
+   "tempat": "The Klagan Regency Kota Kinabalu",
+   "gambar": "assets/aktiviti-pcc1-2-kota-kinabalu.webp",
+   "gambar_alt": "Foto berkumpulan peserta kursus PCC1-2 di Kota Kinabalu",
+   "ringkas": "Kursus PCC1-2 dihadiri 76 peserta di Hotel Klagan Regency 1Borneo, Kota Kinabalu.",
+   "peta": "https://maps.app.goo.gl/7RxiJ8C3P2Hdh5wXA"
   },
   {
-   "slug": "2025-10-24-munas-bogor",
-   "kategori": "Persidangan",
-   "tajuk": "MUNAS Bogor, Indonesia",
-   "tarikh": "2025-10-24",
-   "tempat": "Bogor, Jawa Barat, Indonesia",
-   "gambar": "assets/galeri/program-2025/2025-18.webp",
-   "gambar_alt": "Dua penceramah di pentas program MADOCS",
-   "ringkas": "Wakil MADOCS menyertai MUNAS di Bogor, Indonesia, bagi mengeratkan hubungan dengan pengamal khatan serantau dan mengikuti perkembangan amalan berkhatan di sana.",
-   "laporan": []
-  },
-  {
-   "slug": "2025-11-22-mesyuarat-ajk-bil-4",
-   "kategori": "Mesyuarat",
-   "tajuk": "Mesyuarat Ahli Jawatankuasa Bil. 4/2025",
-   "tarikh": "2025-11-22",
-   "tempat": "Qasar Balqis Restaurant, Ampang, Kuala Lumpur",
-   "gambar": "assets/galeri/program-2025/2025-21.webp",
-   "gambar_alt": "Ahli jawatankuasa MADOCS bergambar bersama",
-   "ringkas": "Mesyuarat ahli jawatankuasa terakhir bagi 2025 diadakan di Qasar Balqis Restaurant, Ampang, dengan kehadiran 12 daripada 13 ahli jawatankuasa.",
-   "laporan": []
+   "slug": "2025-12-27-pcc2-2-masjid-wilayah",
+   "kategori": "PCC",
+   "tajuk": "PCC2-2 Masjid Wilayah Persekutuan",
+   "tarikh": "2025-12-27",
+   "tempat": "Masjid Wilayah Persekutuan Kuala Lumpur",
+   "gambar": "assets/kad-aktiviti/2025-12-27-pcc2-2-masjid-wilayah.webp",
+   "ringkas": "Kursus PCC2-2 diadakan di Masjid Wilayah Persekutuan, Kuala Lumpur.",
+   "peta": "https://maps.app.goo.gl/rP8ecc1KAXrViqjm9",
+   "gambar_alt": "Kad program PCC2-2 Masjid Wilayah Persekutuan, 27 Disember 2025"
   },
   {
    "slug": "2026-08-10-lawatan-klinik-indonesia",
@@ -410,114 +156,384 @@
    "alamat": "Ruko De Caspia Jalan Boulevard Grand Depok City. B29 dan B30 RT.002/006, Kalibaru, Kec. Cilodong, Kota Depok, Jawa Barat 16414, Indonesia"
   },
   {
-   "slug": "2025-12-27-pcc2-2-masjid-wilayah",
-   "kategori": "PCC",
-   "tajuk": "PCC2-2 Masjid Wilayah Persekutuan",
-   "tarikh": "2025-12-27",
-   "tempat": "Masjid Wilayah Persekutuan Kuala Lumpur",
-   "gambar": "assets/kad-aktiviti/2025-12-27-pcc2-2-masjid-wilayah.webp",
-   "ringkas": "Kursus PCC2-2 diadakan di Masjid Wilayah Persekutuan, Kuala Lumpur.",
-   "peta": "https://maps.app.goo.gl/rP8ecc1KAXrViqjm9",
-   "gambar_alt": "Kad program PCC2-2 Masjid Wilayah Persekutuan, 27 Disember 2025"
-  },
-  {
-   "slug": "2026-01-26-pcc1-2-kota-kinabalu",
-   "kategori": "PCC",
-   "tajuk": "PCC1-2 Kota Kinabalu",
-   "tarikh": "2026-01-26",
-   "tempat": "The Klagan Regency Kota Kinabalu",
-   "gambar": "assets/aktiviti-pcc1-2-kota-kinabalu.webp",
-   "gambar_alt": "Foto berkumpulan peserta kursus PCC1-2 di Kota Kinabalu",
-   "ringkas": "Kursus PCC1-2 dihadiri 76 peserta di Hotel Klagan Regency 1Borneo, Kota Kinabalu.",
-   "peta": "https://maps.app.goo.gl/7RxiJ8C3P2Hdh5wXA"
-  },
-  {
-   "slug": "2026-04-26-program-madocs",
-   "kategori": "AGM",
-   "tajuk": "CME, Jamuan Aidilfitri dan AGM Ke-4",
-   "tarikh": "2026-04-26",
-   "tempat": "Howard Johnson By Wyndham Kuala Lumpur 118",
-   "gambar": "assets/aktiviti-agm-2026.webp",
-   "gambar_alt": "Dewan Program MADOCS 2026 di Howard Johnson by Wyndham, Kuala Lumpur",
-   "ringkas": "Program MADOCS 2026 (4 mata CPD) menggabungkan sesi CME, Jamuan Aidilfitri yang dihadiri 80 orang, dan AGM Ke-4 dengan pemilihan ahli jawatankuasa sesi 2026-2028.",
-   "peta": "https://maps.app.goo.gl/HNM9hMjC595CNJbc9"
-  },
-  {
-   "slug": "2026-05-21-webinar-penjagaan-luka",
-   "kategori": "Webinar",
-   "tajuk": "Webinar Penjagaan Luka Selepas Berkhatan",
-   "tarikh": "2026-05-21",
-   "tempat": "Dalam talian",
-   "gambar": "assets/kad-aktiviti/2026-05-21-webinar-penjagaan-luka.webp",
-   "ringkas": "Webinar penjagaan luka selepas berkhatan bersama Antaviro HOCl, dijalankan dalam talian pada 9-11 malam.",
-   "gambar_alt": "Kad program Webinar Penjagaan Luka Selepas Berkhatan, 21 Mei 2026"
-  },
-  {
-   "slug": "2026-05-30-pcc2-3-putrajaya",
-   "kategori": "PCC",
-   "tajuk": "PCC2-3 Putrajaya",
-   "tarikh": "2026-05-30",
-   "tempat": "Masjid Putra Putrajaya",
-   "gambar": "assets/aktiviti-pcc2-3-putrajaya.webp",
-   "gambar_alt": "Ruang pameran dan kaunter pendaftaran kursus PCC2-3 di Putrajaya",
-   "ringkas": "Kursus PCC2-3 diadakan di Masjid Putra, Putrajaya (8 mata CPD), dengan sekitar 82 kanak-kanak didaftarkan. Malam yang sama berlangsung Mesyuarat AJK Bil. 1.",
-   "peta": "https://maps.app.goo.gl/VCBSGgNAEkTpvtua7"
-  },
-  {
-   "slug": "2026-05-31-ccc8-masjid-putra",
-   "kategori": "CCC",
-   "tajuk": "CCC8 Putrajaya",
-   "tarikh": "2026-05-31",
-   "tempat": "Masjid Putra Putrajaya",
-   "gambar": "assets/kad-aktiviti/2026-05-31-ccc8-masjid-putra.webp",
-   "ringkas": "Kursus CCC8 diadakan di Masjid Putra, Putrajaya, dengan sesi hands-on pada 48 kanak-kanak.",
-   "peta": "https://maps.app.goo.gl/VCBSGgNAEkTpvtua7",
-   "gambar_alt": "Kad program CCC8 Putrajaya, 31 Mei 2026",
-   "video": "assets/video/sunathon-putra-2026-05-31.mp4",
-   "video_poster": "assets/video/sunathon-putra-2026-05-31-poster.jpg",
-   "video_tajuk": "Video program",
-   "video_alt": "Video program Sunathon CCC 8 di Masjid Putra, Putrajaya — dewan kuliah dan gambar kumpulan peserta",
-   "video_nota": "24 saat · Dewan kuliah dan gambar kumpulan peserta CCC 8.",
-   "video_lebar": 640,
-   "video_tinggi": 352
-  },
-  {
-   "slug": "2026-06-18-pcc2-4-semporna",
-   "kategori": "PCC",
-   "tajuk": "PCC2-4 Semporna",
-   "tarikh": "2026-06-18",
-   "tempat": "Dewan Arena Masyarakat Semporna",
-   "gambar": "assets/aktiviti-pcc2-4-semporna.webp",
-   "gambar_alt": "Sepanduk kursus PCC2-4 dipasang di hadapan premis di Semporna",
-   "ringkas": "Kursus PCC2-4 dijalankan di Semporna, Sabah dengan sesi kuliah dan latihan amali.",
-   "peta": "https://maps.app.goo.gl/jj4YHSSC4fwZVuUr9"
-  },
-  {
-   "slug": "2026-09-16-mesyuarat-ajk-bil2",
+   "slug": "2025-11-22-mesyuarat-ajk-bil-4",
    "kategori": "Mesyuarat",
-   "tajuk": "Mesyuarat Ahli Jawatankuasa Bil. 2/2026",
-   "tarikh": "2026-09-16",
-   "tempat": "Restoran Qasar Balqis (Taman Melati)",
-   "gambar": "assets/galeri/mesyuarat-ajk-2026/01.webp",
-   "gambar_alt": "Ahli jawatankuasa dalam perbincangan mesyuarat",
-   "ringkas": "Mesyuarat Ahli Jawatankuasa Bil. 2 membincangkan perancangan program dan latihan MADOCS.",
-   "peta": "https://maps.app.goo.gl/d5GBzpPM69FCwx277"
+   "tajuk": "Mesyuarat Ahli Jawatankuasa Bil. 4/2025",
+   "tarikh": "2025-11-22",
+   "tempat": "Qasar Balqis Restaurant, Ampang, Kuala Lumpur",
+   "gambar": "assets/galeri/program-2025/2025-21.webp",
+   "gambar_alt": "Ahli jawatankuasa MADOCS bergambar bersama",
+   "ringkas": "Mesyuarat ahli jawatankuasa terakhir bagi 2025 diadakan di Qasar Balqis Restaurant, Ampang, dengan kehadiran 12 daripada 13 ahli jawatankuasa.",
+   "laporan": []
   },
   {
-   "slug": "2026-09-17-pelancaran-garis-panduan",
-   "kategori": "Program",
-   "tajuk": "Pelancaran Garis Panduan Berkhatan Kebangsaan",
-   "tarikh": "2026-09-17",
-   "tempat": "Hospital Shah Alam",
-   "gambar": "assets/galeri/pelancaran-2026/06.webp",
-   "gambar_alt": "Stand pelancaran Buku Garis Panduan Berkhatan (Lelaki) 2026 di majlis pelancaran rasmi Kementerian Kesihatan Malaysia",
-   "ringkas": "Garis Panduan Berkhatan Kebangsaan dilancarkan pada 17 September 2026 di Auditorium Hospital Shah Alam, bersempena sambutan Hari Keselamatan Pesakit Sedunia.",
-   "peta": "https://maps.app.goo.gl/bVJhsaYaRMocCLS66",
-   "isi": [
-    "Pada 17 September 2026, Garis Panduan Berkhatan Kebangsaan dilancarkan di Auditorium Hospital Shah Alam, bersempena sambutan Hari Keselamatan Pesakit Sedunia. Majlis itu dirasmikan oleh Ketua Pengarah Kesihatan.",
-    "MADOCS turut membuka booth sepanjang majlis, memberi penerangan kepada pengamal perubatan dan pelawat mengenai latihan serta program privileging berkhatan pertubuhan.",
-    "MADOCS mengucapkan terima kasih kepada Kementerian Kesihatan Malaysia dan semua pihak yang terlibat dalam menjayakan majlis tersebut."
+   "slug": "2025-10-24-munas-bogor",
+   "kategori": "Persidangan",
+   "tajuk": "MUNAS Bogor, Indonesia",
+   "tarikh": "2025-10-24",
+   "tempat": "Bogor, Jawa Barat, Indonesia",
+   "gambar": "assets/galeri/program-2025/2025-18.webp",
+   "gambar_alt": "Dua penceramah di pentas program MADOCS",
+   "ringkas": "Wakil MADOCS menyertai MUNAS di Bogor, Indonesia, bagi mengeratkan hubungan dengan pengamal khatan serantau dan mengikuti perkembangan amalan berkhatan di sana.",
+   "laporan": []
+  },
+  {
+   "slug": "2025-10-21-twg-meeting",
+   "kategori": "Dasar",
+   "tajuk": "Mesyuarat Technical Working Group, Oktober 2025",
+   "tarikh": "2025-10-21",
+   "tempat": "",
+   "gambar": "assets/galeri/program-2025/2025-13.webp",
+   "gambar_alt": "Mesyuarat Technical Working Group bersama wakil Kementerian Kesihatan",
+   "ringkas": "Mesyuarat Technical Working Group selama tiga hari pada Oktober 2025 bagi meneruskan kerja penyiapan garis panduan khatan kebangsaan.",
+   "laporan": []
+  },
+  {
+   "slug": "2025-10-01-mesyuarat-pelaksanaan-pcc2-2",
+   "kategori": "Mesyuarat",
+   "tajuk": "Mesyuarat Pelaksanaan PCC 2-2",
+   "tarikh": "2025-10-01",
+   "tempat": "Masjid Wilayah Persekutuan, Kuala Lumpur",
+   "gambar": "assets/kad-aktiviti/2025-10-01-mesyuarat-pelaksanaan-pcc2-2.webp",
+   "gambar_alt": "Kad program Mesyuarat Pelaksanaan PCC 2-2, 1 Oktober 2025",
+   "ringkas": "Mesyuarat pelaksanaan bagi kursus PCC 2-2 yang diadakan di Masjid Wilayah Persekutuan pada 27 Disember 2025.",
+   "laporan": []
+  },
+  {
+   "slug": "2025-09-01-ccc7-ttt-batu-pahat",
+   "kategori": "CCC",
+   "tajuk": "CCC7, PCC2-1 dan TTT Touchstone, Batu Pahat",
+   "tarikh": "2025-09-13",
+   "tempat": "The Katerina Hotel Batu Pahat",
+   "gambar": "assets/galeri/batu-pahat-2025/20.webp",
+   "ringkas": "Privileging Course for Circumcision Part 2 (PCC2-1) dan Comprehensive Circumcision Course 7 (CCC7) berlangsung serentak pada 13 September 2025 di The Katerina Hotel, Batu Pahat, hotel dan tingkat sama, dewan berlainan, bersama Program Khatan Percuma Klinik Kurnia dan majlis menandatangani MoU dengan Nano Medic Care. Sesi Train The Trainer (TTT) Touchstone Circumcision Stapler diadakan pada 14 September 2025. Dr Darsono dari ASDOKI (Indonesia) turut hadir.",
+   "tarikh_papar": "13-14 September 2025",
+   "gambar_alt": "Sesi kuliah Comprehensive Circumcision Course 7 (CCC7): slaid kursus dipaparkan pada skrin dengan peserta duduk di meja bulat",
+   "peta": "https://maps.app.goo.gl/H6T116kKbjhd6hnTA",
+   "tamat": "2025-09-14"
+  },
+  {
+   "slug": "2025-09-13-pcc2-1-batu-pahat",
+   "kategori": "PCC",
+   "tajuk": "PCC2-1 Batu Pahat",
+   "tarikh": "2025-09-13",
+   "tempat": "The Katerina Hotel Batu Pahat",
+   "gambar": "assets/galeri/batu-pahat-2025/01.webp",
+   "ringkas": "Privileging Course for Circumcision Part 2 (Siri 1) di Batu Pahat, Johor. Seramai 21 peserta lulus penilaian kursus. Pada hari yang sama, Memorandum Persefahaman (MoU) dengan Nano Medic Care ditandatangani.",
+   "gambar_alt": "Peserta, fasilitator dan urusetia PCC2-1 bergambar bersama sepanduk Privileging Course for Circumcision (Dorsal Slit) Part 2 di The Katerina Hotel, Batu Pahat",
+   "peta": "https://maps.app.goo.gl/H6T116kKbjhd6hnTA"
+  },
+  {
+   "slug": "2025-08-10-lawatan-tapak-pcc2-1",
+   "kategori": "Mesyuarat",
+   "tajuk": "Mesyuarat Pelaksanaan dan Lawatan Tapak PCC 2-1, Batu Pahat",
+   "tarikh": "2025-08-10",
+   "tempat": "Klinik Kurnia, Batu Pahat, Johor",
+   "gambar": "assets/galeri/program-2025/2025-16.webp",
+   "gambar_alt": "Peserta melawat booth pameran semasa program",
+   "ringkas": "Mesyuarat pelaksanaan dan lawatan tapak bagi kursus PCC 2-1 di Batu Pahat, sekaligus menjadi mesyuarat ahli jawatankuasa Bil. 3/2025 di Klinik Kurnia.",
+   "laporan": [
+    "Lawatan tapak memastikan dewan kuliah, ruang latihan amali dan peralatan mencukupi sebelum kursus pada September 2025."
    ]
+  },
+  {
+   "slug": "2025-07-22-twg-bil-5-melaka",
+   "kategori": "Dasar",
+   "tajuk": "Mesyuarat TWG Panduan Berkhatan KKM Bil. 5/2025",
+   "tarikh": "2025-07-22",
+   "tempat": "Melaka",
+   "gambar": "assets/galeri/program-2025/2025-13.webp",
+   "gambar_alt": "Mesyuarat Technical Working Group bersama wakil Kementerian Kesihatan",
+   "ringkas": "Mesyuarat Technical Working Group Garis Panduan Berkhatan Kementerian Kesihatan Malaysia Bil. 5/2025 diadakan di Melaka selama tiga hari, menyambung semakan dokumen garis panduan kebangsaan.",
+   "laporan": []
+  },
+  {
+   "slug": "2025-06-01-ccc6-hotel-maluri",
+   "kategori": "CCC",
+   "tajuk": "CCC6 Cheras",
+   "tarikh": "2025-06-01",
+   "tempat": "Hotel Maluri Kuala Lumpur",
+   "gambar": "assets/galeri/ccc6-cheras-2025/13.webp",
+   "gambar_alt": "Gambar kumpulan besar peserta CCC6 di atas pentas, Hotel Maluri Cheras",
+   "ringkas": "Comprehensive Circumcision Course 6 (CCC6) pada Ahad 1 Jun 2025 di Hotel Maluri, Cheras. Ceramah anatomi dan anestesia tempatan, kaedah Guillotine, Teknoklem dan stapler, demonstrasi prosedur secara langsung, serta latihan amali di tiga stesen dengan pesakit sebenar di bawah penyeliaan fasilitator. Sehari sebelum itu, Train The Trainer (TTT) Teknoklem diadakan di hotel yang sama.",
+   "peta": "https://maps.app.goo.gl/AthV2RXuoTJWMm1z8"
+  },
+  {
+   "slug": "2025-05-31-ttt-teknoklem-cheras",
+   "kategori": "TTT",
+   "tajuk": "TTT Teknoklem",
+   "tarikh": "2025-05-31",
+   "tempat": "Hotel Maluri Kuala Lumpur",
+   "gambar": "assets/galeri/ccc6-cheras-2025/33.webp",
+   "gambar_alt": "Pembentang menerangkan kaedah Teknoklem dengan slaid, Train The Trainer di Hotel Maluri Cheras",
+   "ringkas": "Train The Trainer (TTT) Teknoklem pada Sabtu 31 Mei 2025, sehari sebelum CCC6, di Hotel Maluri, Cheras. Sesi berpusat pada kaedah gam Teknoklem: penerangan slaid, demonstrasi kit dan latihan amali tangan peserta di meja.",
+   "peta": "https://maps.app.goo.gl/AthV2RXuoTJWMm1z8"
+  },
+  {
+   "slug": "2025-05-26-mesyuarat-pelaksanaan-ccc6",
+   "kategori": "Mesyuarat",
+   "tajuk": "Mesyuarat Pelaksanaan CCC 6",
+   "tarikh": "2025-05-26",
+   "tempat": "",
+   "gambar": "assets/kad-aktiviti/2025-05-26-mesyuarat-pelaksanaan-ccc6.webp",
+   "gambar_alt": "Kad program Mesyuarat Pelaksanaan CCC 6, 26 Mei 2025",
+   "ringkas": "Mesyuarat pelaksanaan bagi kursus CCC 6 yang diadakan di Hotel Maluri, Cheras pada 1 Jun 2025, meliputi pendaftaran peserta, tenaga pengajar dan persiapan latihan amali.",
+   "laporan": []
+  },
+  {
+   "slug": "2025-04-13-mesyuarat-ajk-bil-2",
+   "kategori": "Mesyuarat",
+   "tajuk": "Mesyuarat Ahli Jawatankuasa Bil. 2/2025",
+   "tarikh": "2025-04-13",
+   "tempat": "YaHala Restaurant, Chulan, Kuala Lumpur",
+   "gambar": "assets/galeri/program-2025/2025-12.webp",
+   "gambar_alt": "Peserta mesyuarat di meja panjang",
+   "ringkas": "Mesyuarat ahli jawatankuasa kedua sesi 2025 diadakan di YaHala Restaurant, Chulan, dengan kehadiran 11 daripada 13 ahli jawatankuasa.",
+   "laporan": [
+    "Sepanjang 2025, empat mesyuarat ahli jawatankuasa direkodkan dengan kadar kehadiran antara 7 hingga 13 daripada 13 ahli."
+   ]
+  },
+  {
+   "slug": "2025-02-09-ccc5",
+   "kategori": "CCC",
+   "tajuk": "Comprehensive Circumcision Course 5 (CCC 5)",
+   "tarikh": "2025-02-09",
+   "tempat": "",
+   "gambar": "assets/galeri/program-2025/2025-10.webp",
+   "gambar_alt": "Peserta kursus bergambar di hadapan bangunan",
+   "ringkas": "Kursus komprehensif berkhatan MADOCS diteruskan pada 2025 dengan siri kelima. Laporan Aktiviti 2025 merekodkan tarikh 9 Februari 2025.",
+   "laporan": [
+    "Nota: Laporan Aktiviti 2024 merekodkan CCC 5 pada 14 September 2024 di Horizon Hotel, Kota Kinabalu. Tarikh dan lokasi sebenar perlu disahkan oleh urusetia."
+   ]
+  },
+  {
+   "slug": "2024-10-24-national-circumcision-symposium",
+   "kategori": "Persidangan",
+   "tajuk": "National Circumcision Symposium 2024",
+   "tarikh": "2024-10-24",
+   "tempat": "Hotel Raia, Kuala Terengganu, Terengganu",
+   "gambar": "assets/galeri/program-2024/2024-24.webp",
+   "gambar_alt": "Gambar berkumpulan peserta National Circumcision Symposium 2024",
+   "ringkas": "Simposium khatan kebangsaan yang julung kali diadakan, anjuran Kementerian Kesihatan Malaysia dengan kerjasama MADOCS, PERDIM dan MMA.",
+   "laporan": [
+    "Simposium menjadi platform pertemuan penggubal dasar, pakar bedah dan pengamal khatan dari seluruh negara."
+   ]
+  },
+  {
+   "slug": "2024-10-23-privileging-course-part-1",
+   "kategori": "PCC",
+   "tajuk": "Privileging Course for Circumcision (Dorsal Slit) Part 1",
+   "tarikh": "2024-10-23",
+   "tempat": "Hotel Raia, Kuala Terengganu, Terengganu",
+   "gambar": "assets/galeri/program-2024/2024-23.webp",
+   "gambar_alt": "Slaid kursus Privileging for Circumcision (Dorsal Slit) 23 Oktober 2024",
+   "ringkas": "Kursus privileging khatan dorsal slit yang pertama dianjurkan bersama Kementerian Kesihatan untuk doktor swasta. Seramai 95 peserta menduduki kursus dan 92 lulus.",
+   "laporan": []
+  },
+  {
+   "slug": "2024-09-14-ccc5-kota-kinabalu",
+   "kategori": "CCC",
+   "tajuk": "Comprehensive Circumcision Course 5 (CCC 5)",
+   "tarikh": "2024-09-14",
+   "tempat": "Horizon Hotel, Kota Kinabalu, Sabah",
+   "gambar": "assets/galeri/program-2024/2024-13.webp",
+   "gambar_alt": "Sesi kuliah dalam kursus berkhatan MADOCS",
+   "ringkas": "Kursus CCC 5 di Kota Kinabalu menumpukan latihan penggunaan peranti ZSR generasi kedua dalam prosedur berkhatan, selain sesi teori asas khatan.",
+   "laporan": []
+  },
+  {
+   "slug": "2024-09-14-sunathon-madocs-ums",
+   "kategori": "Program",
+   "tajuk": "Sunathon MADOCS–UMS, Kota Kinabalu",
+   "tarikh": "2024-09-14",
+   "tempat": "Universiti Malaysia Sabah, Kota Kinabalu, Sabah",
+   "gambar": "assets/galeri/program-2024/2024-21.webp",
+   "gambar_alt": "Ceramah khatan di hadapan sepanduk program jelajah khatan",
+   "ringkas": "Program khatan beramai-ramai bersama Universiti Malaysia Sabah, diteruskan sebagai sebahagian daripada tanggungjawab sosial MADOCS bersama rakan kerjasama di Sabah.",
+   "laporan": []
+  },
+  {
+   "slug": "2024-08-27-latihan-dorsal-slit-jurulatih",
+   "kategori": "Latihan",
+   "tajuk": "Latihan Teknik Dorsal Slit untuk Jurulatih Khatan",
+   "tarikh": "2024-08-27",
+   "tempat": "",
+   "gambar": "assets/galeri/program-2024/2024-20.webp",
+   "gambar_alt": "Dewan besar semasa program latihan MADOCS",
+   "ringkas": "Seramai 100 jurulatih khatan menamatkan latihan teknik dorsal slit dengan jayanya, sebahagian daripada usaha menyediakan jurulatih bertauliah untuk kursus peringkat kebangsaan.",
+   "laporan": []
+  },
+  {
+   "slug": "2024-05-18-agm-ke-2",
+   "kategori": "AGM",
+   "tajuk": "AGM ke-2 dan Persidangan Antarabangsa",
+   "tarikh": "2024-05-18",
+   "tempat": "Hotel Maluri, Taman Maluri, Kuala Lumpur",
+   "gambar": "assets/galeri/program-2024/2024-28.webp",
+   "gambar_alt": "Poster Mesyuarat Agung Tahunan ke-2 MADOCS 2024",
+   "ringkas": "Mesyuarat Agung Tahunan kedua diadakan di Hotel Maluri, Kuala Lumpur, dengan pembentangan laporan tahunan dan pemilihan ahli jawatankuasa sesi 2025-2026. Pada tarikh yang sama, Presiden membentangkan ceramah \"Role of MADOCS in Circumcision\" di persidangan antarabangsa.",
+   "laporan": [
+    "Keahlian diluluskan dalam sesi mesyuarat sepanjang 2024 berjumlah 168 ahli, terdiri daripada 36 Life Member dan 132 Ordinary Member sehingga 21 November 2024."
+   ]
+  },
+  {
+   "slug": "2024-05-06-ttt-hrdc-sunway",
+   "kategori": "Latihan",
+   "tajuk": "Program Train The Trainer HRDC, Sunway Nexus",
+   "tarikh": "2024-05-06",
+   "tempat": "Sunway Nexus, Kota Damansara, Selangor",
+   "gambar": "assets/galeri/program-2024/2024-19.webp",
+   "gambar_alt": "Jurulatih berkhatan dalam sesi latihan amali",
+   "ringkas": "Dua siri Program Train The Trainer di bawah HRDC di Sunway Nexus, Kota Damansara, dikendalikan oleh barisan penceramah MADOCS bagi melahirkan jurulatih khatan bertauliah.",
+   "laporan": [
+    "Siri pertama berlangsung 6-10 Mei 2024 dan siri kedua 5-9 Ogos 2024, dengan penyertaan beberapa ahli jawatankuasa sebagai penceramah."
+   ]
+  },
+  {
+   "slug": "2024-02-24-ccc3-pulau-pinang",
+   "kategori": "CCC",
+   "tajuk": "Comprehensive Circumcision Course 3 (CCC 3)",
+   "tarikh": "2024-02-24",
+   "tempat": "Bayview Hotel dan H-Medical Centre, Pulau Pinang",
+   "gambar": "assets/galeri/program-2024/2024-11.webp",
+   "gambar_alt": "Dewan kursus MADOCS dipenuhi peserta",
+   "ringkas": "Kursus komprehensif ketiga diadakan di Pulau Pinang dengan latihan teori dan amali berkhatan, melibatkan peserta doktor dari seluruh negara.",
+   "laporan": [
+    "Kursus dijalankan selama dua hari di Bayview Hotel untuk sesi teori dan H-Medical Centre untuk latihan amali."
+   ]
+  },
+  {
+   "slug": "2024-01-30-garis-panduan-khatan-kkm-2024",
+   "kategori": "Dasar",
+   "tajuk": "Siri Mesyuarat Garis Panduan Khatan Kebangsaan 2024",
+   "tarikh": "2024-01-30",
+   "tempat": "Cyberjaya, Port Dickson, Genting Highlands dan Putrajaya",
+   "gambar": "assets/galeri/program-2024/2024-07.webp",
+   "gambar_alt": "Mesyuarat semakan garis panduan berkhatan bersama wakil Kementerian Kesihatan",
+   "ringkas": "MADOCS menyertai siri mesyuarat semakan Garis Panduan Berkhatan Kementerian Kesihatan Malaysia sepanjang 2024, termasuk mesyuarat Bil. 1/2024 di Cyberjaya, Bil. 2/2024 di Port Dickson dan Bil. 3/2024 di Genting Highlands. Technical Working Group turut bersidang bagi menyiapkan versi akhir garis panduan kebangsaan.",
+   "laporan": [
+    "Mesyuarat membincangkan semakan dokumen garis panduan khatan KKM untuk tujuan privileging khatan.",
+    "Mesyuarat Technical Working Group diadakan pada 14 Jun, 19 Julai, 27-28 Ogos dan 4-6 September 2024 bagi semakan akhir garis panduan serta perancangan Kursus Privileging dan simposium kebangsaan.",
+    "Pada 3 Oktober 2024, MADOCS turut serta dalam mesyuarat modul khatan dalam aplikasi MySejahtera di E1 KKM Putrajaya, membincangkan penggunaan aplikasi untuk data dan rekod khatan serta komplikasi."
+   ]
+  },
+  {
+   "slug": "2023-11-01-garis-panduan-khatan-kkm",
+   "kategori": "Dasar",
+   "tajuk": "Mesyuarat Semakan Garis Panduan Khatan Kementerian Kesihatan Malaysia",
+   "tarikh": "2023-11-01",
+   "tempat": "Kementerian Kesihatan Malaysia",
+   "gambar": "assets/kad-aktiviti/2023-11-01-garis-panduan-khatan-kkm.webp",
+   "gambar_alt": "Kad program Mesyuarat Semakan Garis Panduan Khatan Kementerian Kesihatan Malaysia, 1 November 2023",
+   "ringkas": "MADOCS mewakili sektor swasta dalam mesyuarat semakan Garis Panduan Khatan Kementerian Kesihatan Malaysia. Mesyuarat bersetuju menubuhkan Jawatankuasa Khatan Kebangsaan dan MADOCS diberi dua kerusi wakil.",
+   "laporan": [
+    "Mesyuarat dihadiri Bahagian Amalan Perubatan, Bahagian Perkembangan Kesihatan Awam, Bahagian Pembangunan Kesihatan Keluarga, pakar bedah KKM serta wakil NGO perubatan.",
+    "Jawatankuasa Khatan Kebangsaan ditubuhkan untuk merangka garis panduan berkhatan, termasuk teknik dorsal slit, khatan di premis KKM dan swasta, khatan beramai-ramai, aspek medico-legal dan mekanisme rujukan komplikasi.",
+    "Sektor swasta diwakili MADOCS (2 wakil), PERDIM, MMA dan APHM (seorang wakil setiap satu)."
+   ],
+   "peta": "https://maps.app.goo.gl/gw39eivvfVSP62TQ7"
+  },
+  {
+   "slug": "2023-09-17-perak-circumcision-update",
+   "kategori": "Ceramah",
+   "tajuk": "Perak Circumcision Update 2023",
+   "tarikh": "2023-09-17",
+   "tempat": "Hotel Taiping Perdana Taiping",
+   "gambar": "assets/kad-aktiviti/2023-09-17-perak-circumcision-update.webp",
+   "gambar_alt": "Kad program Perak Circumcision Update 2023, 17 September 2023",
+   "ringkas": "Presiden MADOCS dijemput menyampaikan ceramah \"Introduction to MADOCS\" di Perak Circumcision Update 2023, menjadikan pertubuhan ini dikenali di peringkat negeri.",
+   "laporan": [
+    "Ceramah memperkenalkan peranan, program latihan dan pendekatan keselamatan berkhatan yang dibawa MADOCS."
+   ],
+   "peta": "https://maps.app.goo.gl/bjZKZ6p5qE2vUdrh9"
+  },
+  {
+   "slug": "2023-08-27-ccc2",
+   "kategori": "CCC",
+   "tajuk": "Comprehensive Circumcision Course 2 (CCC 2)",
+   "tarikh": "2023-08-27",
+   "tempat": "Hotel Maluri Kuala Lumpur",
+   "gambar": "assets/galeri/program-2023/ccc2-03.webp",
+   "gambar_alt": "Penceramah menyampaikan kuliah di CCC 2",
+   "ringkas": "Kursus komprehensif kedua menampilkan lima kaedah berkhatan, 6 penceramah dan 12 jurulatih amali. Seramai 57 peserta menyertai kursus dan 76 pesakit menerima rawatan melalui program CSR tajaan PPZ Wilayah Persekutuan.",
+   "laporan": [
+    "Sebelas ahli baharu turut diluluskan keahliannya pada tarikh yang sama.",
+    "Sambutan peserta dan pesakit melebihi jangkaan, menyamai pencapaian kursus pertama."
+   ],
+   "peta": "https://maps.app.goo.gl/AthV2RXuoTJWMm1z8"
+  },
+  {
+   "slug": "2023-12-31-mesyuarat-ajk-2023",
+   "kategori": "Mesyuarat",
+   "tajuk": "Mesyuarat Ahli Jawatankuasa MADOCS Sesi 2023",
+   "tarikh": "2023-07-02",
+   "tempat": "Pelbagai lokasi",
+   "gambar": "assets/galeri/program-2023/umum-01.webp",
+   "gambar_alt": "Ahli jawatankuasa MADOCS dalam perbincangan meja bulat",
+   "ringkas": "Sepanjang tahun pertama, tiga mesyuarat ahli jawatankuasa direkodkan iaitu pada 18 Februari di Hotel Maluri Cheras, 31 Mac di Hotel Tamu Kampung Baru dan 2 Julai di Yahala Restaurant, Kuala Lumpur. Urusan harian pula dibuat melalui kumpulan WhatsApp jawatankuasa.",
+   "laporan": [
+    "Mesyuarat dijalankan secara fizikal dengan pilihan hadir dalam talian bagi ahli yang berada jauh.",
+    "Keputusan harian dibincangkan dalam kumpulan WhatsApp jawatankuasa dan direkodkan secara rasmi dalam mesyuarat."
+   ],
+   "peta_lain": [
+    {
+     "label": "Hotel Maluri Kuala Lumpur",
+     "url": "https://maps.app.goo.gl/AthV2RXuoTJWMm1z8"
+    },
+    {
+     "label": "TAMU Hotel & Suites Kuala Lumpur",
+     "url": "https://maps.app.goo.gl/BfsX5rmcokpeiQHc6"
+    },
+    {
+     "label": "YaHala Restaurant (Chulan)",
+     "url": "https://maps.app.goo.gl/erBakqjkACrmRNpS9"
+    }
+   ]
+  },
+  {
+   "slug": "2023-03-31-agm-pertama",
+   "kategori": "AGM",
+   "tajuk": "Mesyuarat Agung Tahunan Pertama MADOCS",
+   "tarikh": "2023-03-31",
+   "tempat": "TAMU Hotel & Suites Kuala Lumpur",
+   "gambar": "assets/galeri/program-2023/agm1-04.webp",
+   "gambar_alt": "Gambar berkumpulan ahli selepas Mesyuarat Agung Tahunan Pertama MADOCS",
+   "ringkas": "Mesyuarat Agung Tahunan pertama diadakan di Hotel Tamu, Kampung Baru. Dalam mesyuarat ini, keahlian kumpulan pertama seramai 85 ahli diluluskan, menandakan bermulanya keanggotaan rasmi pertubuhan.",
+   "laporan": [
+    "Seramai 85 ahli kumpulan pertama diluluskan keahliannya dalam mesyuarat ini.",
+    "Mesyuarat turut membincangkan hala tuju program latihan dan penyeragaman caj berkhatan."
+   ],
+   "peta": "https://maps.app.goo.gl/BfsX5rmcokpeiQHc6"
+  },
+  {
+   "slug": "2023-02-26-micc-putrajaya",
+   "kategori": "Persidangan",
+   "tajuk": "Malaysian International Circumcision Conference 2023",
+   "tarikh": "2023-02-26",
+   "tempat": "The Everly Putrajaya",
+   "gambar": "assets/galeri/program-2023/micc-05.webp",
+   "gambar_alt": "Gambar berkumpulan peserta MICC 2023 di The Everly Hotel Putrajaya",
+   "ringkas": "MADOCS menyertai Malaysian International Circumcision Conference 2023 di Putrajaya. Presiden menyampaikan ceramah bertajuk \"Roles of MADOCS in Malaysia\" dan MADOCS turut mengadakan sesi bersama media.",
+   "laporan": [
+    "Ceramah \"Roles of MADOCS in Malaysia\" memperkenalkan peranan pertubuhan kepada peserta antarabangsa dan pengamal tempatan.",
+    "Kehadiran MADOCS dalam persidangan ini membuka ruang perbincangan dengan rakan NGO dan pihak berkepentingan industri berkhatan."
+   ],
+   "peta": "https://maps.app.goo.gl/UH8L94g7WADpR2w88"
+  },
+  {
+   "slug": "2023-02-18-ccc1",
+   "kategori": "CCC",
+   "tajuk": "Comprehensive Circumcision Course 1 (CCC 1)",
+   "tarikh": "2023-02-18",
+   "tempat": "Hotel Maluri Kuala Lumpur",
+   "gambar": "assets/galeri/program-2023/ccc1-02.webp",
+   "gambar_alt": "Penceramah di pentas CCC 1 dengan latar sepanduk MADOCS dan PERDIM",
+   "ringkas": "Kursus komprehensif pertama MADOCS, menampilkan empat kaedah berkhatan dengan 5 penceramah dan 12 jurulatih amali. Seramai 59 peserta mengikuti kursus dan 93 pesakit daripada golongan asnaf, fakir dan B40 menerima manfaat melalui program CSR tajaan PPZ Wilayah Persekutuan.",
+   "laporan": [
+    "Empat kaedah berkhatan diperkenalkan dalam kursus ini, dengan gabungan sesi kuliah dan latihan amali yang dikendalikan 12 jurulatih.",
+    "Program CSR bersama PPZ Wilayah Persekutuan membolehkan 93 pesakit daripada golongan asnaf, fakir dan B40 menerima rawatan berkhatan tanpa bayaran."
+   ],
+   "peta": "https://maps.app.goo.gl/AthV2RXuoTJWMm1z8"
   }
  ]
 }

@@ -1998,4 +1998,10 @@ a.chip-peta:hover{background:#fdf3f5;border-color:#dfbcc4;text-decoration:none}
   .klinik .tindakan a{font-size:14.5px}
 }
 
+/* Slaid hero jenis "berita" pada telefon: kad teks menutupi gambar dan bertembung dengan
+   bar navigasi slaid. Sembunyikan kad; seluruh foto masih boleh ditekan untuk buka berita. */
+@media (max-width: 640px){
+  .hero-slaid-berita .hero-berita-teks{display:none}
+}
+
 .ikon-ganti{display:inline-block;width:1em;height:1em}
