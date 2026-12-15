@@ -2,6 +2,112 @@
  "cara_edit": "Galeri foto. Setiap album ada 'gambar' (senarai) dengan 'src' dan 'alt'. Gambar diletakkan dalam assets/galeri/<slug>/. Hanya gambar dewasa dalam konteks kursus/perhimpunan, JANGAN masukkan gambar pesakit dirawat atau kanak-kanak tanpa kebenaran bertulis.",
  "album": [
   {
+   "slug": "ccc9-2026",
+   "tajuk": "CCC 9 & Sunathon CSR, Masjid Al-Sultan Abdullah",
+   "tarikh": "2026-12-13",
+   "tempat": "Masjid Al-Sultan Abdullah, Presint Merdeka 118, Kuala Lumpur",
+   "kategori": "Kursus",
+   "ringkas": "Album Comprehensive Circumcision Course Siri ke-9 (CCC 9) dan Sunathon CSR di Masjid Al-Sultan Abdullah: sesi kuliah, demonstrasi empat kaedah, meja amali, dan kaunter pendaftaran Sunathon. Muka peserta yang bukan doktor dikaburkan.",
+   "gambar": [
+    {
+     "src": "assets/galeri/ccc9-2026/01.webp",
+     "alt": "Peserta, jurulatih dan urusetia CCC 9 bergambar bersama sepanduk MADOCS di Masjid Al-Sultan Abdullah"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/02.webp",
+     "alt": "Gambar kumpulan peserta CCC 9 bersama sepanduk MADOCS di hadapan dewan kursus"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/03.webp",
+     "alt": "Peserta CCC 9 berbual di ruang legar antara sesi kursus"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/04.webp",
+     "alt": "Taklimat pembukaan CCC 9 di dewan kursus Masjid Al-Sultan Abdullah"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/05.webp",
+     "alt": "Penceramah menyampaikan kuliah kepada peserta CCC 9 di dalam dewan"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/06.webp",
+     "alt": "Penceramah CCC 9 menyampaikan sesi kuliah dengan slaid di skrin"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/07.webp",
+     "alt": "Dewan kuliah CCC 9 dengan peserta dan sepanduk MADOCS di hadapan"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/08.webp",
+     "alt": "Peserta CCC 9 mengikuti sesi kuliah di dewan yang luas"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/09.webp",
+     "alt": "Meja pendaftaran dan bekalan kursus CCC 9 dengan urusetia bertugas"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/10.webp",
+     "alt": "Petugas menyusun dulang instrumen di meja bekalan CCC 9"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/11.webp",
+     "alt": "Meja demonstrasi peranti dengan poster ZSR Stapler dan Smart Klamp"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/12.webp",
+     "alt": "Lampu kepala dan dulang instrumen disediakan untuk sesi amali CCC 9"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/13.webp",
+     "alt": "Sepanduk ZSR Circumcision dan Nano Medic Care di ruang pameran CCC 9"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/14.webp",
+     "alt": "Bangunan Masjid Al-Sultan Abdullah di Presint Merdeka 118, lokasi CCC 9"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/15.webp",
+     "alt": "Peserta membawa beg cenderamata MADOCS semasa pendaftaran CCC 9"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/16.webp",
+     "alt": "Urusetia dan peserta berbual di meja kursus CCC 9"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/17.webp",
+     "alt": "Dua peserta CCC 9 berbincang di dalam dewan kursus"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/18.webp",
+     "alt": "Petugas menyediakan peranti di kaunter pendaftaran pesakit Sunathon"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/19.webp",
+     "alt": "Kaunter pendaftaran Sunathon dengan petugas menyediakan peranti berkhatan"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/20.webp",
+     "alt": "Petugas menerangkan prosedur kepada peserta di kaunter Sunathon"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/21.webp",
+     "alt": "Petugas berbual dengan peserta di ruang menunggu Sunathon"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/22.webp",
+     "alt": "Kaunter pendaftaran Sunathon dengan petugas melayan keluarga peserta"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/23.webp",
+     "alt": "Kaunter pendaftaran Sunathon di ruang legar masjid"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/24.webp",
+     "alt": "Dewan kursus CCC 9 disediakan dengan meja peserta dan skrin pembentangan"
+    }
+   ]
+  },
+  {
    "slug": "batu-pahat-2025",
    "tajuk": "PCC2-1, CCC7 & TTT, Batu Pahat",
    "tarikh": "2025-09-13",
