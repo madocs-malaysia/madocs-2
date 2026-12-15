@@ -2,6 +2,43 @@
  "cara_edit": "Berita/pengumuman. 'kandungan' ialah senarai perenggan. Setiap berita boleh ada beberapa perenggan. DRAF: teks ini ditulis oleh urusetia teknikal berdasarkan tarikh/tempat peristiwa, jawatankuasa dinasihatkan menyemak dan menambah butiran sebelum dihebahkan.",
  "berita": [
   {
+   "slug": "2026-12-13-ccc9-sunathon-masjid-al-sultan-abdullah",
+   "tajuk": "CCC9 & Sunathon CSR di Masjid Al-Sultan Abdullah, Kuala Lumpur",
+   "tarikh": "2026-12-13",
+   "kategori": "Kursus",
+   "penulis": "Urusetia MADOCS",
+   "tempat": "Masjid Al-Sultan Abdullah, Presint Merdeka 118, Kuala Lumpur",
+   "ringkas": "Seramai 22 doktor menyertai Comprehensive Circumcision Course Siri ke-9 (CCC9) di Masjid Al-Sultan Abdullah, Kuala Lumpur, yang turut menganjurkan Sunathon CSR untuk 55 kanak-kanak.",
+   "kandungan": [
+    "KUALA LUMPUR, 13 Disember 2026 – Malaysian Doctors of Circumcision Society (MADOCS) telah berjaya menganjurkan Comprehensive Circumcision Course Siri ke-9 (CCC9) bersempena Program Sunathon CSR di Masjid Al-Sultan Abdullah, Presint Merdeka 118, Kuala Lumpur.",
+    "Kursus sehari ini memberi tumpuan kepada latihan kaedah berkhatan selain dorsal slit. Seramai 22 orang doktor menyertai kursus ini, yang dibuka dengan taklimat oleh Presiden MADOCS, Dr Abdol Rashid Masrom.",
+    "Peserta diberi pendedahan kepada empat kaedah moden: forceps-guided, Smart Klamp, Tekno Klem (mould & glue) dan ZSR Stapler.",
+    "Program bermula dengan sesi kuliah, diikuti demonstrasi serentak dan sesi hands-on di bawah bimbingan jurulatih berpengalaman, termasuk Dr (Mr) Mohd Tarmizi Md Nor, Dr (Mr) Muhammad Taufiq Khalila Razali, Dr (Mr) Shalizan Torman, Dr Mohd Shafiz Mohd Zaini dan Dr Abdol Rashid Masrom.",
+    "Melalui Sunathon CSR ini, seramai 55 orang kanak-kanak telah dikhatankan secara selamat oleh pasukan doktor dan jururawat terlatih. Setiap peserta kursus berpeluang menjalankan kes demonstrasi dan hands-on, yang turut direkodkan untuk tujuan Privileging Berkhatan Lain-lain Kaedah dalam sistem iHealth. Kursus ini juga diiktiraf dengan 8 mata CPD.",
+    "MADOCS merakamkan setinggi-tinggi penghargaan kepada pihak Masjid Al-Sultan Abdullah atas kerjasama dan kemudahan yang diberikan, kepada Nano Medic Care (NMC) atas tajaan peranti Tekno Klem dan ZSR, serta kepada Ionic Global atas tajaan semburan Antaviro untuk setiap kanak-kanak.",
+    "Terima kasih juga kepada semua jurulatih, peserta, jawatankuasa, jururawat, petugas farmasi dan sukarelawan yang menjayakan program ini.",
+    "MADOCS akan terus menganjurkan kursus seumpama ini bagi memperkasa amalan berkhatan yang selamat, beretika dan berkualiti di Malaysia."
+   ]
+  },
+  {
+   "slug": "2026-11-24-cme-tissue-adhesive",
+   "tajuk": "Ceramah CME oleh Presiden MADOCS",
+   "tarikh": "2026-11-24",
+   "kategori": "CME",
+   "penulis": "Urusetia MADOCS",
+   "ringkas": "Dr Abdol Rashid bin Masrom dijemput membentangkan penggunaan pelekat tisu (tissue adhesive) dalam berkhatan pediatrik pada webinar CME bersama PERDIM, 24 November 2026, 2.00-3.00 petang.",
+   "kandungan": [
+    "Presiden MADOCS, Dr Abdol Rashid bin Masrom, dijemput menyampaikan ceramah CME bertajuk \"Beyond the Conventional Clamp, The Role of Tissue Adhesives in Pediatric Circumcision\". Sesi ini dianjurkan bersama Pertubuhan Doktor-Doktor Islam Malaysia (PERDIM) dan MADOCS.",
+    "Ceramah akan diadakan pada 24 November 2026 (Selasa), 2.00 hingga 3.00 petang, secara dalam talian melalui Teams Webinar. Sesi ini terbuka kepada doktor dan pengamal perubatan yang berminat dengan perkembangan teknik berkhatan pediatrik.",
+    "Sesi ini menyediakan 1 mata CPD. Penyertaan akan direkodkan oleh penganjur bersama PERDIM dan MADOCS.",
+    "MADOCS mengucapkan terima kasih kepada Presiden dan Ahli Jawatankuasa PERDIM kerana bersetuju menjemput Presiden MADOCS, dan kepada Asumed Biotech selaku penaja program.",
+    "Untuk mendaftar minat, imbas kod QR pada poster atau hubungi urusetia MADOCS. Sesi akan dijalankan dalam bahasa Inggeris."
+   ],
+   "gambar": "assets/berita-2026-11-24-cme-tissue-adhesive.webp",
+   "gambar_alt": "Poster webinar CME Beyond the Conventional Clamp, The Role of Tissue Adhesives in Pediatric Circumcision, 24 November 2026, Teams Webinar, anjuran PERDIM dan MADOCS",
+   "tempat": "Dalam talian"
+  },
+  {
    "slug": "2026-11-13-ccc9-pendaftaran-dibuka",
    "tajuk": "CCC 9: Pendaftaran Ditutup",
    "tarikh": "2026-11-13",
@@ -33,24 +70,6 @@
    ],
    "gambar": "assets/promosi-life-membership-2026.webp",
    "gambar_alt": "Poster Promosi Keahlian Seumur Hidup MADOCS 2026"
-  },
-  {
-   "slug": "2026-11-24-cme-tissue-adhesive",
-   "tajuk": "Ceramah CME oleh Presiden MADOCS",
-   "tarikh": "2026-11-24",
-   "kategori": "CME",
-   "penulis": "Urusetia MADOCS",
-   "ringkas": "Dr Abdol Rashid bin Masrom dijemput membentangkan penggunaan pelekat tisu (tissue adhesive) dalam berkhatan pediatrik pada webinar CME bersama PERDIM, 24 November 2026, 2.00-3.00 petang.",
-   "kandungan": [
-    "Presiden MADOCS, Dr Abdol Rashid bin Masrom, dijemput menyampaikan ceramah CME bertajuk \"Beyond the Conventional Clamp, The Role of Tissue Adhesives in Pediatric Circumcision\". Sesi ini dianjurkan bersama Pertubuhan Doktor-Doktor Islam Malaysia (PERDIM) dan MADOCS.",
-    "Ceramah akan diadakan pada 24 November 2026 (Selasa), 2.00 hingga 3.00 petang, secara dalam talian melalui Teams Webinar. Sesi ini terbuka kepada doktor dan pengamal perubatan yang berminat dengan perkembangan teknik berkhatan pediatrik.",
-    "Sesi ini menyediakan 1 mata CPD. Penyertaan akan direkodkan oleh penganjur bersama PERDIM dan MADOCS.",
-    "MADOCS mengucapkan terima kasih kepada Presiden dan Ahli Jawatankuasa PERDIM kerana bersetuju menjemput Presiden MADOCS, dan kepada Asumed Biotech selaku penaja program.",
-    "Untuk mendaftar minat, imbas kod QR pada poster atau hubungi urusetia MADOCS. Sesi akan dijalankan dalam bahasa Inggeris."
-   ],
-   "gambar": "assets/berita-2026-11-24-cme-tissue-adhesive.webp",
-   "gambar_alt": "Poster webinar CME Beyond the Conventional Clamp, The Role of Tissue Adhesives in Pediatric Circumcision, 24 November 2026, Teams Webinar, anjuran PERDIM dan MADOCS",
-   "tempat": "Dalam talian"
   }
  ]
 }
