@@ -1338,10 +1338,12 @@ section[id]{scroll-margin-top:92px}
 .org-ajk{grid-auto-rows:1fr}
 .org-ahli small{margin-top:2px}
 
-/* 4. Bayang di belakang potret bulat */
+/* 4. Bayang di belakang potret bulat + cincin halus 1px.
+   Cincin ini perlu kerana latar potret bercampur: potret latar cerah (contoh passport putih)
+   kelihatan "terapung" tanpa tepi pada kad putih, sedangkan potret latar gelap sudah jelas. */
 .org-bulat{
   border-radius:50%;overflow:hidden;background:#fff;
-  box-shadow:0 6px 16px #51071626, 0 2px 5px #5107161a;
+  box-shadow:0 0 0 1px #f0e2e6, 0 6px 16px #51071626, 0 2px 5px #5107161a;
 }
 
 /* 5. Buang animasi pop-out / bayang gelap pada hover */
