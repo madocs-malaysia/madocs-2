@@ -2000,3 +2000,20 @@ a.chip-peta:hover{background:#fdf3f5;border-color:#dfbcc4;text-decoration:none}
 @media (max-width: 640px){
   .hero-slaid-berita .hero-berita-teks{display:none}
 }
+
+/* ================= Majlis Tertinggi: satu paksi, kad menegak (Dis 2026) =================
+   Dulu Presiden/Timbalan guna gaya "foto kiri, teks kanan" sambil kad lain menegak,
+   jadi bulatan bergeser ikut panjang nama dan susunan nampak lari pada desktop.
+   Lebar 230px hanya untuk desktop — pada telefon kad kembali jadi satu baris
+   penuh (peraturan grid foto|teks yang sedia ada dalam blok mudah alih). */
+.org-tengah{gap:22px;margin-bottom:26px}
+.org-tengah .org-ahli b{font-size:16px;line-height:1.3}
+.org-tengah .org-ahli small{font-size:12.5px}
+.org-dua-lajur{gap:26px 40px;align-items:start;max-width:620px}
+.org-dua-lajur>div{gap:22px}
+.org-tengah-bawah{margin-top:26px;margin-bottom:0}
+@media (min-width:641px){
+  .org-tengah .org-ahli{width:230px;max-width:100%}
+  .org-dua-lajur .org-ahli{width:100%;max-width:230px}
+}
+

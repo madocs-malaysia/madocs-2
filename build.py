@@ -2533,13 +2533,19 @@ def blok_jawatankuasa(jk_data):
 
     majlis = ""
     if presiden or naib or setiausaha or bendahari or penolong:
-        tengah = "".join(_kad(a, sisi=True) for a in presiden + naib)
-        kiri = "".join(_kad(a) for a in setiausaha + penolong)
+        # Semua kad Majlis Tertinggi guna susun atur menegak (foto di atas, nama & jawatan
+        # di tengah). Gaya "sisi" (foto kiri, teks kanan) membuat bulatan bergeser ikut
+        # panjang nama, jadi susunan nampak lari pada desktop.
+        tengah = "".join(_kad(a) for a in presiden + naib)
+        kiri = "".join(_kad(a) for a in setiausaha)
         kanan = "".join(_kad(a) for a in bendahari)
+        bawah = ("".join(_kad(a) for a in penolong))
         majlis = ('<h3 class="tajuk-kumpulan">Majlis Tertinggi</h3>'
                   '<div class="org-tengah">%s</div>'
                   '<div class="org-dua-lajur"><div>%s</div><div>%s</div></div>'
-                  % (tengah, kiri, kanan))
+                  '%s'
+                  % (tengah, kiri, kanan,
+                     ('<div class="org-tengah org-tengah-bawah">%s</div>' % bawah) if bawah else ""))
 
     jawatankuasa = ""
     if ajk:
