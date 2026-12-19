@@ -12,14 +12,14 @@
    "negeri": "Johor",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "tiada",
-   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
-   "nama_unik": false,
    "alamat": "KANG MING FAMILY CLINIC SDN BHD. NO.10, JALAN SETIA 3/12, TAMAN SETIA INDAH",
    "poskod": "81100",
-   "bandar": "",
    "alamat_ahli": true,
-   "dikemas": "2026-12-09"
+   "dikemas": "2026-12-09",
+   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
+   "status_alamat": "tiada",
+   "nama_unik": false,
+   "bandar": ""
   },
   {
    "klinik": "Klinik Adham (Cawangan Bandar Baru Uda)",
@@ -30,12 +30,12 @@
    "negeri": "Johor",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "yakin",
-   "sebab_alamat": "",
-   "nama_unik": false,
    "alamat": "NO. 6, JALAN PADI EMAS 2, BANDAR BARU UDA",
    "poskod": "81200",
-   "bandar": "JOHOR BAHRU"
+   "bandar": "JOHOR BAHRU",
+   "status_alamat": "yakin",
+   "nama_unik": false,
+   "sebab_alamat": ""
   },
   {
    "klinik": "Klinik Afaf",
@@ -63,12 +63,12 @@
    "negeri": "Johor",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "yakin",
-   "sebab_alamat": "",
-   "nama_unik": true,
    "alamat": "82, 83 (TINGKAT BAWAH) JALAN BERSINAR, TAMAN CANTIK",
    "poskod": "81000",
-   "bandar": "KULAI"
+   "bandar": "KULAI",
+   "status_alamat": "yakin",
+   "nama_unik": true,
+   "sebab_alamat": ""
   },
   {
    "klinik": "Klinik Haafilah Taman Sri Kluang",
@@ -96,15 +96,15 @@
    "negeri": "Johor",
    "kawasan": "Batu Pahat",
    "jenis": "Klinik swasta",
-   "jawatan": "Ahli Jawatankuasa",
-   "status_alamat": "tiada",
-   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
-   "nama_unik": false,
    "alamat": "KLINIK KURNIA , NO 42 & 43, JALAN ORCHARD HEIGHTS 1, TAMAN ORCHARD HEIGHTS, BATU PAHAT",
    "poskod": "83000",
-   "bandar": "",
    "alamat_ahli": true,
-   "dikemas": "2026-12-09"
+   "dikemas": "2026-12-09",
+   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
+   "status_alamat": "tiada",
+   "nama_unik": false,
+   "jawatan": "Ahli Jawatankuasa",
+   "bandar": ""
   },
   {
    "klinik": "Klinik Mutalib, Yong Peng",
@@ -150,12 +150,12 @@
    "negeri": "Johor",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "yakin",
-   "sebab_alamat": "",
-   "nama_unik": false,
    "alamat": "NO 39G, JALAN PERMAS 11, BANDAR BARU PERMAS JAYA",
    "poskod": "81750",
-   "bandar": "MASAI"
+   "bandar": "MASAI",
+   "status_alamat": "yakin",
+   "nama_unik": false,
+   "sebab_alamat": ""
   },
   {
    "klinik": "Medica Clinic & Surgery 71",
@@ -166,14 +166,14 @@
    "negeri": "Johor",
    "kawasan": "Johor.",
    "jenis": "Klinik swasta",
-   "status_alamat": "tiada",
-   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
-   "nama_unik": false,
    "alamat": "71, JALAN ALIFF 6, BUSINESS BOULEVARD, TAMAN DAMANSARA ALIFF, 81200 JOHOR BAHRU, JOHOR.",
    "poskod": "81200",
    "bandar": "JOHOR BAHRU",
    "alamat_ahli": true,
-   "dikemas": "2026-12-10"
+   "dikemas": "2026-12-10",
+   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
+   "status_alamat": "tiada",
+   "nama_unik": false
   },
   {
    "klinik": "Poliklinik Bio-Sucinas, Johor Bahru",
@@ -184,12 +184,12 @@
    "negeri": "Johor",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "yakin",
-   "sebab_alamat": "",
-   "nama_unik": false,
    "alamat": "NO. 2, JALAN PADI 2 BANDAR BARU UDA",
    "poskod": "81200",
-   "bandar": "JOHOR BAHRU"
+   "bandar": "JOHOR BAHRU",
+   "status_alamat": "yakin",
+   "nama_unik": false,
+   "sebab_alamat": ""
   },
   {
    "klinik": "Poliklinik QMS Pontian",
@@ -300,12 +300,12 @@
    "negeri": "Kelantan",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "yakin",
-   "sebab_alamat": "",
-   "nama_unik": true,
    "alamat": "LOT PT 198, GROUND FLOOR, S19/3541-F JALAN HAMZAH",
    "poskod": "15050",
-   "bandar": "KOTA BHARU"
+   "bandar": "KOTA BHARU",
+   "status_alamat": "yakin",
+   "nama_unik": true,
+   "sebab_alamat": ""
   },
   {
    "klinik": "Pejabat Timbalan Pengarah (infrastruktur&aset) Hospital Pakar Universiti Sains Malaysia",
@@ -329,13 +329,13 @@
    "negeri": "Kelantan",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "jawatan": "Ahli Jawatankuasa",
-   "status_alamat": "yakin",
-   "sebab_alamat": "",
-   "nama_unik": true,
    "alamat": "PT 662, RUMAH KEDAI NUSAJAYA, KOK LANAS",
    "poskod": "16450",
-   "bandar": "KETEREH"
+   "bandar": "KETEREH",
+   "status_alamat": "yakin",
+   "nama_unik": true,
+   "jawatan": "Ahli Jawatankuasa",
+   "sebab_alamat": ""
   },
   {
    "klinik": "Klinik Archimed",
@@ -382,11 +382,11 @@
    "jenis": "Klinik swasta",
    "alamat": "KLINIK MEDIVIRON , NO 4, JALAN DAMAI PERDANA 5/1A, BANDAR DAMAI PERDANA, CHERAS",
    "poskod": "56000",
-   "bandar": "",
    "alamat_ahli": true,
    "dikemas": "2026-12-09",
    "status_alamat": "yakin",
-   "nama_unik": true
+   "nama_unik": true,
+   "bandar": ""
   },
   {
    "klinik": "Klinik Pertama @ Wangsa Maju",
@@ -397,14 +397,14 @@
    "negeri": "Kuala Lumpur",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "tiada",
-   "sebab_alamat": "Tiada padanan dalam senarai MOH",
-   "nama_unik": true,
    "alamat": "KLINIK PERTAMA NO. 20, JALAN 1A/27A, SEKSYEN 1, WANGSA MAJU, 53300 KUALA LUMPUR.",
    "poskod": "53300",
    "bandar": "KUALA LUMPUR.",
    "alamat_ahli": true,
-   "dikemas": "2026-12-10"
+   "dikemas": "2026-12-10",
+   "sebab_alamat": "Tiada padanan dalam senarai MOH",
+   "status_alamat": "tiada",
+   "nama_unik": true
   },
   {
    "klinik": "Klinik Pusrawi Batu Muda",
@@ -417,11 +417,11 @@
    "jenis": "Klinik swasta",
    "alamat": "KLINIK PUSRAWI BATU MUDA, NO 2A JALAN BATU MUDA TAMBAHAN 5, KAMPUNG BATU MUDA TAMBAHAN, 51100 KUALA LUMPUR",
    "poskod": "51100",
-   "bandar": "",
    "alamat_ahli": true,
    "dikemas": "2026-12-09",
    "status_alamat": "yakin",
-   "nama_unik": true
+   "nama_unik": true,
+   "bandar": ""
   },
   {
    "klinik": "Klinik Zenmed",
@@ -451,13 +451,13 @@
    "jenis": "Hospital swasta",
    "alamat": "PANTAI HOSPITAL KLANG, LOT 5921, PERSIARAN RAJA MUDA MUSA, KLANG",
    "poskod": "41200",
-   "bandar": "",
    "alamat_ahli": true,
    "dikemas": "2026-12-09",
    "status_alamat": "yakin",
    "nama_unik": true,
    "jawatan": "Ahli Jawatankuasa",
-   "instructor": true
+   "instructor": true,
+   "bandar": ""
   },
   {
    "klinik": "Poliklinik An-Nisa, Cheras",
@@ -468,12 +468,12 @@
    "negeri": "Kuala Lumpur",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "yakin",
-   "sebab_alamat": "",
-   "nama_unik": true,
    "alamat": "NO. 198 JALAN BPJ 1/2 BANDAR PUTERI JAYA",
    "poskod": "8000",
-   "bandar": "SUNGAI PETANI"
+   "bandar": "SUNGAI PETANI",
+   "status_alamat": "yakin",
+   "nama_unik": true,
+   "sebab_alamat": ""
   },
   {
    "klinik": "Premier Clinic",
@@ -514,14 +514,14 @@
    "negeri": "Kuala Lumpur",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "tiada",
-   "sebab_alamat": "Poskod MOH 30020 ialah Perak, bukan Kuala Lumpur",
-   "nama_unik": true,
    "alamat": "WE-CARE CLINIC, 13A-G, UKAY BOULEVARD, JALAN LINGKARAN TENGAH 2, HULU KELANG",
    "poskod": "68000",
-   "bandar": "",
    "alamat_ahli": true,
-   "dikemas": "2026-12-09"
+   "dikemas": "2026-12-09",
+   "sebab_alamat": "Poskod MOH 30020 ialah Perak, bukan Kuala Lumpur",
+   "status_alamat": "tiada",
+   "nama_unik": true,
+   "bandar": ""
   },
   {
    "klinik": "Klinik Amal dan Surgeri Sdn. Bhd",
@@ -532,12 +532,12 @@
    "negeri": "Melaka",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "yakin",
-   "sebab_alamat": "",
-   "nama_unik": true,
    "alamat": "NO.5 JALAN SP 1 TAMAN SEMABOK PERDANA",
    "poskod": "75050",
-   "bandar": "MELAKA"
+   "bandar": "MELAKA",
+   "status_alamat": "yakin",
+   "nama_unik": true,
+   "sebab_alamat": ""
   },
   {
    "klinik": "Poliklinik Hidayah Batu Berendam",
@@ -550,11 +550,11 @@
    "jenis": "Klinik swasta",
    "alamat": "POLIKLINIK HIDAYAH, NO.40, JALAN MUTIARA MELAKA 2, MUTIARA MELAKA, 75350, BATU BERENDAM, MELAKA",
    "poskod": "75350",
-   "bandar": "",
    "alamat_ahli": true,
    "dikemas": "2026-12-09",
    "status_alamat": "yakin",
-   "nama_unik": true
+   "nama_unik": true,
+   "bandar": ""
   },
   {
    "klinik": "Careplus Chye Clinic, Kepong, Kl",
@@ -565,14 +565,14 @@
    "negeri": "Negeri Sembilan",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "tiada",
-   "sebab_alamat": "Tiada padanan dalam senarai MOH",
-   "nama_unik": true,
    "alamat": "CAREPLUS CHYE CLINIC,25 JALAN BUBUT,KEPONG,KL",
    "poskod": "52100",
-   "bandar": "",
    "alamat_ahli": true,
-   "dikemas": "2026-12-09"
+   "dikemas": "2026-12-09",
+   "sebab_alamat": "Tiada padanan dalam senarai MOH",
+   "status_alamat": "tiada",
+   "nama_unik": true,
+   "bandar": ""
   },
   {
    "klinik": "K Clinic",
@@ -585,11 +585,11 @@
    "jenis": "Klinik swasta",
    "alamat": "K CLINIC, LOT P23, PLAZA GROUND FLOOR, HARTAMAS SHOPPING CENTER, 60, JALAN SRI HARTAMAS, 50480, WILAYAH PERSEKUTUAN KL",
    "poskod": "50480",
-   "bandar": "",
    "alamat_ahli": true,
    "dikemas": "2026-12-09",
    "status_alamat": "yakin",
-   "nama_unik": true
+   "nama_unik": true,
+   "bandar": ""
   },
   {
    "klinik": "Klinik Dr Othman",
@@ -600,14 +600,14 @@
    "negeri": "Negeri Sembilan",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "tiada",
-   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
-   "nama_unik": false,
    "alamat": "KLINIK DR OTHMAN 27 TMN SIRUSA JAYA BT6 JLN PAITAI PORT DICKSON",
    "poskod": "71050",
-   "bandar": "",
    "alamat_ahli": true,
-   "dikemas": "2026-12-09"
+   "dikemas": "2026-12-09",
+   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
+   "status_alamat": "tiada",
+   "nama_unik": false,
+   "bandar": ""
   },
   {
    "klinik": "Klinik Dr. Mohd Saiful",
@@ -620,12 +620,12 @@
    "jenis": "Klinik swasta",
    "alamat": "KLINIK DR. MOHD SAIFUL, NO. 212, JALAN SERTING UTAMA 5/1, PUSAT PERIAGAAN JEMPOL, 72120, BANDAR SERI JEMPOL",
    "poskod": "72120",
-   "bandar": "",
    "alamat_ahli": true,
    "dikemas": "2026-12-09",
    "status_alamat": "yakin",
    "nama_unik": true,
-   "jawatan": "Ahli Jawatankuasa"
+   "jawatan": "Ahli Jawatankuasa",
+   "bandar": ""
   },
   {
    "klinik": "Klinik Usraa Taman Bandar Senawang, Seremban",
@@ -636,12 +636,12 @@
    "negeri": "Negeri Sembilan",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "yakin",
-   "sebab_alamat": "",
-   "nama_unik": false,
    "alamat": "59, JLN TUANKU MUNAWIR",
    "poskod": "70000",
-   "bandar": "SEREMBAN"
+   "bandar": "SEREMBAN",
+   "status_alamat": "yakin",
+   "nama_unik": false,
+   "sebab_alamat": ""
   },
   {
    "klinik": "Klinik Usraa, Taman Bandar Senawang, Seremban",
@@ -652,14 +652,13 @@
    "negeri": "Negeri Sembilan",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "yakin",
-   "sebab_alamat": "",
-   "nama_unik": false,
    "alamat": "NO 15-G, JALAN COCO DRIVE 2, TAMAN BANDAR SENAWANG, 70450 SEREMBAN, NEGERI SEMBILAN",
    "poskod": "70450",
    "bandar": "SEREMBAN",
    "alamat_ahli": true,
-   "dikemas": "2026-12-08"
+   "dikemas": "2026-12-08",
+   "status_alamat": "yakin",
+   "nama_unik": false
   },
   {
    "klinik": "Hospital Tengku Ampuan Afzan (Htaa)",
@@ -685,11 +684,11 @@
    "jenis": "Klinik swasta",
    "alamat": "KLINIK AS-SALAM INDERA MAHKOTA NO B42-B44-B46 GF, JALAN IM 7/5, BANDAR INDERA MAHKOTA, 25200 KUANTAN, PAHANG",
    "poskod": "25200",
-   "bandar": "",
    "alamat_ahli": true,
    "dikemas": "2026-12-09",
    "status_alamat": "yakin",
-   "nama_unik": true
+   "nama_unik": true,
+   "bandar": ""
   },
   {
    "klinik": "Klinik Awfa, Kotasas",
@@ -700,12 +699,12 @@
    "negeri": "Pahang",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "yakin",
-   "sebab_alamat": "",
-   "nama_unik": true,
    "alamat": "GROUND FLOOR B2 & B4, JALAN KS 1/12 KOTASAS, KOTA SULTAN AHMAD SHAH",
    "poskod": "25200",
-   "bandar": "KUANTAN"
+   "bandar": "KUANTAN",
+   "status_alamat": "yakin",
+   "nama_unik": true,
+   "sebab_alamat": ""
   },
   {
    "klinik": "Klinik Perubatan Hijraa Kuantan",
@@ -718,11 +717,11 @@
    "jenis": "Klinik swasta",
    "alamat": "B14,B16 & B18 GROUND FLOOR , JALAN SERI SETALI 3/1, KUANTAN",
    "poskod": "25300",
-   "bandar": "",
    "alamat_ahli": true,
    "dikemas": "2026-12-09",
    "status_alamat": "yakin",
-   "nama_unik": true
+   "nama_unik": true,
+   "bandar": ""
   },
   {
    "klinik": "Klinik Sulaiman Temerloh",
@@ -883,11 +882,11 @@
    "jenis": "Klinik swasta",
    "alamat": "KLINIO MEDINOURA, 5, JALAN PULAU PINANG P15, PRESINT 15, 62050 PUTRAJAYA",
    "poskod": "62050",
-   "bandar": "",
    "alamat_ahli": true,
    "dikemas": "2026-12-09",
    "status_alamat": "yakin",
-   "nama_unik": true
+   "nama_unik": true,
+   "bandar": ""
   },
   {
    "klinik": "Carepoint Clinic, Universiti Plaza",
@@ -898,12 +897,12 @@
    "negeri": "Sabah",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "yakin",
-   "sebab_alamat": "",
-   "nama_unik": false,
    "alamat": "10-0, LOT 24, LRG PLAZA KINGFISHER 2, KINGFISHER PARK PH 1, GROUND FLOOR (INTER) KUALA INANAM, 88450 KOTA KINABALU, SABAH",
    "poskod": "88450",
-   "bandar": "KOTA KINABALU"
+   "bandar": "KOTA KINABALU",
+   "status_alamat": "yakin",
+   "nama_unik": false,
+   "sebab_alamat": ""
   },
   {
    "klinik": "Klinik Dr Ajie",
@@ -916,11 +915,11 @@
    "jenis": "Klinik swasta",
    "alamat": "KLINIK DR AJIE, LOT 1, BLOCK A, SIERRA BIZHUB, 88450, KOTA KINABALU",
    "poskod": "88450",
-   "bandar": "",
    "alamat_ahli": true,
    "dikemas": "2026-12-09",
    "status_alamat": "yakin",
-   "nama_unik": true
+   "nama_unik": true,
+   "bandar": ""
   },
   {
    "klinik": "Klinik Sabah Kota Kinabalu",
@@ -964,12 +963,12 @@
    "negeri": "Sabah",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "yakin",
-   "sebab_alamat": "",
-   "nama_unik": false,
    "alamat": "LOT NO.10 (DBKK NO.K-0-2) GROUND FLOOR, BLOCK K KK INANAM TAIPAN",
    "poskod": "88450",
-   "bandar": "KOTA KINABALU"
+   "bandar": "KOTA KINABALU",
+   "status_alamat": "yakin",
+   "nama_unik": false,
+   "sebab_alamat": ""
   },
   {
    "klinik": "U.n.i Klinik Miri",
@@ -982,11 +981,11 @@
    "jenis": "Klinik swasta",
    "alamat": "U.N.I KLINIK MIRI, GROUND FLOOR, LOT 6137, 6138 & 6139, BLOCK 11, KBLD, PUSAT BANDAR COMM. CTR PH 6, BANDAR PERMYJAYA",
    "poskod": "98000",
-   "bandar": "",
    "alamat_ahli": true,
    "dikemas": "2026-12-09",
    "status_alamat": "yakin",
-   "nama_unik": true
+   "nama_unik": true,
+   "bandar": ""
   },
   {
    "klinik": "Greenland Clinic",
@@ -1011,14 +1010,14 @@
    "negeri": "Selangor",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "tiada",
-   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
-   "nama_unik": false,
    "alamat": "KLINIK AMANI, NO 4 JALAN SEMENYIH IMPIANA 1, TAMAN SEMENYIH IMPIANA 43500, SEMENYIH SELANGOR",
    "poskod": "43500",
-   "bandar": "",
    "alamat_ahli": true,
-   "dikemas": "2026-12-09"
+   "dikemas": "2026-12-09",
+   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
+   "status_alamat": "tiada",
+   "nama_unik": false,
+   "bandar": ""
   },
   {
    "klinik": "Klinik Careclinics Bandar Baru Bangi",
@@ -1029,12 +1028,12 @@
    "negeri": "Selangor",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "yakin",
-   "sebab_alamat": "",
-   "nama_unik": false,
    "alamat": "B-G-03 & C-G-3A, JALAN GERBANG WAWASAN 1, BANGI GATEWAY, SEKSYEN 15",
    "poskod": "43650",
-   "bandar": "BANDAR BARU BANGI"
+   "bandar": "BANDAR BARU BANGI",
+   "status_alamat": "yakin",
+   "nama_unik": false,
+   "sebab_alamat": ""
   },
   {
    "klinik": "Klinik Daddy Selayang",
@@ -1047,11 +1046,11 @@
    "jenis": "Klinik swasta",
    "alamat": "13G, JALAN DATARAN SELAYANG 1, DATARAN SELAYANG",
    "poskod": "68100",
-   "bandar": "",
    "alamat_ahli": true,
    "dikemas": "2026-12-09",
    "status_alamat": "yakin",
-   "nama_unik": true
+   "nama_unik": true,
+   "bandar": ""
   },
   {
    "klinik": "Klinik Dr Hasbi Puchong",
@@ -1064,13 +1063,13 @@
    "jenis": "Klinik swasta",
    "alamat": "KLINIK DR HASBI, C-GF-09 LE PAVILION, JALAN PUTERI 7/13, BANDAR PUTERI, PUCHONG",
    "poskod": "47100",
-   "bandar": "",
    "alamat_ahli": true,
    "dikemas": "2026-12-09",
    "status_alamat": "yakin",
    "nama_unik": true,
    "jawatan": "Ahli Jawatankuasa",
-   "instructor": true
+   "instructor": true,
+   "bandar": ""
   },
   {
    "klinik": "Klinik Golden, Taman Sri Gombak",
@@ -1082,14 +1081,13 @@
    "negeri": "Selangor",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "yakin",
-   "sebab_alamat": "",
-   "nama_unik": false,
    "alamat": "23, JALAN SG 8/7, TAMAN SRI GOMBAK, 68100 BATU CAVES, SELANGOR",
    "poskod": "68100",
    "bandar": "BATU CAVES",
    "alamat_ahli": true,
-   "dikemas": "2026-12-09"
+   "dikemas": "2026-12-09",
+   "status_alamat": "yakin",
+   "nama_unik": false
   },
   {
    "klinik": "Klinik Kaseh Ampang",
@@ -1120,11 +1118,11 @@
    "jenis": "Klinik swasta",
    "alamat": "KLINIK MEDI PESONA , NO 20 JALAN TENGKU AMPUAN K9/K, SEKSYEN 9, SHAH ALAM",
    "poskod": "40000",
-   "bandar": "",
    "alamat_ahli": true,
    "dikemas": "2026-12-09",
    "status_alamat": "yakin",
-   "nama_unik": true
+   "nama_unik": true,
+   "bandar": ""
   },
   {
    "klinik": "Klinik Noorhajar",
@@ -1135,14 +1133,14 @@
    "negeri": "Selangor",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "tiada",
-   "sebab_alamat": "Tiada padanan dalam senarai MOH",
-   "nama_unik": true,
    "alamat": "KLINIK NOORHAJAR, 29 JALAN NELAYAN A 19/A SEKSYEN 19",
    "poskod": "40000",
-   "bandar": "",
    "alamat_ahli": true,
-   "dikemas": "2026-12-09"
+   "dikemas": "2026-12-09",
+   "sebab_alamat": "Tiada padanan dalam senarai MOH",
+   "status_alamat": "tiada",
+   "nama_unik": true,
+   "bandar": ""
   },
   {
    "klinik": "Klinik Ros dan Rakan-Rakan, Sepang",
@@ -1153,12 +1151,12 @@
    "negeri": "Selangor",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "yakin",
-   "sebab_alamat": "",
-   "nama_unik": false,
    "alamat": "NO. 25, JALAN DAHLIA 2/2TAMAN DAHLIA BANDA R BARU SALAK TINGGI",
    "poskod": "43900",
-   "bandar": "SEPANG"
+   "bandar": "SEPANG",
+   "status_alamat": "yakin",
+   "nama_unik": false,
+   "sebab_alamat": ""
   },
   {
    "klinik": "Klinik Rumi Prima Saujana",
@@ -1276,14 +1274,14 @@
    "negeri": "Selangor",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "tiada",
-   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
-   "nama_unik": false,
    "alamat": "KLINIK UTAMA 24 JAM SEKSYEN 7 BANGI, 7/7A, SEKSYEN 7 BANGI, 43650 BANDAR BARU BANGI, SELANGOR",
    "poskod": "43650",
-   "bandar": "",
    "alamat_ahli": true,
-   "dikemas": "2026-12-09"
+   "dikemas": "2026-12-09",
+   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
+   "status_alamat": "tiada",
+   "nama_unik": false,
+   "bandar": ""
   },
   {
    "klinik": "Poliklinik & Surgeri DR Halimah",
@@ -1296,11 +1294,11 @@
    "jenis": "Klinik swasta",
    "alamat": "110, JLN SG BERTIH, TAMAN EMAS , TELUK GADONG , 41100, KLANG",
    "poskod": "41100",
-   "bandar": "",
    "alamat_ahli": true,
    "dikemas": "2026-12-09",
    "status_alamat": "yakin",
-   "nama_unik": true
+   "nama_unik": true,
+   "bandar": ""
   },
   {
    "klinik": "Poliklinik Anis Subang Jaya",
@@ -1313,11 +1311,11 @@
    "jenis": "Klinik swasta",
    "alamat": "POLIKLINIK ANIS, 52 JALAN USJ8/2A, SUBANG JAYA",
    "poskod": "47610",
-   "bandar": "",
    "alamat_ahli": true,
    "dikemas": "2026-12-09",
    "status_alamat": "yakin",
-   "nama_unik": true
+   "nama_unik": true,
+   "bandar": ""
   },
   {
    "klinik": "We-Care Clinic Ampang",
@@ -1328,18 +1326,18 @@
    "negeri": "Selangor",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "jawatan": "Setiausaha Agung",
-   "instructor": true,
-   "status_alamat": "tiada",
-   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
-   "nama_unik": false,
    "alamat": "JALAN LINGKARAN TENGAH 2, BUKIT ANTARABANGSA, 54200, MAJLIS PERBANDARAN AMPANG JAYA, SELANGOR",
    "poskod": "54200",
    "bandar": "MAJLIS PERBANDARAN AMPANG JAYA",
    "alamat_ahli": true,
+   "dikemas": "2026-12-08",
+   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
+   "status_alamat": "tiada",
    "lat": 3.205801,
    "lng": 101.757023,
-   "dikemas": "2026-12-08"
+   "nama_unik": false,
+   "jawatan": "Setiausaha Agung",
+   "instructor": true
   },
   {
    "klinik": "Work AT Brunei",
@@ -1383,11 +1381,11 @@
    "jenis": "Klinik swasta",
    "alamat": "NO. 2, LOT 7078, WAKAF TENGAH, MENGABANG TELIPOT",
    "poskod": "21030",
-   "bandar": "",
    "alamat_ahli": true,
    "dikemas": "2026-12-09",
    "status_alamat": "yakin",
-   "nama_unik": true
+   "nama_unik": true,
+   "bandar": ""
   },
   {
    "klinik": "Klinik Ikram Gong Badak",
@@ -1400,11 +1398,11 @@
    "jenis": "Klinik swasta",
    "alamat": "KLINIK IKRAM GONG BADAK, JLN SEK 6, PERKEDAIAN GONG BADAK, TAMAN GONG BADAK 21300 KUALA NERUS TERENGGANU",
    "poskod": "21300",
-   "bandar": "",
    "alamat_ahli": true,
    "dikemas": "2026-12-09",
    "status_alamat": "yakin",
-   "nama_unik": true
+   "nama_unik": true,
+   "bandar": ""
   },
   {
    "klinik": "Klinik Nurfa",
@@ -1434,11 +1432,11 @@
    "jenis": "Klinik swasta",
    "alamat": "KLINIK PERUBATAN HIJRAA BATU RAKIT",
    "poskod": "21020",
-   "bandar": "",
    "alamat_ahli": true,
    "dikemas": "2026-12-09",
    "status_alamat": "yakin",
-   "nama_unik": true
+   "nama_unik": true,
+   "bandar": ""
   },
   {
    "klinik": "Klinik Perubatan Hijraa Chendering",
@@ -1451,11 +1449,11 @@
    "jenis": "Klinik swasta",
    "alamat": "2060 & 2061, KLINIK PERUBATAN HIJRAA CHENDERING, KAMPUNG CHENDERING, KUALA TERENGGANU",
    "poskod": "21080",
-   "bandar": "",
    "alamat_ahli": true,
    "dikemas": "2026-12-09",
    "status_alamat": "yakin",
-   "nama_unik": true
+   "nama_unik": true,
+   "bandar": ""
   },
   {
    "klinik": "Klinik Perubatan Hijraa, Jerteh",
@@ -1501,15 +1499,15 @@
    "negeri": "Terengganu",
    "kawasan": "24000 Chukai Kemaman",
    "jenis": "Hospital KKM",
-   "status_alamat": "tiada",
-   "sebab_alamat": "Tiada padanan dalam senarai MOH",
-   "nama_unik": true,
    "alamat": "JALAN DA' OMAR, 24000 CHUKAI, KEMAMAN, TERENGGANU",
    "poskod": "24000",
    "bandar": "CHUKAI",
    "alamat_ahli": true,
-   "dikemas": "2026-12-09"
+   "dikemas": "2026-12-09",
+   "sebab_alamat": "Tiada padanan dalam senarai MOH",
+   "status_alamat": "tiada",
+   "nama_unik": true
   }
  ],
- "alamat_diisi": 67
+ "alamat_diisi": 79
 }
