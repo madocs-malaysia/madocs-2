@@ -1,6 +1,6 @@
 {
  "nota": "Rekod awam status keahlian MADOCS. Tiada kad pengenalan, nombor MMC, telefon atau e-mel disimpan di sini. Nombor ahli mengikut kod negeri.",
- "dikemas_kini": "2026-11-09",
+ "dikemas_kini": "2026-12-21",
  "contoh": false,
  "ahli": [
   {
@@ -97,9 +97,9 @@
   {
    "no": "JDT14",
    "nama_papar": "A*** M*** b. M***",
-   "kategori": "Ahli Biasa",
-   "status": "tamat",
-   "sah_hingga": "2026-08-27"
+   "kategori": "Ahli Seumur Hidup",
+   "status": "aktif",
+   "sah_hingga": ""
   },
   {
    "no": "JDT15",
@@ -371,8 +371,8 @@
    "no": "MBB4",
    "nama_papar": "A*** b. A*** W***",
    "kategori": "Ahli Biasa",
-   "status": "tamat",
-   "sah_hingga": "2024-03-31"
+   "status": "aktif",
+   "sah_hingga": "2027-03-31"
   },
   {
    "no": "MBB5",
@@ -476,8 +476,8 @@
    "no": "NDK10",
    "nama_papar": "A*** H*** b. M***",
    "kategori": "Ahli Biasa",
-   "status": "tamat",
-   "sah_hingga": "2026-04-13"
+   "status": "aktif",
+   "sah_hingga": "2027-04-13"
   },
   {
    "no": "NDK11",
@@ -525,15 +525,15 @@
    "no": "PDM4",
    "nama_papar": "A*** b. K***",
    "kategori": "Ahli Biasa",
-   "status": "tamat",
-   "sah_hingga": "2026-03-31"
+   "status": "aktif",
+   "sah_hingga": "2027-03-31"
   },
   {
    "no": "PDM5",
    "nama_papar": "T*** b. T***",
    "kategori": "Ahli Biasa",
-   "status": "tamat",
-   "sah_hingga": "2026-03-31"
+   "status": "aktif",
+   "sah_hingga": "2027-03-31"
   },
   {
    "no": "PDM6",
@@ -595,8 +595,8 @@
    "no": "PDM15",
    "nama_papar": "C*** A*** M*** b. C*** S***",
    "kategori": "Ahli Biasa",
-   "status": "tamat",
-   "sah_hingga": "2025-11-30"
+   "status": "aktif",
+   "sah_hingga": "2028-11-30"
   },
   {
    "no": "PDM16",
@@ -733,7 +733,7 @@
   },
   {
    "no": "PPM8",
-   "nama_papar": "S*** S*** A/L G*** S***",
+   "nama_papar": "S*** S*** a/l G*** S***",
    "kategori": "Ahli Seumur Hidup",
    "status": "aktif",
    "sah_hingga": ""
@@ -799,7 +799,7 @@
    "nama_papar": "A*** P***",
    "kategori": "Ahli Biasa",
    "status": "aktif",
-   "sah_hingga": "2026-08-27"
+   "sah_hingga": "2027-08-27"
   },
   {
    "no": "SBB8",
@@ -859,10 +859,10 @@
   },
   {
    "no": "SDE7",
-   "nama_papar": "M*** G*** b. M*** N***",
+   "nama_papar": "Dr M*** G*** b. M*** N***",
    "kategori": "Ahli Biasa",
-   "status": "tamat",
-   "sah_hingga": "2025-03-31"
+   "status": "aktif",
+   "sah_hingga": "2027-03-31"
   },
   {
    "no": "SDE8",
@@ -1125,7 +1125,7 @@
   },
   {
    "no": "SDE45",
-   "nama_papar": "M*** S*** b. S***",
+   "nama_papar": "MEJ (DR) M*** S*** b. S*** b.",
    "kategori": "Ahli Biasa",
    "status": "aktif",
    "sah_hingga": "2027-04-13"
@@ -1407,8 +1407,8 @@
    "no": "WKL14",
    "nama_papar": "C*** T*** H***",
    "kategori": "Ahli Biasa",
-   "status": "tamat",
-   "sah_hingga": "2026-02-25"
+   "status": "aktif",
+   "sah_hingga": "2027-02-25"
   },
   {
    "no": "WKL15",
@@ -1421,8 +1421,8 @@
    "no": "WKL16",
    "nama_papar": "M*** H*** b. S*** B***",
    "kategori": "Ahli Biasa",
-   "status": "tamat",
-   "sah_hingga": "2025-05-18"
+   "status": "aktif",
+   "sah_hingga": "2027-05-18"
   },
   {
    "no": "WKL17",
