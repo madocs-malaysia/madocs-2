@@ -282,6 +282,8 @@ def terjemah_html(s: str, kamus: dict[str, str], peta: dict[str, str],
     # 8) frasa berangka yang dibina secara dinamik (tidak boleh masuk kamus)
     s = re.sub(r"Lihat semua (\d+) gambar", r"View all \1 images", s)
     s = re.sub(r"Lihat semua aktiviti", "View all activities", s)
+    # Tarikh kemas kini keahlian berubah setiap kali data disegerakkan — corak, bukan kunci kamus.
+    s = re.sub(r"Keahlian sehingga (\d{1,2} \w+ \d{4})", r"Membership as at \1", s)
     return s
 
 
