@@ -146,16 +146,16 @@
  },
  "kategori_sumber": "Brosur rasmi MADOCS (2023). Jawatankuasa diminta mengesahkan kategori untuk sesi semasa.",
  "statistik": {
-  "tajuk": "Keahlian sehingga 29 Oktober 2026",
-  "sumber": "Daftar keahlian MADOCS (diselaraskan dengan halaman Semak Keahlian)",
+  "tajuk": "Keahlian sehingga 21 Disember 2026",
+  "sumber": "Daftar keahlian MADOCS (diselaraskan dengan halaman Semak Keahlian dan direktori klinik)",
   "baris": [
    {
     "label": "Ahli Seumur Hidup",
-    "nilai": "45"
+    "nilai": "47"
    },
    {
     "label": "Ahli Biasa",
-    "nilai": "170"
+    "nilai": "168"
    },
    {
     "label": "Ahli Bersekutu",
@@ -168,8 +168,12 @@
    },
    {
     "label": "Ahli aktif",
-    "nilai": "81",
+    "nilai": "93",
     "tebal": true
+   },
+   {
+    "label": "Ahli tidak aktif",
+    "nilai": "124"
    }
   ]
  },
