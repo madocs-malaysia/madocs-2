@@ -7,103 +7,211 @@
    "tarikh": "2026-12-13",
    "tempat": "Masjid Al-Sultan Abdullah, Presint Merdeka 118, Kuala Lumpur",
    "kategori": "Kursus",
-   "ringkas": "Album Comprehensive Circumcision Course Siri ke-9 (CCC 9) dan Sunathon CSR di Masjid Al-Sultan Abdullah: sesi kuliah, demonstrasi empat kaedah, meja amali, dan kaunter pendaftaran Sunathon. Muka peserta yang bukan doktor dikaburkan.",
+   "ringkas": "Album Comprehensive Circumcision Course Siri ke-9 (CCC 9) dan Sunathon CSR di Masjid Al-Sultan Abdullah: persiapan dewan, pendaftaran, sesi kuliah, meja pameran peranti, amali, dan petugas di kaunter Sunathon. Muka ibu bapa dan kanak-kanak dikaburkan; muka doktor dan petugas MADOCS dikekalkan.",
    "gambar": [
     {
      "src": "assets/galeri/ccc9-2026/01.webp",
-     "alt": "Peserta, jurulatih dan urusetia CCC 9 bergambar bersama sepanduk MADOCS di Masjid Al-Sultan Abdullah"
-    },
-    {
-     "src": "assets/galeri/ccc9-2026/02.webp",
-     "alt": "Gambar kumpulan peserta CCC 9 bersama sepanduk MADOCS di hadapan dewan kursus"
-    },
-    {
-     "src": "assets/galeri/ccc9-2026/03.webp",
-     "alt": "Peserta CCC 9 berbual di ruang legar antara sesi kursus"
-    },
-    {
-     "src": "assets/galeri/ccc9-2026/04.webp",
-     "alt": "Taklimat pembukaan CCC 9 di dewan kursus Masjid Al-Sultan Abdullah"
-    },
-    {
-     "src": "assets/galeri/ccc9-2026/05.webp",
-     "alt": "Penceramah menyampaikan kuliah kepada peserta CCC 9 di dalam dewan"
-    },
-    {
-     "src": "assets/galeri/ccc9-2026/06.webp",
-     "alt": "Penceramah CCC 9 menyampaikan sesi kuliah dengan slaid di skrin"
-    },
-    {
-     "src": "assets/galeri/ccc9-2026/07.webp",
-     "alt": "Dewan kuliah CCC 9 dengan peserta dan sepanduk MADOCS di hadapan"
-    },
-    {
-     "src": "assets/galeri/ccc9-2026/08.webp",
-     "alt": "Peserta CCC 9 mengikuti sesi kuliah di dewan yang luas"
-    },
-    {
-     "src": "assets/galeri/ccc9-2026/09.webp",
-     "alt": "Meja pendaftaran dan bekalan kursus CCC 9 dengan urusetia bertugas"
-    },
-    {
-     "src": "assets/galeri/ccc9-2026/10.webp",
-     "alt": "Petugas menyusun dulang instrumen di meja bekalan CCC 9"
-    },
-    {
-     "src": "assets/galeri/ccc9-2026/11.webp",
-     "alt": "Meja demonstrasi peranti dengan poster ZSR Stapler dan Smart Klamp"
-    },
-    {
-     "src": "assets/galeri/ccc9-2026/12.webp",
-     "alt": "Lampu kepala dan dulang instrumen disediakan untuk sesi amali CCC 9"
-    },
-    {
-     "src": "assets/galeri/ccc9-2026/13.webp",
-     "alt": "Sepanduk ZSR Circumcision dan Nano Medic Care di ruang pameran CCC 9"
-    },
-    {
-     "src": "assets/galeri/ccc9-2026/14.webp",
      "alt": "Bangunan Masjid Al-Sultan Abdullah di Presint Merdeka 118, lokasi CCC 9"
     },
     {
-     "src": "assets/galeri/ccc9-2026/15.webp",
+     "src": "assets/galeri/ccc9-2026/02.webp",
+     "alt": "Dewan kursus CCC 9 disediakan sebelum peserta masuk"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/03.webp",
+     "alt": "Papan tanda Dewan Serbaguna 1, Masjid Al-Sultan Abdullah"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/04.webp",
+     "alt": "Dewan kursus CCC 9 disediakan dengan meja peserta dan skrin pembentangan"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/05.webp",
+     "alt": "Kain prosedur MADOCS dengan sulaman Towards Safe Circumcision"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/06.webp",
+     "alt": "Sepanduk ZSR Circumcision dan Nano Medic Care di ruang pameran CCC 9"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/07.webp",
+     "alt": "Kaunter pendaftaran CCC 9 dengan urusetia menyediakan komputer riba"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/08.webp",
      "alt": "Peserta membawa beg cenderamata MADOCS semasa pendaftaran CCC 9"
     },
     {
+     "src": "assets/galeri/ccc9-2026/09.webp",
+     "alt": "Urusetia menyerahkan beg cenderamata dan risalah kepada peserta CCC 9"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/10.webp",
+     "alt": "Meja pendaftaran peserta CCC 9 di ruang legar masjid"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/11.webp",
+     "alt": "Meja pendaftaran dan bekalan kursus CCC 9 dengan urusetia bertugas"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/12.webp",
+     "alt": "Taklimat pembukaan CCC 9 di dewan kursus Masjid Al-Sultan Abdullah"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/13.webp",
+     "alt": "Penceramah CCC 9 menyampaikan ucapan aluan di hadapan sepanduk MADOCS"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/14.webp",
+     "alt": "Penceramah menyampaikan kuliah kepada peserta CCC 9 di dalam dewan"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/15.webp",
+     "alt": "Penceramah CCC 9 menyampaikan sesi kuliah dengan slaid di skrin"
+    },
+    {
      "src": "assets/galeri/ccc9-2026/16.webp",
-     "alt": "Urusetia dan peserta berbual di meja kursus CCC 9"
+     "alt": "Dewan kuliah CCC 9 dengan peserta dan sepanduk MADOCS di hadapan"
     },
     {
      "src": "assets/galeri/ccc9-2026/17.webp",
-     "alt": "Dua peserta CCC 9 berbincang di dalam dewan kursus"
+     "alt": "Peserta CCC 9 mengikuti sesi kuliah di dewan yang luas"
     },
     {
      "src": "assets/galeri/ccc9-2026/18.webp",
-     "alt": "Petugas menyediakan peranti di kaunter pendaftaran pesakit Sunathon"
+     "alt": "Peserta CCC 9 merujuk nota dan peranti semasa sesi kuliah"
     },
     {
      "src": "assets/galeri/ccc9-2026/19.webp",
-     "alt": "Kaunter pendaftaran Sunathon dengan petugas menyediakan peranti berkhatan"
+     "alt": "Dewan kursus CCC 9 penuh dengan peserta di meja masing-masing"
     },
     {
      "src": "assets/galeri/ccc9-2026/20.webp",
-     "alt": "Petugas menerangkan prosedur kepada peserta di kaunter Sunathon"
+     "alt": "Peserta CCC 9 berbincang dengan penceramah di luar dewan kuliah"
     },
     {
      "src": "assets/galeri/ccc9-2026/21.webp",
-     "alt": "Petugas berbual dengan peserta di ruang menunggu Sunathon"
+     "alt": "Peserta CCC 9 berbual di ruang legar antara sesi kursus"
     },
     {
      "src": "assets/galeri/ccc9-2026/22.webp",
-     "alt": "Kaunter pendaftaran Sunathon dengan petugas melayan keluarga peserta"
+     "alt": "Urusetia dan peserta berbual di meja kursus CCC 9"
     },
     {
      "src": "assets/galeri/ccc9-2026/23.webp",
-     "alt": "Kaunter pendaftaran Sunathon di ruang legar masjid"
+     "alt": "Dua peserta CCC 9 berbincang di dalam dewan kursus"
     },
     {
      "src": "assets/galeri/ccc9-2026/24.webp",
-     "alt": "Dewan kursus CCC 9 disediakan dengan meja peserta dan skrin pembentangan"
+     "alt": "Meja demonstrasi peranti dengan poster ZSR Stapler dan Smart Klamp"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/25.webp",
+     "alt": "Petugas pameran menunjukkan peranti khatan di meja pameran CCC 9"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/26.webp",
+     "alt": "Dulang instrumen dan gunting pembedahan disusun untuk sesi amali"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/27.webp",
+     "alt": "Meja prosedur biru dengan peralatan sedia untuk demonstrasi amali"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/28.webp",
+     "alt": "Lampu kepala dan dulang instrumen disediakan untuk sesi amali CCC 9"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/29.webp",
+     "alt": "Model latihan berkhatan disediakan untuk sesi amali CCC 9"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/30.webp",
+     "alt": "Urusetia mengangkut kotak air minuman untuk peserta CCC 9"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/31.webp",
+     "alt": "Petugas di meja Sunathon dengan apron dan sarung tangan sedia berkhidmat"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/32.webp",
+     "alt": "Dua petugas Sunathon bergambar sebelum sesi bermula"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/33.webp",
+     "alt": "Petugas menyediakan bekalan dan peralatan di meja Sunathon"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/34.webp",
+     "alt": "Petugas menyusun dulang instrumen di meja bekalan CCC 9"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/35.webp",
+     "alt": "Petugas menyemak instrumen di kaunter bekalan Sunathon"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/36.webp",
+     "alt": "Dewan Sunathon dengan meja petugas dan bekalan disusun"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/37.webp",
+     "alt": "Pegawai memberi arahan kepada petugas sebelum sesi Sunathon"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/38.webp",
+     "alt": "Dua pegawai berbincang di ruang Sunathon"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/39.webp",
+     "alt": "Dua petugas Sunathon bersedia menerima peserta"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/40.webp",
+     "alt": "Doktor bergusar putih bersedia untuk sesi Sunathon"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/41.webp",
+     "alt": "Doktor berlampu kepala dan apron bersedia di meja prosedur"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/42.webp",
+     "alt": "Kaunter pendaftaran Sunathon di ruang legar masjid"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/43.webp",
+     "alt": "Petugas menerangkan prosedur kepada ibu bapa di kaunter Sunathon"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/44.webp",
+     "alt": "Ibu bapa mengisi borang di kaunter pendaftaran Sunathon dengan bantuan petugas"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/45.webp",
+     "alt": "Petugas menerangkan prosedur kepada ibu bapa di kaunter Sunathon"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/46.webp",
+     "alt": "Petugas berbual dengan ibu bapa di ruang menunggu Sunathon"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/47.webp",
+     "alt": "Kaunter pendaftaran Sunathon dengan petugas melayan keluarga peserta"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/48.webp",
+     "alt": "Dua pegawai MADOCS di hadapan sepanduk persatuan dan skrin pembentangan"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/49.webp",
+     "alt": "Gambar kumpulan besar peserta CCC 9 di ruang legar Masjid Al-Sultan Abdullah"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/50.webp",
+     "alt": "Gambar kumpulan peserta CCC 9 bersama sepanduk MADOCS di hadapan dewan kursus"
+    },
+    {
+     "src": "assets/galeri/ccc9-2026/51.webp",
+     "alt": "Peserta, jurulatih dan urusetia CCC 9 bergambar bersama sepanduk MADOCS di Masjid Al-Sultan Abdullah"
     }
    ]
   },
