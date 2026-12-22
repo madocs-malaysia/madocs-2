@@ -2019,3 +2019,22 @@ a.chip-peta:hover{background:#fdf3f5;border-color:#dfbcc4;text-decoration:none}
   .org-dua-lajur .org-ahli{width:100%;max-width:230px}
 }
 
+
+/* ================= Galeri: menu turun "Pilih bahagian album" (Dis 2026) =================
+   Album besar (CCC 9: 51 gambar) memaksa pelawat telefon menatal jauh. Menu ini
+   menapis grid mengikut bahagian; tanpa JS semua gambar kekal kelihatan. */
+.galeri-tapis{margin:0 0 18px;padding:14px 16px;border:1px solid var(--g-line);
+  border-radius:var(--g-r-kecil);background:var(--g-permukaan)}
+.galeri-tapis label{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;
+  text-transform:uppercase;color:var(--g-muted);margin-bottom:8px}
+.galeri-tapis-baris{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.galeri-tapis select{flex:1 1 240px;max-width:420px;min-height:46px;padding:0 12px;
+  border:1px solid #ebd8dc;border-radius:var(--g-r-kecil);background:#fff;
+  color:var(--g-ink);font-size:15px;font-weight:600}
+.galeri-kira{margin:0;font-size:13px;color:var(--g-teks)}
+.galeri .gambar[hidden]{display:none!important}
+@media (max-width:640px){
+  .galeri-tapis{padding:12px 13px}
+  .galeri-tapis select{flex:1 1 100%;max-width:none;font-size:15px}
+  .galeri-kira{font-size:12.5px}
+}

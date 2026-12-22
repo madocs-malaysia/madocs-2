@@ -202,9 +202,22 @@
   kotak.querySelector(".lb-sebelum").hidden = !adaSebelum;
   kotak.querySelector(".lb-selepas").hidden = !adaSebelum;
 
+  function nampak() {
+    /* Tapisan "Pilih bahagian album" menyembunyikan butang dengan atribut hidden.
+       Lightbox hanya menatal gambar yang sedang kelihatan, jadi anak panah tidak
+       melompat ke gambar bahagian lain. */
+    var hasil = [], i, b;
+    for (i = 0; i < senarai.length; i++) {
+      b = senarai[i];
+      if (!b.hidden && b.offsetParent !== null) { hasil.push(b); }
+    }
+    return hasil.length ? hasil : senarai;
+  }
+
   function tunjuk(i) {
-    indeks = (i + senarai.length) % senarai.length;
-    var butang = senarai[indeks];
+    var a = nampak();
+    indeks = (i + a.length) % a.length;
+    var butang = a[indeks];
     imej.src = butang.getAttribute("data-besar");
     imej.alt = butang.getAttribute("data-kapsyen") || "";
     kapsyen.textContent = butang.getAttribute("data-kapsyen") || "";
@@ -225,8 +238,8 @@
     if (fokus_asal && fokus_asal.focus) { fokus_asal.focus(); }
   }
 
-  senarai.forEach(function (butang, i) {
-    butang.addEventListener("click", function () { buka(i); });
+  senarai.forEach(function (butang) {
+    butang.addEventListener("click", function () { buka(nampak().indexOf(butang)); });
   });
   kotak.querySelector(".lb-tutup").addEventListener("click", tutup);
   kotak.querySelector(".lb-sebelum").addEventListener("click", function () { tunjuk(indeks - 1); });
@@ -700,4 +713,39 @@
       tapis();
     });
   }
+})();
+
+/* ---- MADOCS 2.0: tapisan bahagian album galeri ----
+   Menu turun "Pilih bahagian album" hanya menapis grid di halaman itu; tanpa JS
+   semua gambar kekal kelihatan. Kiraan disimpan dalam teks supaya pembaca skrin
+   tahu berapa gambar dipaparkan selepas menapis. */
+(function () {
+  "use strict";
+  var sel = document.querySelector("[data-tapis-galeri]");
+  if (!sel) { return; }
+  var EN = document.documentElement.lang === "en";
+  var butang = Array.prototype.slice.call(document.querySelectorAll(".galeri .gambar[data-seksyen]"));
+  var kira = document.querySelector(".galeri-kira");
+  if (!butang.length) { return; }
+  /* Kiraan gambar dilekatkan pada label pilihan (data-jumlah) — teks label dalam HTML
+     kekal nama bahagian sahaja supaya kamus terjemahan EN boleh memadankannya. */
+  Array.prototype.slice.call(sel.options).forEach(function (o) {
+    var j = o.getAttribute("data-jumlah");
+    if (j) { o.textContent = o.textContent + " (" + j + ")"; }
+  });
+  function tapis() {
+    var v = sel.value, n = 0, i, b;
+    for (i = 0; i < butang.length; i++) {
+      b = butang[i];
+      var ok = !v || b.getAttribute("data-seksyen") === v;
+      b.hidden = !ok;
+      if (ok) { n++; }
+    }
+    if (kira) {
+      kira.textContent = EN ? (n + (n === 1 ? " photo shown" : " photos shown"))
+                            : (n + " gambar dipaparkan");
+    }
+  }
+  sel.addEventListener("change", tapis);
+  tapis();
 })();

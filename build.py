@@ -3039,14 +3039,49 @@ def bina_galeri():
     # ---- satu halaman bagi setiap album ----
     for a in al:
         _kad = []
+        # Bahagian album (medan pilihan "seksyen" pada setiap gambar) — hanya dipaparkan
+        # sebagai menu turun apabila album mempunyai sekurang-kurangnya dua bahagian,
+        # supaya pelawat telefon tidak perlu menatal 50+ gambar.
+        _bahagian = []
+        for g in a.get("gambar", []):
+            _s = (g.get("seksyen") or "").strip()
+            if _s and _s not in _bahagian:
+                _bahagian.append(_s)
+        _tapis = len(_bahagian) >= 2 and len(a.get("gambar", [])) >= 12
         for g in a.get("gambar", []):
             _src, _srcset = srcset_galeri(g["src"])
             _w, _h = saiz_imej(_src or g["src"])
+            _sek = (g.get("seksyen") or "").strip() if _tapis else ""
             _kad.append(
-                '<button class="gambar" type="button" data-besar="/%s" data-kapsyen="%s" aria-label="%s">'
+                '<button class="gambar" type="button"%s data-besar="/%s" data-kapsyen="%s" aria-label="%s">'
                 '<img src="/%s"%s width="%d" height="%d" alt="%s" loading="lazy" decoding="async"></button>'
-                % (esc(g["src"]), esc(g["alt"]), esc(g["alt"]), esc(_src), _srcset, _w, _h, esc(g["alt"])))
+                % (' data-seksyen="%s"' % esc(_sek) if _sek else "",
+                   esc(g["src"]), esc(g["alt"]), esc(g["alt"]), esc(_src), _srcset, _w, _h, esc(g["alt"])))
         kad = "".join(_kad)
+        if _tapis:
+            _kira = {}
+            for g in a.get("gambar", []):
+                _s = (g.get("seksyen") or "").strip()
+                _kira[_s] = _kira.get(_s, 0) + 1
+            # Label pilihan mengandungi nama bahagian sahaja (boleh diterjemah oleh kamus);
+            # kiraan gambar dilekatkan oleh app.js daripada data-jumlah supaya teks BM
+            # kekal sepadan dengan kunci terjemahan.
+            _pilihan = "".join(
+                '<option value="%s" data-jumlah="%d">%s</option>' % (esc(s), _kira.get(s, 0), esc(s))
+                for s in _bahagian if _kira.get(s))
+            _tapis_html = """    <div class="galeri-tapis">
+      <label for="tapis-{slug}">Pilih bahagian album</label>
+      <div class="galeri-tapis-baris">
+        <select id="tapis-{slug}" data-tapis-galeri>
+          <option value="" data-jumlah="{n}">Semua gambar</option>
+          {pilihan}
+        </select>
+        <p class="galeri-kira" aria-live="polite"></p>
+      </div>
+    </div>
+""".format(slug=esc(a["slug"]), n=len(a.get("gambar", [])), pilihan=_pilihan)
+        else:
+            _tapis_html = ""
         ringkas = esc(a.get("ringkas", ""))
         # Pautan ke laporan program (jika album ini dipautkan ke aktiviti)
         _slugs = a.get("aktiviti")
@@ -3062,7 +3097,7 @@ def bina_galeri():
     {f'<p class="album-ringkas-teks">{ringkas}</p>' if ringkas else ''}
     {pautan_laporan}
     <h2 class="tajuk-galeri">Gambar program</h2>
-    <div class="galeri">{kad}</div>
+{_tapis_html}    <div class="galeri">{kad}</div>
     <p class="nota-isi" style="margin-top:18px">Gambar diambil semasa program MADOCS dan diterbitkan untuk tujuan dokumentasi pertubuhan. Ibu bapa, penjaga atau peserta yang ingin gambar tertentu dibuang boleh menghubungi urusetia MADOCS. <a href="/galeri/">Kembali ke semua album</a>.</p>
   </div>
 </section>"""
