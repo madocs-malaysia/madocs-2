@@ -2295,6 +2295,7 @@ def bina_berita_detail(b):
           "author": {"@type": "Organization", "name": b.get("penulis") or SITE["nama"]},
           "publisher": {"@type": "Organization", "name": SITE["nama"], "logo": {"@type": "ImageObject", "url": BASE + "/assets/logo-128.webp"}},
           "mainEntityOfPage": BASE + "/berita/" + b["slug"] + "/"}
+    tempat_baris = ('<span>%s%s</span>' % (icon("map-pin"), esc(b["tempat"]))) if b.get("tempat") else ""
     isi = page_hero([("Utama", "/"), ("Berita", "/berita/"), (b["tajuk"], None)], b["tajuk"],
                     tarikh_pdk(d)) + f"""
 <section class="content-wrap">
@@ -2310,6 +2311,7 @@ def bina_berita_detail(b):
         <h3>Butiran</h3>
         <div class="item-meta" style="display:grid;gap:9px">
           <time datetime="{esc(b.get('tarikh',''))}">{icon('calendar-days')}{esc(tarikh_pjg(d))}</time>
+          {tempat_baris}
           <span>{icon('file-text')}{esc(b.get('kategori',''))}</span>
           <span>{icon('users')}{esc(b.get('penulis') or 'Urusetia MADOCS')}</span>
         </div>
