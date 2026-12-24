@@ -2048,3 +2048,15 @@ a.chip-peta:hover{background:#fdf3f5;border-color:#dfbcc4;text-decoration:none}
 .liputan-media .muat-turun{font-size:13.5px;color:var(--kelabu);margin:0}
 .liputan-media .muat-turun a{white-space:nowrap;font-weight:600}
 .liputan-media ul.pautan{margin:10px 0 0;padding-left:18px;font-size:14.5px;line-height:1.9}
+
+/* --- Kad Spotify (pautan keluar; CSP laman tidak membenarkan iframe luar) --- */
+.spotify-kad{display:flex;align-items:center;gap:13px;padding:12px 14px;margin:0 0 12px;
+  border:1px solid var(--garis);border-radius:11px;background:#fff;text-decoration:none;transition:border-color .15s,background .15s}
+.spotify-kad:hover{border-color:#1db954;background:#f7fdf9}
+.spotify-kad img{border-radius:7px;flex:0 0 64px;width:64px;height:64px;object-fit:cover}
+.spotify-teks{display:flex;flex-direction:column;gap:3px;min-width:0}
+.spotify-teks b{font-size:15px;color:#0d5c2f;white-space:nowrap}
+.spotify-teks small{font-size:12.5px;color:var(--kelabu);line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.spotify-main{margin-left:auto;flex:0 0 auto;width:38px;height:38px;border-radius:50%;background:#1db954;color:#fff;
+  display:grid;place-items:center;font-size:13px;padding-left:2px}
+@media(max-width:520px){.spotify-kad img{flex-basis:56px;width:56px;height:56px}.spotify-main{width:34px;height:34px}}
