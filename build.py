@@ -1614,7 +1614,10 @@ def bina_kursus_detail(k):
     baris("Tutup pendaftaran", esc(tarikh_pdk(parse_date(k["tutup_daftar"]))) if k.get("tutup_daftar") else "Akan disahkan")
     baris("Kapasiti peserta", (esc(k["kapasiti"])
           + (f" · {esc(k['baki'])} tempat berbaki" if k.get("baki") else "")) if k.get("kapasiti") else "Akan disahkan")
-    baris("Status", badge_status(k.get("status")))
+    # Kursus lepas: papar status arkib, bukan "Pendaftaran ditutup" (Doc, Dis 2026)
+    _status_papar = {"closed": "done", "tutup": "done", "batal": "batal"}.get((k.get("status") or "").lower(),
+                                                                              k.get("status"))
+    baris("Status", badge_status(_status_papar))
 
     for medan, label in (("objektif", "Objektif pembelajaran"), ("rangka", "Rangka program")):
         if not k.get(medan):
@@ -1681,11 +1684,9 @@ def bina_kursus_detail(k):
     borang = ""
     _tutup = (k.get("status") or "").lower() in ("closed", "tutup", "batal")
     if k.get("daftar_url") and _tutup:
-        borang = f"""<div class="card" id="daftar">
-        <h2>Pendaftaran</h2>
-        <p class="nota-isi">{esc(k.get("nota_status") or "Pendaftaran kursus ini telah ditutup.")}</p>
-        <p style="margin-top:16px"><span class="btn-hantar btn-tutup" aria-disabled="true" role="link">Pendaftaran Ditutup</span></p>
-      </div>"""
+        # Kursus yang pendaftarannya sudah ditutup: jangan papar kad "Pendaftaran Ditutup"
+        # pada halaman kursus (Doc, Dis 2026). Halaman kekal sebagai arkib program.
+        borang = ""
     elif k.get("daftar_url") and not selesai:
         benam = ""
         if k.get("borang_embed"):
@@ -1706,7 +1707,7 @@ def bina_kursus_detail(k):
     <div>
       <div class="card">
         <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:16px">
-          <span class="course-code">{esc(k.get('kod',''))}</span>{badge_status(k.get('status'))}
+          <span class="course-code">{esc(k.get('kod',''))}</span>{'' if _tutup else badge_status(k.get('status'))}
         </div>
         {'<img src="/%s" alt="%s" style="width:100%%;border-radius:11px;margin-bottom:22px">' % (esc(k['gambar']), esc(k.get('gambar_alt') or k['tajuk'])) if k.get('gambar') else ''}
         {f'<p class="kredit-foto">{esc(k["gambar_kredit"])}</p>' if k.get('gambar_kredit') else ''}
