@@ -809,8 +809,9 @@ def kad_aktiviti(a):
     # Aktiviti tanpa gambar sebenar: jangan pinjam gambar peristiwa lain, paparkan blok
     # kategori yang bersih supaya kad kekal sekata dan tidak mengelirukan.
     if a.get("gambar"):
-        gambar_html = ('<img src="/%s" alt="%s" loading="lazy" decoding="async">'
-                       % (esc(a["gambar"]), esc(a.get("gambar_alt") or a["tajuk"])))
+        gambar_html = ('<img src="/%s" alt="%s" loading="lazy" decoding="async"%s>'
+                       % (esc(a["gambar"]), esc(a.get("gambar_alt") or a["tajuk"]),
+                          ' style="object-position:%s"' % esc(a["gambar_fokus"]) if a.get("gambar_fokus") else ""))
     else:
         gambar_html = '<span class="ikon-tiada">%s</span>' % icon("calendar-days")
     return f"""<article class="activity-card">
