@@ -62,7 +62,7 @@ def blok_video():
     fail = "/" + str(v["fail"]).lstrip("/")
     poster = "/" + str(v.get("poster", "")).lstrip("/")
     pautan = esc(v.get("pautan_butang", "/pendidikan/"))
-    return f"""<section class="section-pad seksyen-b blok-video" id="video">
+    return f"""<section class="section-pad seksyen-a blok-video" id="video">
   <div class="shell">
     <div class="section-title-row activities-head">
       <h2>{esc(v['tajuk'])}</h2>
@@ -1282,17 +1282,7 @@ def bina_utama():
   </div>
 </section>
 
-<section class="section-pad seksyen-b" id="kursus">
-  <div class="shell">
-    <div class="section-title-row activities-head">
-      <h2>Kursus akan datang</h2>
-      <a href="/pendidikan/">Lihat semua kursus {icon('arrow-right')}</a>
-    </div>
-    {kursus_html}
-  </div>
-</section>
-
-<section class="section-pad seksyen-a">
+<section class="section-pad seksyen-b">
   <div class="shell">
     <div class="section-title-row activities-head">
       <h2>Mengapa sertai MADOCS</h2>
@@ -1488,8 +1478,8 @@ def bina_pendidikan():
     isi = page_hero([("Utama", "/"), ("Pendidikan & Latihan", None)],
                     "Pendidikan & Latihan",
                     "Program latihan klinikal berstruktur untuk doktor yang terlibat dalam amalan berkhatan.",
-                    '<div class="hero-buttons"><a class="btn btn-primary" href="#akan-datang">Kursus akan datang</a>'
-                    '<a class="btn btn-outline" href="/keahlian/sertai/">Sertai MADOCS</a></div>') + f"""
+                    '<div class="hero-buttons"><a class="btn btn-primary" href="/keahlian/sertai/">Sertai MADOCS</a>'
+                    '<a class="btn btn-outline" href="/hubungi/">Hubungi urusetia</a></div>') + f"""
 <section class="content-wrap">
   <div class="shell">
     <div class="grid-4">{''.join('<div class="tile"><span class="ikon">%s</span><h3>%s</h3><p>%s</p></div>' % (icon(i), t, p) for i, t, c, p in kategori)}</div>
@@ -1497,15 +1487,6 @@ def bina_pendidikan():
 </section>
 
 {blok_borang_kursus()}
-
-<section class="content-wrap" id="akan-datang">
-  <div class="shell">
-    <div class="section-title-row activities-head"><h2>Kursus akan datang</h2></div>
-    {senarai(akan, kosong("calendar-days", "Tiada kursus akan datang buat masa ini",
-                          "Jadual latihan sedang disusun. Hubungi urusetia MADOCS atau semak semula tidak lama lagi.",
-                          '<div style="margin-top:20px"><a class="btn btn-primary" href="/hubungi/">Hubungi urusetia</a></div>'))}
-  </div>
-</section>
 
 <section class="content-wrap">
   <div class="shell">
@@ -2266,8 +2247,6 @@ def bina_berita():
 
     isi = page_hero([("Utama", "/"), ("Berita", None)], "Berita & Pengumuman",
                     "Berita terkini, pengumuman dan kemas kini profesional daripada MADOCS.") + f"""
-{('<section class="content-wrap"><div class="shell"><div class="section-title-row activities-head"><h2>Kursus akan datang</h2><a href="/pendidikan/">Semua kursus ' + icon("arrow-right") + '</a></div>' + kursus_html + '</div></section>') if kursus_html else ''}
-
 <section class="content-wrap">
   <div class="shell">
     <div class="section-title-row activities-head"><h2>Aktiviti terkini</h2><a href="/aktiviti/">Semua aktiviti {icon("arrow-right")}</a></div>

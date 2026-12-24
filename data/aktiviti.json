@@ -2,23 +2,6 @@
  "cara_edit": "Aktiviti/aktiviti lepas. Tarikh = YYYY-MM-DD. Kategori bebas (CCC, PCC, TTT, dll). Gambar: letak fail dalam folder assets/.",
  "aktiviti": [
   {
-   "slug": "2026-12-24-temubual-kool-fm",
-   "kategori": "Media",
-   "tajuk": "Temubual MADOCS di Kool FM: Sunat Tradisional dan Moden",
-   "tarikh": "2026-12-24",
-   "tempat": "Studio Kool FM, Balai Berita, Bangsar, Kuala Lumpur",
-   "gambar": "assets/berita-2026-12-24-koolfm-b.webp",
-   "gambar_alt": "Dr. Azfar Hakim bersama penyampai radio Kool FM, Haiza dan Muaz, selepas sesi rakaman Extra Kool Sihat",
-   "ringkas": "Dr Azfar Hakim, Bendahari Kehormat MADOCS, dijemput ke segmen Extra Kool Sihat dalam program Pagi On Point di Kool FM untuk membincangkan sunat tradisional dan moden, sempena musim cuti sekolah.",
-   "laporan": [
-    "Sesi temubual bersama penyampai Haiza dan Muaz itu membincangkan sejarah dan evolusi amalan berkhatan, perkembangan teknik dan peralatan termasuk clamp, ring dan stapler, serta pertimbangan dalam memilih kaedah yang sesuai dengan pesakit.",
-    "Perbincangan turut menyentuh peningkatan minat terhadap berkhatan dalam kalangan masyarakat bukan Islam atas faktor kesihatan, dan amalan berkhatan dalam kalangan lelaki dewasa.",
-    "Tumpuan utama ialah keselamatan pesakit, merangkumi kesesuaian pesakit, pemilihan kaedah, kompetensi pengamal perubatan, kesesuaian fasiliti dan penjagaan selepas berkhatan. Mesej utamanya, tiada satu kaedah yang terbaik untuk semua individu.",
-    "Rakaman penuh segmen ini boleh didengar dalam halaman berita MADOCS, bersama pautan Spotify."
-   ],
-   "peta": "https://www.google.com/maps/search/?api=1&query=Balai+Berita+Jalan+Riong+Bangsar+Kuala+Lumpur"
-  },
-  {
    "slug": "2026-12-13-ccc9-sunathon",
    "kategori": "CCC",
    "tajuk": "CCC 9 & Sunathon CSR, Masjid Al-Sultan Abdullah",
