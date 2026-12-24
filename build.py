@@ -784,7 +784,7 @@ def kad_kursus(k, keutamaan=False):
     {f'<div class="tags">{tag}</div>' if tag else ''}
     <div class="course-actions">
       <a class="small-btn filled" href="/pendidikan/{esc(k['slug'])}/" style="display:inline-flex;align-items:center;text-decoration:none">Lihat kursus</a>
-      {'<a class="small-btn" href="/daftar/%s/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;text-decoration:none">Daftar</a>' % esc(k['slug']) if k.get('daftar_url') else ''}
+      {'<a class="small-btn" href="/daftar/%s/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;text-decoration:none">Daftar</a>' % esc(k['slug']) if (k.get('daftar_url') and (k.get('status') or '').lower() in ('open', 'limited')) else ''}
     </div>
   </div>
 </article>"""
