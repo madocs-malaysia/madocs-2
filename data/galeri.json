@@ -2,6 +2,24 @@
  "cara_edit": "Galeri foto. Setiap album ada 'gambar' (senarai) dengan 'src' dan 'alt'. Gambar diletakkan dalam assets/galeri/<slug>/. Hanya gambar dewasa dalam konteks kursus/perhimpunan, JANGAN masukkan gambar pesakit dirawat atau kanak-kanak tanpa kebenaran bertulis.",
  "album": [
   {
+   "slug": "kool-fm-2026",
+   "tajuk": "Kool FM: Extra Kool Sihat — Sunat Tradisional & Moden",
+   "tarikh": "2026-12-24",
+   "tempat": "Studio Kool FM, Balai Berita, Bangsar",
+   "kategori": "Media",
+   "ringkas": "Perkongsian MADOCS di Kool FM: Dr. Azfar Hakim bersama penyampai Haiza dan Muaz dalam segmen Extra Kool Sihat, program Pagi On Point, membincangkan sunat tradisional dan moden.",
+   "gambar": [
+    {
+     "src": "assets/galeri/kool-fm-2026/01.webp",
+     "alt": "Dr. Azfar Hakim bersama penyampai radio Kool FM, Haiza dan Muaz, di studio Kool FM"
+    },
+    {
+     "src": "assets/galeri/kool-fm-2026/02.webp",
+     "alt": "Dr. Azfar Hakim, Haiza dan Muaz bergambar selepas sesi rakaman Extra Kool Sihat"
+    }
+   ]
+  },
+  {
    "slug": "ccc9-2026",
    "tajuk": "CCC 9 & Sunathon CSR, Masjid Al-Sultan Abdullah",
    "tarikh": "2026-12-13",
@@ -323,6 +341,363 @@
      "src": "assets/galeri/ccc9-2026/63.webp",
      "alt": "Peserta, jurulatih dan urusetia CCC 9 bergambar bersama sepanduk MADOCS di Masjid Al-Sultan Abdullah",
      "seksyen": "Gambar kumpulan"
+    }
+   ]
+  },
+  {
+   "slug": "pelancaran-2026",
+   "tajuk": "Majlis Pelancaran Garis Panduan Berkhatan 2026",
+   "tarikh": "2026-09-17",
+   "tempat": "Hospital Shah Alam, Selangor",
+   "kategori": "Program",
+   "gambar": [
+    {
+     "src": "assets/galeri/pelancaran-2026/01.webp",
+     "alt": "Kaunter pendaftaran MADOCS pada majlis pelancaran"
+    },
+    {
+     "src": "assets/galeri/pelancaran-2026/02.webp",
+     "alt": "Barisan urusetia dengan sepanduk MADOCS di majlis pelancaran"
+    },
+    {
+     "src": "assets/galeri/pelancaran-2026/03.webp",
+     "alt": "Peserta majlis pelancaran di dalam dewan Hospital Shah Alam"
+    },
+    {
+     "src": "assets/galeri/pelancaran-2026/05.webp",
+     "alt": "Sepanduk majlis pelancaran Garis Panduan Berkhatan 2026"
+    },
+    {
+     "src": "assets/galeri/pelancaran-2026/06.webp",
+     "alt": "Stand pelancaran Buku Garis Panduan Berkhatan (Lelaki) 2026 di majlis pelancaran rasmi Kementerian Kesihatan Malaysia"
+    }
+   ],
+   "aktiviti": [
+    "2026-09-17-pelancaran-garis-panduan"
+   ],
+   "ringkas": "Album majlis pelancaran Garis Panduan Berkhatan Kebangsaan pada 17 September 2026 di Hospital Shah Alam, bersempena sambutan Hari Keselamatan Pesakit Sedunia."
+  },
+  {
+   "slug": "mesyuarat-ajk-2026",
+   "tajuk": "Mesyuarat AJK, 16 September 2026",
+   "tarikh": "2026-09-16",
+   "tempat": "Restoran Qasar Balqis, Kuala Lumpur",
+   "kategori": "Mesyuarat",
+   "gambar": [
+    {
+     "src": "assets/galeri/mesyuarat-ajk-2026/01.webp",
+     "alt": "Ahli jawatankuasa dalam perbincangan mesyuarat"
+    },
+    {
+     "src": "assets/galeri/mesyuarat-ajk-2026/02.webp",
+     "alt": "Ahli jawatankuasa berkumpul semasa mesyuarat"
+    },
+    {
+     "src": "assets/galeri/mesyuarat-ajk-2026/03.webp",
+     "alt": "Ahli jawatankuasa dalam sesi mesyuarat"
+    },
+    {
+     "src": "assets/galeri/mesyuarat-ajk-2026/04.webp",
+     "alt": "Pengerusi mesyuarat meneliti kertas cadangan semasa mesyuarat AJK MADOCS"
+    },
+    {
+     "src": "assets/galeri/mesyuarat-ajk-2026/05.webp",
+     "alt": "Ahli jawatankuasa berbincang semasa mesyuarat di Restoran Qasar Balqis, Kuala Lumpur"
+    },
+    {
+     "src": "assets/galeri/mesyuarat-ajk-2026/06.webp",
+     "alt": "Dua ahli jawatankuasa meneliti dokumen mesyuarat"
+    },
+    {
+     "src": "assets/galeri/mesyuarat-ajk-2026/07.webp",
+     "alt": "Ahli jawatankuasa dalam perbincangan di meja mesyuarat"
+    },
+    {
+     "src": "assets/galeri/mesyuarat-ajk-2026/08.webp",
+     "alt": "Ahli jawatankuasa bergambar bersama sebelum mesyuarat bermula"
+    },
+    {
+     "src": "assets/galeri/mesyuarat-ajk-2026/09.webp",
+     "alt": "Gambar berkumpulan ahli jawatankuasa MADOCS selepas mesyuarat"
+    }
+   ],
+   "aktiviti": [
+    "2026-09-16-mesyuarat-ajk-bil2"
+   ],
+   "ringkas": "Mesyuarat ahli jawatankuasa MADOCS di Restoran Qasar Balqis, Kuala Lumpur. Perbincangan meliputi kertas kerja program, kursus dan persiapan mesyuarat agung tahunan."
+  },
+  {
+   "slug": "pcc2-4-semporna-2026",
+   "tajuk": "Kursus PCC2-4 Semporna",
+   "tarikh": "2026-06-18",
+   "tempat": "Semporna, Sabah",
+   "kategori": "Kursus",
+   "gambar": [
+    {
+     "src": "assets/galeri/pcc2-4-semporna-2026/01.webp",
+     "alt": "Dewan Arena Masyarakat Semporna, tempat kursus PCC2-4 dijalankan"
+    },
+    {
+     "src": "assets/galeri/pcc2-4-semporna-2026/02.webp",
+     "alt": "Sukarelawan dan petugas program di Dewan Arena Masyarakat Semporna"
+    },
+    {
+     "src": "assets/galeri/pcc2-4-semporna-2026/03.webp",
+     "alt": "Barisan petugas di kaunter program di Semporna"
+    },
+    {
+     "src": "assets/galeri/pcc2-4-semporna-2026/04.webp",
+     "alt": "Kakitangan pendaftaran menjalankan tugas di Semporna"
+    }
+   ],
+   "aktiviti": [
+    "2026-06-18-pcc2-4-semporna"
+   ]
+  },
+  {
+   "slug": "pcc2-3-putrajaya-2026",
+   "tajuk": "Kursus PCC2-3 Putrajaya",
+   "tarikh": "2026-05-30",
+   "tempat": "Masjid Putra, Putrajaya",
+   "kategori": "Kursus",
+   "gambar": [
+    {
+     "src": "assets/galeri/pcc2-3-putrajaya-2026/06.webp",
+     "alt": "Gambar berkumpulan peserta dan fasilitator Kursus PCC2-3 di Masjid Putra, Putrajaya"
+    },
+    {
+     "src": "assets/galeri/pcc2-3-putrajaya-2026/01.webp",
+     "alt": "Dewan kursus PCC2-3 disediakan sebelum sesi bermula"
+    },
+    {
+     "src": "assets/galeri/pcc2-3-putrajaya-2026/02.webp",
+     "alt": "Penceramah menyampaikan sesi kursus PCC2-3 di Putrajaya"
+    },
+    {
+     "src": "assets/galeri/pcc2-3-putrajaya-2026/03.webp",
+     "alt": "Peserta mengikuti sesi kursus di dalam dewan"
+    },
+    {
+     "src": "assets/galeri/pcc2-3-putrajaya-2026/04.webp",
+     "alt": "Ruang pameran dan maklumat kursus PCC2-3 di Putrajaya"
+    },
+    {
+     "src": "assets/galeri/pcc2-3-putrajaya-2026/05.webp",
+     "alt": "Auditorium kursus PCC2-3 di Putrajaya"
+    },
+    {
+     "src": "assets/galeri/pcc2-3-putrajaya-2026/07.webp",
+     "alt": "Peserta kursus PCC2-3 mendengar taklimat di dalam dewan Masjid Putra, Putrajaya, sebelum sesi latihan amali bermula"
+    }
+   ],
+   "aktiviti": [
+    "2026-05-30-pcc2-3-putrajaya"
+   ]
+  },
+  {
+   "slug": "program-madocs-2026",
+   "tajuk": "Program MADOCS 2026 (AGM Ke-4, CME & Jamuan Aidilfitri)",
+   "tarikh": "2026-04-26",
+   "tempat": "Howard Johnson by Wyndham, Kuala Lumpur",
+   "kategori": "AGM & CME",
+   "gambar": [
+    {
+     "src": "assets/berita-cme-raya-dewan.webp",
+     "alt": "Dewan Program MADOCS 2026 di Howard Johnson by Wyndham, Kuala Lumpur"
+    },
+    {
+     "src": "assets/galeri/agm-cme-raya-2026/01.webp",
+     "alt": "Barisan pengerusi Mesyuarat Agung Tahunan Ke-4 MADOCS 2026"
+    },
+    {
+     "src": "assets/galeri/agm-cme-raya-2026/02.webp",
+     "alt": "Pengerusi mempengerusikan Mesyuarat Agung Tahunan MADOCS 2026"
+    },
+    {
+     "src": "assets/galeri/agm-cme-raya-2026/03.webp",
+     "alt": "Ahli-ahli MADOCS dalam sesi Mesyuarat Agung Tahunan 2026"
+    },
+    {
+     "src": "assets/galeri/agm-cme-raya-2026/04.webp",
+     "alt": "Ahli-ahli MADOCS bergambar bersama selepas Mesyuarat Agung Tahunan 2026"
+    },
+    {
+     "src": "assets/galeri/agm-cme-raya-2026-program/01.webp",
+     "alt": "Ruang pendaftaran Program MADOCS 2026"
+    },
+    {
+     "src": "assets/galeri/agm-cme-raya-2026-program/02.webp",
+     "alt": "Ruang pameran dan kaunter Program MADOCS 2026"
+    },
+    {
+     "src": "assets/galeri/agm-cme-raya-2026-program/03.webp",
+     "alt": "Dewan Program MADOCS 2026 semasa sesi berlangsung"
+    },
+    {
+     "src": "assets/galeri/agm-cme-raya-2026-program/04.webp",
+     "alt": "Sesi pembentangan dalam Program MADOCS 2026"
+    },
+    {
+     "src": "assets/galeri/agm-cme-raya-2026-program/05.webp",
+     "alt": "Peserta mengikuti sesi Program MADOCS 2026"
+    },
+    {
+     "src": "assets/galeri/ccc8-2026/01.webp",
+     "alt": "Peserta kursus mengikuti sesi di dalam dewan"
+    },
+    {
+     "src": "assets/galeri/ccc8-2026/02.webp",
+     "alt": "Peserta kursus menyertai pembentangan dalam dewan"
+    },
+    {
+     "src": "assets/galeri/ccc8-2026/03.webp",
+     "alt": "Sesi pembentangan dalam kursus"
+    },
+    {
+     "src": "assets/galeri/ccc8-2026/04.webp",
+     "alt": "Peserta kursus mengikuti sesi dalam dewan"
+    }
+   ],
+   "aktiviti": [
+    "2026-04-26-program-madocs"
+   ]
+  },
+  {
+   "slug": "pcc1-2-kota-kinabalu-2026",
+   "tajuk": "Kursus PCC1-2 Kota Kinabalu",
+   "tarikh": "2026-01-26",
+   "tempat": "Kota Kinabalu, Sabah",
+   "kategori": "Kursus",
+   "gambar": [
+    {
+     "src": "assets/galeri/pcc1-2-kota-kinabalu-2026/01.webp",
+     "alt": "Penceramah menyampaikan pembentangan dalam kursus PCC1-2"
+    },
+    {
+     "src": "assets/galeri/pcc1-2-kota-kinabalu-2026/02.webp",
+     "alt": "Peserta kursus di dalam dewan"
+    },
+    {
+     "src": "assets/galeri/pcc1-2-kota-kinabalu-2026/03.webp",
+     "alt": "Petugas MADOCS di hadapan sepanduk Privileging Course for Circumcision (Dorsal Slit)"
+    },
+    {
+     "src": "assets/galeri/pcc1-2-kota-kinabalu-2026/04.webp",
+     "alt": "Pembentangan klinikal dipaparkan pada skrin utama kursus"
+    },
+    {
+     "src": "assets/galeri/pcc1-2-kota-kinabalu-2026/05.webp",
+     "alt": "Sesi penjelasan prosedur Dorsal Slit kepada peserta"
+    },
+    {
+     "src": "assets/galeri/pcc1-2-kota-kinabalu-2026/06.webp",
+     "alt": "Foto berkumpulan peserta kursus PCC1-2 Kota Kinabalu"
+    }
+   ],
+   "aktiviti": [
+    "2026-01-26-pcc1-2-kota-kinabalu"
+   ]
+  },
+  {
+   "slug": "program-2025",
+   "tajuk": "Program MADOCS 2025",
+   "tarikh": "2025-12-31",
+   "kategori": "Program",
+   "ringkas": "Album program MADOCS sepanjang 2025: kursus komprehensif berkhatan, kursus privileging, mesyuarat garis panduan bersama Kementerian Kesihatan, sunathon dan simposium kebangsaan. Gambar pesakit dan prosedur tidak diterbitkan.",
+   "gambar": [
+    {
+     "src": "assets/galeri/program-2025/2025-03.webp",
+     "alt": "Peserta beratur di kaunter program komuniti MADOCS"
+    },
+    {
+     "src": "assets/galeri/program-2025/2025-06.webp",
+     "alt": "Gambar berkumpulan peserta Program Sunathon 2025 di atas pentas"
+    },
+    {
+     "src": "assets/galeri/program-2025/2025-11.webp",
+     "alt": "Jurulatih berkhatan dalam sesi latihan amali"
+    },
+    {
+     "src": "assets/galeri/program-2025/2025-12.webp",
+     "alt": "Peserta mesyuarat di meja panjang"
+    },
+    {
+     "src": "assets/galeri/program-2025/2025-13.webp",
+     "alt": "Mesyuarat Technical Working Group bersama wakil Kementerian Kesihatan"
+    },
+    {
+     "src": "assets/galeri/program-2025/2025-14.webp",
+     "alt": "Kaunter pendaftaran peserta program MADOCS"
+    },
+    {
+     "src": "assets/galeri/program-2025/2025-15.webp",
+     "alt": "Penceramah menyampaikan kuliah di hadapan peserta"
+    },
+    {
+     "src": "assets/galeri/program-2025/2025-16.webp",
+     "alt": "Peserta melawat booth pameran semasa program"
+    },
+    {
+     "src": "assets/galeri/program-2025/2025-17.webp",
+     "alt": "Penceramah di hadapan latar Privileging Course for Circumcision (Dorsal Slit)"
+    },
+    {
+     "src": "assets/galeri/program-2025/2025-18.webp",
+     "alt": "Dua penceramah di pentas program MADOCS"
+    },
+    {
+     "src": "assets/galeri/program-2025/2025-19.webp",
+     "alt": "Gambar berkumpulan peserta program di dewan utama"
+    },
+    {
+     "src": "assets/galeri/program-2025/2025-20.webp",
+     "alt": "Ahli dan peserta berbual semasa jamuan program"
+    },
+    {
+     "src": "assets/galeri/program-2025/2025-21.webp",
+     "alt": "Ahli jawatankuasa MADOCS bergambar bersama"
+    },
+    {
+     "src": "assets/galeri/program-2025/2025-22.webp",
+     "alt": "Peserta simposium di dewan utama"
+    },
+    {
+     "src": "assets/galeri/program-2025/2025-23.webp",
+     "alt": "Pentas program kebangsaan dengan dua wakil penganjur"
+    },
+    {
+     "src": "assets/galeri/program-2025/2025-24.webp",
+     "alt": "Dua peserta menerima pengiktirafan di atas pentas"
+    },
+    {
+     "src": "assets/galeri/program-2025/2025-25.webp",
+     "alt": "Barisan penceramah di pentas program kebangsaan"
+    }
+   ],
+   "sembunyi_tarikh": true
+  },
+  {
+   "slug": "teknoklem-depok-2025",
+   "tajuk": "Bengkel Teknoklem & Teknosealer, Depok",
+   "tarikh": "2025-11-23",
+   "tempat": "Klinik Tekno Sunat Junior Depok",
+   "kategori": "Lawatan",
+   "ringkas": "Album lawatan kerja MADOCS ke Klinik Tekno Sunat Junior Depok pada 23 November 2025: bengkel Train-the-Trainer Teknoklem dan Teknosealer, demonstrasi peranti serta suasana klinik.",
+   "aktiviti": [
+    "2026-08-10-lawatan-klinik-indonesia"
+   ],
+   "gambar": [
+    {
+     "src": "assets/galeri/teknoklem-depok-2025/01.webp",
+     "alt": "Peserta bengkel Teknoklem dan Teknosealer di Klinik Tekno Sunat Junior Depok, dengan peranti Teknoklem dipamerkan di atas meja"
+    },
+    {
+     "src": "assets/galeri/teknoklem-depok-2025/02.webp",
+     "alt": "Dua petugas klinik memakai pakaian bedah biru berlogo TSJ Tekno Sunat Junior sebelum sesi latihan"
+    },
+    {
+     "src": "assets/galeri/teknoklem-depok-2025/03.webp",
+     "alt": "Ruang rawatan Klinik Tekno Sunat Junior Depok dengan papan tanda TSJ dan katil pemeriksaan"
     }
    ]
   },
@@ -697,277 +1072,6 @@
    ]
   },
   {
-   "slug": "demo-peranti-cme",
-   "tajuk": "Demo Peranti, Booth CME",
-   "tarikh": "",
-   "tempat": "",
-   "kategori": "CME",
-   "gambar": [
-    {
-     "src": "assets/galeri/demo-peranti-cme/01.webp",
-     "alt": "Demonstrasi peranti berkhatan di booth pameran semasa program CME MADOCS"
-    },
-    {
-     "src": "assets/galeri/demo-peranti-cme/02.webp",
-     "alt": "Peserta melihat demonstrasi peranti di booth pameran semasa program CME MADOCS"
-    }
-   ]
-  },
-  {
-   "slug": "program-madocs-2026",
-   "tajuk": "Program MADOCS 2026 (AGM Ke-4, CME & Jamuan Aidilfitri)",
-   "tarikh": "2026-04-26",
-   "tempat": "Howard Johnson by Wyndham, Kuala Lumpur",
-   "kategori": "AGM & CME",
-   "gambar": [
-    {
-     "src": "assets/berita-cme-raya-dewan.webp",
-     "alt": "Dewan Program MADOCS 2026 di Howard Johnson by Wyndham, Kuala Lumpur"
-    },
-    {
-     "src": "assets/galeri/agm-cme-raya-2026/01.webp",
-     "alt": "Barisan pengerusi Mesyuarat Agung Tahunan Ke-4 MADOCS 2026"
-    },
-    {
-     "src": "assets/galeri/agm-cme-raya-2026/02.webp",
-     "alt": "Pengerusi mempengerusikan Mesyuarat Agung Tahunan MADOCS 2026"
-    },
-    {
-     "src": "assets/galeri/agm-cme-raya-2026/03.webp",
-     "alt": "Ahli-ahli MADOCS dalam sesi Mesyuarat Agung Tahunan 2026"
-    },
-    {
-     "src": "assets/galeri/agm-cme-raya-2026/04.webp",
-     "alt": "Ahli-ahli MADOCS bergambar bersama selepas Mesyuarat Agung Tahunan 2026"
-    },
-    {
-     "src": "assets/galeri/agm-cme-raya-2026-program/01.webp",
-     "alt": "Ruang pendaftaran Program MADOCS 2026"
-    },
-    {
-     "src": "assets/galeri/agm-cme-raya-2026-program/02.webp",
-     "alt": "Ruang pameran dan kaunter Program MADOCS 2026"
-    },
-    {
-     "src": "assets/galeri/agm-cme-raya-2026-program/03.webp",
-     "alt": "Dewan Program MADOCS 2026 semasa sesi berlangsung"
-    },
-    {
-     "src": "assets/galeri/agm-cme-raya-2026-program/04.webp",
-     "alt": "Sesi pembentangan dalam Program MADOCS 2026"
-    },
-    {
-     "src": "assets/galeri/agm-cme-raya-2026-program/05.webp",
-     "alt": "Peserta mengikuti sesi Program MADOCS 2026"
-    },
-    {
-     "src": "assets/galeri/ccc8-2026/01.webp",
-     "alt": "Peserta kursus mengikuti sesi di dalam dewan"
-    },
-    {
-     "src": "assets/galeri/ccc8-2026/02.webp",
-     "alt": "Peserta kursus menyertai pembentangan dalam dewan"
-    },
-    {
-     "src": "assets/galeri/ccc8-2026/03.webp",
-     "alt": "Sesi pembentangan dalam kursus"
-    },
-    {
-     "src": "assets/galeri/ccc8-2026/04.webp",
-     "alt": "Peserta kursus mengikuti sesi dalam dewan"
-    }
-   ],
-   "aktiviti": [
-    "2026-04-26-program-madocs"
-   ]
-  },
-  {
-   "slug": "pcc2-4-semporna-2026",
-   "tajuk": "Kursus PCC2-4 Semporna",
-   "tarikh": "2026-06-18",
-   "tempat": "Semporna, Sabah",
-   "kategori": "Kursus",
-   "gambar": [
-    {
-     "src": "assets/galeri/pcc2-4-semporna-2026/01.webp",
-     "alt": "Dewan Arena Masyarakat Semporna, tempat kursus PCC2-4 dijalankan"
-    },
-    {
-     "src": "assets/galeri/pcc2-4-semporna-2026/02.webp",
-     "alt": "Sukarelawan dan petugas program di Dewan Arena Masyarakat Semporna"
-    },
-    {
-     "src": "assets/galeri/pcc2-4-semporna-2026/03.webp",
-     "alt": "Barisan petugas di kaunter program di Semporna"
-    },
-    {
-     "src": "assets/galeri/pcc2-4-semporna-2026/04.webp",
-     "alt": "Kakitangan pendaftaran menjalankan tugas di Semporna"
-    }
-   ],
-   "aktiviti": [
-    "2026-06-18-pcc2-4-semporna"
-   ]
-  },
-  {
-   "slug": "pcc1-2-kota-kinabalu-2026",
-   "tajuk": "Kursus PCC1-2 Kota Kinabalu",
-   "tarikh": "2026-01-26",
-   "tempat": "Kota Kinabalu, Sabah",
-   "kategori": "Kursus",
-   "gambar": [
-    {
-     "src": "assets/galeri/pcc1-2-kota-kinabalu-2026/01.webp",
-     "alt": "Penceramah menyampaikan pembentangan dalam kursus PCC1-2"
-    },
-    {
-     "src": "assets/galeri/pcc1-2-kota-kinabalu-2026/02.webp",
-     "alt": "Peserta kursus di dalam dewan"
-    },
-    {
-     "src": "assets/galeri/pcc1-2-kota-kinabalu-2026/03.webp",
-     "alt": "Petugas MADOCS di hadapan sepanduk Privileging Course for Circumcision (Dorsal Slit)"
-    },
-    {
-     "src": "assets/galeri/pcc1-2-kota-kinabalu-2026/04.webp",
-     "alt": "Pembentangan klinikal dipaparkan pada skrin utama kursus"
-    },
-    {
-     "src": "assets/galeri/pcc1-2-kota-kinabalu-2026/05.webp",
-     "alt": "Sesi penjelasan prosedur Dorsal Slit kepada peserta"
-    },
-    {
-     "src": "assets/galeri/pcc1-2-kota-kinabalu-2026/06.webp",
-     "alt": "Foto berkumpulan peserta kursus PCC1-2 Kota Kinabalu"
-    }
-   ],
-   "aktiviti": [
-    "2026-01-26-pcc1-2-kota-kinabalu"
-   ]
-  },
-  {
-   "slug": "pcc2-3-putrajaya-2026",
-   "tajuk": "Kursus PCC2-3 Putrajaya",
-   "tarikh": "2026-05-30",
-   "tempat": "Masjid Putra, Putrajaya",
-   "kategori": "Kursus",
-   "gambar": [
-    {
-     "src": "assets/galeri/pcc2-3-putrajaya-2026/06.webp",
-     "alt": "Gambar berkumpulan peserta dan fasilitator Kursus PCC2-3 di Masjid Putra, Putrajaya"
-    },
-    {
-     "src": "assets/galeri/pcc2-3-putrajaya-2026/01.webp",
-     "alt": "Dewan kursus PCC2-3 disediakan sebelum sesi bermula"
-    },
-    {
-     "src": "assets/galeri/pcc2-3-putrajaya-2026/02.webp",
-     "alt": "Penceramah menyampaikan sesi kursus PCC2-3 di Putrajaya"
-    },
-    {
-     "src": "assets/galeri/pcc2-3-putrajaya-2026/03.webp",
-     "alt": "Peserta mengikuti sesi kursus di dalam dewan"
-    },
-    {
-     "src": "assets/galeri/pcc2-3-putrajaya-2026/04.webp",
-     "alt": "Ruang pameran dan maklumat kursus PCC2-3 di Putrajaya"
-    },
-    {
-     "src": "assets/galeri/pcc2-3-putrajaya-2026/05.webp",
-     "alt": "Auditorium kursus PCC2-3 di Putrajaya"
-    },
-    {
-     "src": "assets/galeri/pcc2-3-putrajaya-2026/07.webp",
-     "alt": "Peserta kursus PCC2-3 mendengar taklimat di dalam dewan Masjid Putra, Putrajaya, sebelum sesi latihan amali bermula"
-    }
-   ],
-   "aktiviti": [
-    "2026-05-30-pcc2-3-putrajaya"
-   ]
-  },
-  {
-   "slug": "pelancaran-2026",
-   "tajuk": "Majlis Pelancaran Garis Panduan Berkhatan 2026",
-   "tarikh": "2026-09-17",
-   "tempat": "Hospital Shah Alam, Selangor",
-   "kategori": "Program",
-   "gambar": [
-    {
-     "src": "assets/galeri/pelancaran-2026/01.webp",
-     "alt": "Kaunter pendaftaran MADOCS pada majlis pelancaran"
-    },
-    {
-     "src": "assets/galeri/pelancaran-2026/02.webp",
-     "alt": "Barisan urusetia dengan sepanduk MADOCS di majlis pelancaran"
-    },
-    {
-     "src": "assets/galeri/pelancaran-2026/03.webp",
-     "alt": "Peserta majlis pelancaran di dalam dewan Hospital Shah Alam"
-    },
-    {
-     "src": "assets/galeri/pelancaran-2026/05.webp",
-     "alt": "Sepanduk majlis pelancaran Garis Panduan Berkhatan 2026"
-    },
-    {
-     "src": "assets/galeri/pelancaran-2026/06.webp",
-     "alt": "Stand pelancaran Buku Garis Panduan Berkhatan (Lelaki) 2026 di majlis pelancaran rasmi Kementerian Kesihatan Malaysia"
-    }
-   ],
-   "aktiviti": [
-    "2026-09-17-pelancaran-garis-panduan"
-   ],
-   "ringkas": "Album majlis pelancaran Garis Panduan Berkhatan Kebangsaan pada 17 September 2026 di Hospital Shah Alam, bersempena sambutan Hari Keselamatan Pesakit Sedunia."
-  },
-  {
-   "slug": "mesyuarat-ajk-2026",
-   "tajuk": "Mesyuarat AJK, 16 September 2026",
-   "tarikh": "2026-09-16",
-   "tempat": "Restoran Qasar Balqis, Kuala Lumpur",
-   "kategori": "Mesyuarat",
-   "gambar": [
-    {
-     "src": "assets/galeri/mesyuarat-ajk-2026/01.webp",
-     "alt": "Ahli jawatankuasa dalam perbincangan mesyuarat"
-    },
-    {
-     "src": "assets/galeri/mesyuarat-ajk-2026/02.webp",
-     "alt": "Ahli jawatankuasa berkumpul semasa mesyuarat"
-    },
-    {
-     "src": "assets/galeri/mesyuarat-ajk-2026/03.webp",
-     "alt": "Ahli jawatankuasa dalam sesi mesyuarat"
-    },
-    {
-     "src": "assets/galeri/mesyuarat-ajk-2026/04.webp",
-     "alt": "Pengerusi mesyuarat meneliti kertas cadangan semasa mesyuarat AJK MADOCS"
-    },
-    {
-     "src": "assets/galeri/mesyuarat-ajk-2026/05.webp",
-     "alt": "Ahli jawatankuasa berbincang semasa mesyuarat di Restoran Qasar Balqis, Kuala Lumpur"
-    },
-    {
-     "src": "assets/galeri/mesyuarat-ajk-2026/06.webp",
-     "alt": "Dua ahli jawatankuasa meneliti dokumen mesyuarat"
-    },
-    {
-     "src": "assets/galeri/mesyuarat-ajk-2026/07.webp",
-     "alt": "Ahli jawatankuasa dalam perbincangan di meja mesyuarat"
-    },
-    {
-     "src": "assets/galeri/mesyuarat-ajk-2026/08.webp",
-     "alt": "Ahli jawatankuasa bergambar bersama sebelum mesyuarat bermula"
-    },
-    {
-     "src": "assets/galeri/mesyuarat-ajk-2026/09.webp",
-     "alt": "Gambar berkumpulan ahli jawatankuasa MADOCS selepas mesyuarat"
-    }
-   ],
-   "aktiviti": [
-    "2026-09-16-mesyuarat-ajk-bil2"
-   ],
-   "ringkas": "Mesyuarat ahli jawatankuasa MADOCS di Restoran Qasar Balqis, Kuala Lumpur. Perbincangan meliputi kertas kerja program, kursus dan persiapan mesyuarat agung tahunan."
-  },
-  {
    "slug": "ccc6-cheras-2025",
    "tajuk": "CCC6 & TTT Teknoklem, Hotel Maluri, Cheras",
    "ringkas": "Dua hari di Hotel Maluri, Cheras: Train The Trainer (TTT) Teknoklem pada 31 Mei 2025, dan Comprehensive Circumcision Course 6 (CCC6) pada 1 Jun 2025, ceramah anatomi dan anestesia, kaedah Guillotine, Teknoklem dan ZSR Stapler, demonstrasi langsung serta latihan amali di tiga stesen.",
@@ -1142,116 +1246,6 @@
    ]
   },
   {
-   "slug": "program-2023",
-   "tajuk": "Program MADOCS 2023",
-   "tarikh": "2023-12-31",
-   "kategori": "Program",
-   "ringkas": "Album tahun pertama MADOCS: kursus komprehensif berkhatan, persidangan antarabangsa, mesyuarat agung pertama dan program bersama Kementerian Kesihatan. Gambar pesakit dan prosedur tidak diterbitkan.",
-   "gambar": [
-    {
-     "src": "assets/galeri/program-2023/ccc1-01.webp",
-     "alt": "Penceramah menyampaikan kuliah semasa Comprehensive Circumcision Course 1"
-    },
-    {
-     "src": "assets/galeri/program-2023/ccc1-02.webp",
-     "alt": "Penceramah di pentas CCC 1 dengan latar sepanduk MADOCS dan PERDIM"
-    },
-    {
-     "src": "assets/galeri/program-2023/ccc1-03.webp",
-     "alt": "Peserta kursus mengikuti sesi kuliah CCC 1"
-    },
-    {
-     "src": "assets/galeri/program-2023/ccc1-04.webp",
-     "alt": "Pembentangan slaid semasa sesi kuliah CCC 1"
-    },
-    {
-     "src": "assets/galeri/program-2023/ccc1-05.webp",
-     "alt": "Penyampaian cek tajaan kepada penganjur semasa CCC 1"
-    },
-    {
-     "src": "assets/galeri/program-2023/ccc1-07.webp",
-     "alt": "Peserta memenuhi ruang pameran semasa program CCC 1"
-    },
-    {
-     "src": "assets/galeri/program-2023/micc-01.webp",
-     "alt": "Booth pameran semasa Malaysian International Circumcision Conference 2023"
-    },
-    {
-     "src": "assets/galeri/program-2023/micc-02.webp",
-     "alt": "Dua peserta berbincang di ruang pameran MICC 2023"
-    },
-    {
-     "src": "assets/galeri/program-2023/micc-04.webp",
-     "alt": "Wakil MADOCS menyampaikan ceramah semasa MICC 2023"
-    },
-    {
-     "src": "assets/galeri/program-2023/micc-05.webp",
-     "alt": "Gambar berkumpulan peserta MICC 2023 di The Everly Hotel Putrajaya"
-    },
-    {
-     "src": "assets/galeri/program-2023/agm1-01.webp",
-     "alt": "Ahli mesyuarat di Mesyuarat Agung Tahunan Pertama MADOCS"
-    },
-    {
-     "src": "assets/galeri/program-2023/agm1-02.webp",
-     "alt": "Perbincangan di meja mesyuarat semasa AGM pertama MADOCS"
-    },
-    {
-     "src": "assets/galeri/program-2023/agm1-03.webp",
-     "alt": "Ahli jawatankuasa dalam sesi mesyuarat AGM pertama"
-    },
-    {
-     "src": "assets/galeri/program-2023/agm1-04.webp",
-     "alt": "Gambar berkumpulan ahli selepas Mesyuarat Agung Tahunan Pertama"
-    },
-    {
-     "src": "assets/galeri/program-2023/agm1-05.webp",
-     "alt": "Penyampaian cenderamata sempena mesyuarat agung MADOCS"
-    },
-    {
-     "src": "assets/galeri/program-2023/ccc2-01.webp",
-     "alt": "Peserta kursus memenuhi dewan semasa Comprehensive Circumcision Course 2"
-    },
-    {
-     "src": "assets/galeri/program-2023/ccc2-02.webp",
-     "alt": "Peserta mengikuti kuliah CCC 2 dengan tekun"
-    },
-    {
-     "src": "assets/galeri/program-2023/ccc2-03.webp",
-     "alt": "Penceramah menyampaikan kuliah di CCC 2"
-    },
-    {
-     "src": "assets/galeri/program-2023/ccc2-04.webp",
-     "alt": "Wakil MADOCS berucap di hadapan peserta CCC 2"
-    },
-    {
-     "src": "assets/galeri/program-2023/ccc2-05.webp",
-     "alt": "Penyampaian plak penghargaan semasa CCC 2"
-    },
-    {
-     "src": "assets/galeri/program-2023/perak-01.webp",
-     "alt": "Bangunan Hotel Taiping Perdana, lokasi Perak Circumcision Update 2023"
-    },
-    {
-     "src": "assets/galeri/program-2023/umum-01.webp",
-     "alt": "Ahli jawatankuasa MADOCS dalam perbincangan meja bulat"
-    },
-    {
-     "src": "assets/galeri/program-2023/umum-03.webp",
-     "alt": "Gambar berkumpulan ahli MADOCS pada program 2023"
-    },
-    {
-     "src": "assets/galeri/program-2023/umum-04.webp",
-     "alt": "Ahli dan peserta berbual semasa jamuan program MADOCS 2023"
-    },
-    {
-     "src": "assets/galeri/program-2023/umum-05.webp",
-     "alt": "Penyediaan sijil keahlian MADOCS"
-    }
-   ],
-   "sembunyi_tarikh": true
-  },
-  {
    "slug": "program-2024",
    "tajuk": "Program MADOCS 2024",
    "tarikh": "2024-12-31",
@@ -1374,107 +1368,131 @@
    "sembunyi_tarikh": true
   },
   {
-   "slug": "teknoklem-depok-2025",
-   "tajuk": "Bengkel Teknoklem & Teknosealer, Depok",
-   "tarikh": "2025-11-23",
-   "tempat": "Klinik Tekno Sunat Junior Depok",
-   "kategori": "Lawatan",
-   "ringkas": "Album lawatan kerja MADOCS ke Klinik Tekno Sunat Junior Depok pada 23 November 2025: bengkel Train-the-Trainer Teknoklem dan Teknosealer, demonstrasi peranti serta suasana klinik.",
-   "aktiviti": [
-    "2026-08-10-lawatan-klinik-indonesia"
-   ],
-   "gambar": [
-    {
-     "src": "assets/galeri/teknoklem-depok-2025/01.webp",
-     "alt": "Peserta bengkel Teknoklem dan Teknosealer di Klinik Tekno Sunat Junior Depok, dengan peranti Teknoklem dipamerkan di atas meja"
-    },
-    {
-     "src": "assets/galeri/teknoklem-depok-2025/02.webp",
-     "alt": "Dua petugas klinik memakai pakaian bedah biru berlogo TSJ Tekno Sunat Junior sebelum sesi latihan"
-    },
-    {
-     "src": "assets/galeri/teknoklem-depok-2025/03.webp",
-     "alt": "Ruang rawatan Klinik Tekno Sunat Junior Depok dengan papan tanda TSJ dan katil pemeriksaan"
-    }
-   ]
-  },
-  {
-   "slug": "program-2025",
-   "tajuk": "Program MADOCS 2025",
-   "tarikh": "2025-12-31",
+   "slug": "program-2023",
+   "tajuk": "Program MADOCS 2023",
+   "tarikh": "2023-12-31",
    "kategori": "Program",
-   "ringkas": "Album program MADOCS sepanjang 2025: kursus komprehensif berkhatan, kursus privileging, mesyuarat garis panduan bersama Kementerian Kesihatan, sunathon dan simposium kebangsaan. Gambar pesakit dan prosedur tidak diterbitkan.",
+   "ringkas": "Album tahun pertama MADOCS: kursus komprehensif berkhatan, persidangan antarabangsa, mesyuarat agung pertama dan program bersama Kementerian Kesihatan. Gambar pesakit dan prosedur tidak diterbitkan.",
    "gambar": [
     {
-     "src": "assets/galeri/program-2025/2025-03.webp",
-     "alt": "Peserta beratur di kaunter program komuniti MADOCS"
+     "src": "assets/galeri/program-2023/ccc1-01.webp",
+     "alt": "Penceramah menyampaikan kuliah semasa Comprehensive Circumcision Course 1"
     },
     {
-     "src": "assets/galeri/program-2025/2025-06.webp",
-     "alt": "Gambar berkumpulan peserta Program Sunathon 2025 di atas pentas"
+     "src": "assets/galeri/program-2023/ccc1-02.webp",
+     "alt": "Penceramah di pentas CCC 1 dengan latar sepanduk MADOCS dan PERDIM"
     },
     {
-     "src": "assets/galeri/program-2025/2025-11.webp",
-     "alt": "Jurulatih berkhatan dalam sesi latihan amali"
+     "src": "assets/galeri/program-2023/ccc1-03.webp",
+     "alt": "Peserta kursus mengikuti sesi kuliah CCC 1"
     },
     {
-     "src": "assets/galeri/program-2025/2025-12.webp",
-     "alt": "Peserta mesyuarat di meja panjang"
+     "src": "assets/galeri/program-2023/ccc1-04.webp",
+     "alt": "Pembentangan slaid semasa sesi kuliah CCC 1"
     },
     {
-     "src": "assets/galeri/program-2025/2025-13.webp",
-     "alt": "Mesyuarat Technical Working Group bersama wakil Kementerian Kesihatan"
+     "src": "assets/galeri/program-2023/ccc1-05.webp",
+     "alt": "Penyampaian cek tajaan kepada penganjur semasa CCC 1"
     },
     {
-     "src": "assets/galeri/program-2025/2025-14.webp",
-     "alt": "Kaunter pendaftaran peserta program MADOCS"
+     "src": "assets/galeri/program-2023/ccc1-07.webp",
+     "alt": "Peserta memenuhi ruang pameran semasa program CCC 1"
     },
     {
-     "src": "assets/galeri/program-2025/2025-15.webp",
-     "alt": "Penceramah menyampaikan kuliah di hadapan peserta"
+     "src": "assets/galeri/program-2023/micc-01.webp",
+     "alt": "Booth pameran semasa Malaysian International Circumcision Conference 2023"
     },
     {
-     "src": "assets/galeri/program-2025/2025-16.webp",
-     "alt": "Peserta melawat booth pameran semasa program"
+     "src": "assets/galeri/program-2023/micc-02.webp",
+     "alt": "Dua peserta berbincang di ruang pameran MICC 2023"
     },
     {
-     "src": "assets/galeri/program-2025/2025-17.webp",
-     "alt": "Penceramah di hadapan latar Privileging Course for Circumcision (Dorsal Slit)"
+     "src": "assets/galeri/program-2023/micc-04.webp",
+     "alt": "Wakil MADOCS menyampaikan ceramah semasa MICC 2023"
     },
     {
-     "src": "assets/galeri/program-2025/2025-18.webp",
-     "alt": "Dua penceramah di pentas program MADOCS"
+     "src": "assets/galeri/program-2023/micc-05.webp",
+     "alt": "Gambar berkumpulan peserta MICC 2023 di The Everly Hotel Putrajaya"
     },
     {
-     "src": "assets/galeri/program-2025/2025-19.webp",
-     "alt": "Gambar berkumpulan peserta program di dewan utama"
+     "src": "assets/galeri/program-2023/agm1-01.webp",
+     "alt": "Ahli mesyuarat di Mesyuarat Agung Tahunan Pertama MADOCS"
     },
     {
-     "src": "assets/galeri/program-2025/2025-20.webp",
-     "alt": "Ahli dan peserta berbual semasa jamuan program"
+     "src": "assets/galeri/program-2023/agm1-02.webp",
+     "alt": "Perbincangan di meja mesyuarat semasa AGM pertama MADOCS"
     },
     {
-     "src": "assets/galeri/program-2025/2025-21.webp",
-     "alt": "Ahli jawatankuasa MADOCS bergambar bersama"
+     "src": "assets/galeri/program-2023/agm1-03.webp",
+     "alt": "Ahli jawatankuasa dalam sesi mesyuarat AGM pertama"
     },
     {
-     "src": "assets/galeri/program-2025/2025-22.webp",
-     "alt": "Peserta simposium di dewan utama"
+     "src": "assets/galeri/program-2023/agm1-04.webp",
+     "alt": "Gambar berkumpulan ahli selepas Mesyuarat Agung Tahunan Pertama"
     },
     {
-     "src": "assets/galeri/program-2025/2025-23.webp",
-     "alt": "Pentas program kebangsaan dengan dua wakil penganjur"
+     "src": "assets/galeri/program-2023/agm1-05.webp",
+     "alt": "Penyampaian cenderamata sempena mesyuarat agung MADOCS"
     },
     {
-     "src": "assets/galeri/program-2025/2025-24.webp",
-     "alt": "Dua peserta menerima pengiktirafan di atas pentas"
+     "src": "assets/galeri/program-2023/ccc2-01.webp",
+     "alt": "Peserta kursus memenuhi dewan semasa Comprehensive Circumcision Course 2"
     },
     {
-     "src": "assets/galeri/program-2025/2025-25.webp",
-     "alt": "Barisan penceramah di pentas program kebangsaan"
+     "src": "assets/galeri/program-2023/ccc2-02.webp",
+     "alt": "Peserta mengikuti kuliah CCC 2 dengan tekun"
+    },
+    {
+     "src": "assets/galeri/program-2023/ccc2-03.webp",
+     "alt": "Penceramah menyampaikan kuliah di CCC 2"
+    },
+    {
+     "src": "assets/galeri/program-2023/ccc2-04.webp",
+     "alt": "Wakil MADOCS berucap di hadapan peserta CCC 2"
+    },
+    {
+     "src": "assets/galeri/program-2023/ccc2-05.webp",
+     "alt": "Penyampaian plak penghargaan semasa CCC 2"
+    },
+    {
+     "src": "assets/galeri/program-2023/perak-01.webp",
+     "alt": "Bangunan Hotel Taiping Perdana, lokasi Perak Circumcision Update 2023"
+    },
+    {
+     "src": "assets/galeri/program-2023/umum-01.webp",
+     "alt": "Ahli jawatankuasa MADOCS dalam perbincangan meja bulat"
+    },
+    {
+     "src": "assets/galeri/program-2023/umum-03.webp",
+     "alt": "Gambar berkumpulan ahli MADOCS pada program 2023"
+    },
+    {
+     "src": "assets/galeri/program-2023/umum-04.webp",
+     "alt": "Ahli dan peserta berbual semasa jamuan program MADOCS 2023"
+    },
+    {
+     "src": "assets/galeri/program-2023/umum-05.webp",
+     "alt": "Penyediaan sijil keahlian MADOCS"
     }
    ],
    "sembunyi_tarikh": true
+  },
+  {
+   "slug": "demo-peranti-cme",
+   "tajuk": "Demo Peranti, Booth CME",
+   "tarikh": "",
+   "tempat": "",
+   "kategori": "CME",
+   "gambar": [
+    {
+     "src": "assets/galeri/demo-peranti-cme/01.webp",
+     "alt": "Demonstrasi peranti berkhatan di booth pameran semasa program CME MADOCS"
+    },
+    {
+     "src": "assets/galeri/demo-peranti-cme/02.webp",
+     "alt": "Peserta melihat demonstrasi peranti di booth pameran semasa program CME MADOCS"
+    }
+   ]
   }
  ],
  "hero_tahun": {
