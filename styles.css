@@ -2042,4 +2042,12 @@ a.chip-peta:hover{background:#fdf3f5;border-color:#dfbcc4;text-decoration:none}
   .galeri-kira{font-size:12.5px}
 }
 
+/* --- Blok Liputan Media (rakaman audio + pautan) --- */
+.liputan-media{margin:34px 0 4px;padding:22px 20px;background:var(--rim);border:1px solid var(--garis);border-radius:13px}
+.liputan-media h3{margin:0 0 6px;font-size:17px;color:var(--maroon)}
+.liputan-media .nota{font-size:13.5px;color:var(--kelabu);margin:0 0 14px;line-height:1.55}
+.liputan-media audio{width:100%;margin:0 0 12px;display:block}
+.liputan-media .muat-turun{font-size:13.5px}
+.liputan-media ul.pautan{margin:10px 0 0;padding-left:18px;font-size:14.5px;line-height:1.9}
+
 .ikon-ganti{display:inline-block;width:1em;height:1em}

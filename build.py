@@ -2258,6 +2258,24 @@ def bina_berita_detail(b):
                    % (esc(b["gambar2"]), esc(b.get("gambar2_alt") or b.get("gambar_alt") or b["tajuk"])))
         if b.get("kapsyen2"):
             gambar += '<p class="kredit-foto" style="margin:0 0 22px">%s</p>' % esc(b["kapsyen2"])
+
+    liputan = ""
+    if b.get("audio") or b.get("pautan_media"):
+        serpih = ['<div class="liputan-media"><h3>Liputan Media</h3>']
+        if b.get("audio_nota"):
+            serpih.append('<p class="nota">%s</p>' % esc(b["audio_nota"]))
+        if b.get("audio"):
+            serpih.append('<audio controls preload="metadata" src="/%s"></audio>' % esc(b["audio"]))
+            serpih.append('<p class="muat-turun"><a href="/%s" download>Muat turun rakaman (MP3)</a></p>'
+                          % esc(b["audio"]))
+        if b.get("pautan_media"):
+            serpih.append('<ul class="pautan">')
+            for pa in b["pautan_media"]:
+                serpih.append('<li><a href="%s" target="_blank" rel="noopener">%s</a></li>'
+                              % (esc(pa["url"]), esc(pa["label"])))
+            serpih.append("</ul>")
+        serpih.append("</div>")
+        liputan = "".join(serpih)
     kandungan = "".join("<p>%s</p>" % esc(p) for p in b.get("kandungan", []))
     if not b.get("kandungan"):
         kurang("Kandungan penuh belum diisi untuk berita '%s' (PRD §23)." % b["tajuk"])
@@ -2274,6 +2292,7 @@ def bina_berita_detail(b):
     <div class="card">
       {gambar}
       <div class="prose">{kandungan}</div>
+      {liputan}
       {blok_sumber_berita(b)}
     </div>
     <aside class="side">
