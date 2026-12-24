@@ -2,6 +2,14 @@
   "cara_edit": "Sumber klinikal dan rujukan. 'akses' mesti 'awam' atau 'ahli'. Jangan terbit pautan yang belum disemak oleh penyemak klinikal (PRD §21). 'fail' boleh jadi laluan dalam laman (assets/…) atau pautan luar (https://…).",
   "sumber": [
     {
+      "tajuk": "Manual for male circumcision under local anaesthesia and HIV prevention services for adolescent boys and men (WHO, 2018)",
+      "tarikh": "2026-12-24",
+      "kategori": "Garis panduan",
+      "ringkas": "Manual klinik WHO (April 2018), 403 halaman, versi Inggeris asal, dimuat turun daripada WHO dan diterbitkan semula tanpa diubah. Sepuluh bab: konsultasi dan persetujuan, penilaian praprosedur, anestesia tempatan, teknik pembedahan termasuk kaedah peranti, penjagaan selepas prosedur dan pemantauan. Di hujung dokumen disertakan “Adverse Event Action Guide” (edisi ke-2, 2017): definisi dan pengelasan kejadian buruk, garis panduan rawatan pendarahan, jangkitan, tetanus, kerosakan luka dan sakit, serta tanggungjawab pelaporan. Lesen CC BY-NC-SA 3.0 IGO — MADOCS menerbitkan semula untuk pendidikan bukan komersial dan tidak diendors oleh WHO. Sitasi: Manual for male circumcision under local anaesthesia and HIV prevention services for adolescent boys and men. Geneva: WHO; 2018.",
+      "fail": "assets/dokumen/who-manual-male-circumcision-2018.pdf",
+      "akses": "awam"
+    },
+    {
       "tajuk": "Mindmap: HOCl wound irrigation under protein load (English)",
       "tarikh": "2026-12-21",
       "kategori": "Rujukan klinikal",
