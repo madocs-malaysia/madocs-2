@@ -122,6 +122,12 @@ def _padan(kamus: dict[str, str], teks: str) -> str | None:
     """
     if teks in kamus:
         return kamus[teks]
+    # HTML menulis & sebagai &amp; dalam teks dan atribut; kamus menyimpan '&' biasa.
+    # Cuba semula keseluruhan carian (termasuk padanan awalan) dengan '&' biasa,
+    # kemudian pulangkan semula dalam bentuk selamat HTML.
+    if "&amp;" in teks:
+        hasil = _padan(kamus, teks.replace("&amp;", "&"))
+        return hasil.replace("&", "&amp;") if hasil else None
     bersih = teks.rstrip("…").strip()
     if len(bersih) < 20:
         return None
