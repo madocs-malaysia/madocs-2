@@ -749,3 +749,51 @@
   sel.addEventListener("change", tapis);
   tapis();
 })();
+
+/* --- Karusel gambar berita: anak panah, kiraan, leret pada telefon --- */
+(function () {
+  var semua = document.querySelectorAll("[data-karusel]");
+  if (!semua.length) return;
+
+  Array.prototype.forEach.call(semua, function (kad) {
+    var jalan = kad.querySelector(".karusel-jalan");
+    var slaid = kad.querySelectorAll(".karusel-slaid");
+    var kira = kad.querySelector(".karusel-kira");
+    var n = slaid.length;
+    if (!jalan || n < 2) { return; }
+    var i = 0;
+
+    function pergi(baru) {
+      i = (baru + n) % n;
+      jalan.style.transform = "translateX(" + (-i * 100) + "%)";
+      jalan.style.height = slaid[i].offsetHeight ? slaid[i].offsetHeight + "px" : "";
+      if (kira) { kira.textContent = (i + 1) + " / " + n; }
+      Array.prototype.forEach.call(slaid, function (s, j) {
+        s.setAttribute("aria-hidden", j === i ? "false" : "true");
+      });
+    }
+
+    Array.prototype.forEach.call(kad.querySelectorAll(".karusel-anak"), function (btn) {
+      btn.addEventListener("click", function () {
+        pergi(i + parseInt(btn.getAttribute("data-arah"), 10));
+      });
+    });
+
+    var x0 = null;
+    kad.addEventListener("touchstart", function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+    kad.addEventListener("touchend", function (e) {
+      if (x0 === null) { return; }
+      var dx = e.changedTouches[0].clientX - x0;
+      if (Math.abs(dx) > 40) { pergi(i + (dx < 0 ? 1 : -1)); }
+      x0 = null;
+    }, { passive: true });
+
+    kad.setAttribute("tabindex", "0");
+    kad.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowLeft") { pergi(i - 1); }
+      if (e.key === "ArrowRight") { pergi(i + 1); }
+    });
+
+    pergi(0);
+  });
+})();

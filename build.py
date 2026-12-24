@@ -2249,19 +2249,44 @@ def bina_berita():
 
 def bina_berita_detail(b):
     d = parse_date(b.get("tarikh"))
-    gambar = ('<img src="/%s" alt="%s" style="width:100%%;border-radius:11px;margin-bottom:22px">'
-              % (esc(b["gambar"]), esc(b.get("gambar_alt") or b["tajuk"]))) if b.get("gambar") else ""
-    if gambar and b.get("kapsyen"):
-        gambar += '<p class="kredit-foto" style="margin:-16px 0 22px">%s</p>' % esc(b["kapsyen"])
-    if b.get("gambar2"):
-        gambar += ('<img src="/%s" alt="%s" style="width:100%%;border-radius:11px;margin:6px 0 10px">'
-                   % (esc(b["gambar2"]), esc(b.get("gambar2_alt") or b.get("gambar_alt") or b["tajuk"])))
-        if b.get("kapsyen2"):
-            gambar += '<p class="kredit-foto" style="margin:0 0 22px">%s</p>' % esc(b["kapsyen2"])
+    # --- karusel gambar: gambar utama dahulu, anak panah kiri/kanan bila lebih satu
+    slaid = []
+    for i in (1, 2, 3, 4):
+        kunci = "gambar" if i == 1 else "gambar%d" % i
+        if not b.get(kunci):
+            continue
+        alt = (b.get("gambar_alt" if i == 1 else "gambar%d_alt" % i)
+               or b.get("gambar_alt") or b["tajuk"])
+        kapsyen = b.get("kapsyen" if i == 1 else "kapsyen%d" % i) or ""
+        slaid.append((b[kunci], alt, kapsyen))
+
+    gambar = ""
+    if len(slaid) == 1:
+        g, alt, kapsyen = slaid[0]
+        gambar = ('<img src="/%s" alt="%s" style="width:100%%;border-radius:11px;margin-bottom:22px">'
+                  % (esc(g), esc(alt)))
+        if kapsyen:
+            gambar += '<p class="kredit-foto" style="margin:-16px 0 22px">%s</p>' % esc(kapsyen)
+    elif slaid:
+        serpih = ['<div class="karusel" data-karusel>', '<div class="karusel-jalan">']
+        for i, (g, alt, kapsyen) in enumerate(slaid):
+            serpih.append('<figure class="karusel-slaid%s"><img src="/%s" alt="%s" loading="%s" '
+                          'decoding="async">%s</figure>'
+                          % (" aktif" if i == 0 else "", esc(g), esc(alt),
+                             "eager" if i == 0 else "lazy",
+                             ('<figcaption class="kredit-foto">%s</figcaption>' % esc(kapsyen)) if kapsyen else ""))
+        serpih.append("</div>")
+        serpih.append('<button class="karusel-anak karusel-kiri" type="button" data-arah="-1" '
+                      'aria-label="Gambar sebelumnya">&#8249;</button>')
+        serpih.append('<button class="karusel-anak karusel-kanan" type="button" data-arah="1" '
+                      'aria-label="Gambar seterusnya">&#8250;</button>')
+        serpih.append('<div class="karusel-kira" aria-live="polite">1 / %d</div>' % len(slaid))
+        serpih.append("</div>")
+        gambar = "".join(serpih)
 
     liputan = ""
     if b.get("spotify") or b.get("audio") or b.get("pautan_media"):
-        serpih = ['<div class="liputan-media"><h3>Liputan Media</h3>']
+        serpih = ['<div class="liputan-media">']
         if b.get("audio_nota"):
             serpih.append('<p class="nota">%s</p>' % esc(b["audio_nota"]))
         if b.get("spotify"):
@@ -2302,8 +2327,8 @@ def bina_berita_detail(b):
   <div class="shell split">
     <div class="card">
       {gambar}
-      <div class="prose">{kandungan}</div>
       {liputan}
+      <div class="prose">{kandungan}</div>
       {blok_sumber_berita(b)}
     </div>
     <aside class="side">
