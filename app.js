@@ -759,6 +759,7 @@
     var jalan = kad.querySelector(".karusel-jalan");
     var slaid = kad.querySelectorAll(".karusel-slaid");
     var kira = kad.querySelector(".karusel-kira");
+    var kapsyen = kad.parentNode.querySelector(".karusel-kapsyen");
     var n = slaid.length;
     if (!jalan || n < 2) { return; }
     var i = 0;
@@ -766,7 +767,11 @@
     function pergi(baru) {
       i = (baru + n) % n;
       jalan.style.transform = "translateX(" + (-i * 100) + "%)";
-      jalan.style.height = slaid[i].offsetHeight ? slaid[i].offsetHeight + "px" : "";
+      if (kapsyen) {
+        var teks = slaid[i].querySelector("img").getAttribute("data-kapsyen") || "";
+        kapsyen.textContent = teks;
+        kapsyen.hidden = !teks;
+      }
       if (kira) { kira.textContent = (i + 1) + " / " + n; }
       Array.prototype.forEach.call(slaid, function (s, j) {
         s.setAttribute("aria-hidden", j === i ? "false" : "true");

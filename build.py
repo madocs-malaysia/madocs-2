@@ -2308,10 +2308,10 @@ def bina_berita_detail(b):
         serpih = ['<div class="karusel" data-karusel>', '<div class="karusel-jalan">']
         for i, (g, alt, kapsyen) in enumerate(slaid):
             serpih.append('<figure class="karusel-slaid%s"><img src="/%s" alt="%s" loading="%s" '
-                          'decoding="async">%s</figure>'
+                          'decoding="async"%s></figure>'
                           % (" aktif" if i == 0 else "", esc(g), esc(alt),
                              "eager" if i == 0 else "lazy",
-                             ('<figcaption class="kredit-foto">%s</figcaption>' % esc(kapsyen)) if kapsyen else ""))
+                             (' data-kapsyen="%s"' % esc(kapsyen)) if kapsyen else ""))
         serpih.append("</div>")
         serpih.append('<button class="karusel-anak karusel-kiri" type="button" data-arah="-1" '
                       'aria-label="Gambar sebelumnya">&#8249;</button>')
@@ -2319,6 +2319,9 @@ def bina_berita_detail(b):
                       'aria-label="Gambar seterusnya">&#8250;</button>')
         serpih.append('<div class="karusel-kira" aria-live="polite">1 / %d</div>' % len(slaid))
         serpih.append("</div>")
+        kapsyen_awal = next((k for _, _, k in slaid if k), "")
+        if kapsyen_awal:
+            serpih.append('<p class="kredit-foto karusel-kapsyen">%s</p>' % esc(kapsyen_awal))
         gambar = "".join(serpih)
 
     liputan = ""
