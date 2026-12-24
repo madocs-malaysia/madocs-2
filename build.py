@@ -2277,6 +2277,13 @@ def bina_berita():
             "/berita/", isi)
 
 
+def _teks_kaya(s: str) -> str:
+    """Escape HTML, kemudian tukar **tebal** dan *italik* kepada tag sebenar."""
+    s = esc(s)
+    s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
+    return re.sub(r"\*(.+?)\*", r"<em>\1</em>", s)
+
+
 def bina_berita_detail(b):
     d = parse_date(b.get("tarikh"))
     # --- karusel gambar: gambar utama dahulu, anak panah kiri/kanan bila lebih satu
@@ -2357,12 +2364,12 @@ def bina_berita_detail(b):
             if not _dalam_senarai:
                 _serpih.append('<ul class="senarai-berita">')
                 _dalam_senarai = True
-            _serpih.append("<li>%s</li>" % esc(_t[2:]))
+            _serpih.append("<li>%s</li>" % _teks_kaya(_t[2:]))
         else:
             if _dalam_senarai:
                 _serpih.append("</ul>")
                 _dalam_senarai = False
-            _serpih.append("<p>%s</p>" % esc(_t))
+            _serpih.append("<p>%s</p>" % _teks_kaya(_t))
     if _dalam_senarai:
         _serpih.append("</ul>")
     kandungan = "".join(_serpih)
