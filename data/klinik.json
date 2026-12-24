@@ -636,12 +636,14 @@
    "negeri": "Negeri Sembilan",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "alamat": "59, JLN TUANKU MUNAWIR",
-   "poskod": "70000",
-   "bandar": "SEREMBAN",
+   "alamat": "NO 3-G DAN 5-G, JALAN COCO DRIVE 2, TAMAN BANDAR SENAWANG, 70450 SENAWANG, NEGERI SEMBILAN",
+   "poskod": "70450",
+   "bandar": "SENAWANG",
    "status_alamat": "yakin",
    "nama_unik": false,
-   "sebab_alamat": ""
+   "sebab_alamat": "",
+   "alamat_ahli": true,
+   "dikemas": "2026-12-24"
   },
   {
    "klinik": "Klinik Usraa, Taman Bandar Senawang, Seremban",
