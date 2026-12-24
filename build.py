@@ -2319,7 +2319,15 @@ def bina_berita_detail(b):
         serpih = ['<div class="liputan-media">']
         if b.get("audio_nota"):
             serpih.append('<p class="nota">%s</p>' % esc(b["audio_nota"]))
-        if b.get("spotify"):
+        if b.get("spotify") and b.get("spotify_benam", True):
+            serpih.append(
+                '<iframe src="https://open.spotify.com/embed/episode/%s?utm_source=generator" '
+                'width="100%%" height="152" loading="lazy" allowfullscreen '
+                'title="Pemain Spotify: %s" '
+                'allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">'
+                '</iframe>'
+                % (esc(b["spotify"]), esc(b.get("spotify_tajuk") or b["tajuk"])))
+        if b.get("spotify") and not b.get("spotify_benam", True):
             serpih.append(
                 '<a class="spotify-kad" href="https://open.spotify.com/episode/%s" target="_blank" rel="noopener">'
                 '<img src="/%s" alt="" width="64" height="64" loading="lazy">'
