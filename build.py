@@ -2251,6 +2251,13 @@ def bina_berita_detail(b):
     d = parse_date(b.get("tarikh"))
     gambar = ('<img src="/%s" alt="%s" style="width:100%%;border-radius:11px;margin-bottom:22px">'
               % (esc(b["gambar"]), esc(b.get("gambar_alt") or b["tajuk"]))) if b.get("gambar") else ""
+    if gambar and b.get("kapsyen"):
+        gambar += '<p class="kredit-foto" style="margin:-16px 0 22px">%s</p>' % esc(b["kapsyen"])
+    if b.get("gambar2"):
+        gambar += ('<img src="/%s" alt="%s" style="width:100%%;border-radius:11px;margin:6px 0 10px">'
+                   % (esc(b["gambar2"]), esc(b.get("gambar2_alt") or b.get("gambar_alt") or b["tajuk"])))
+        if b.get("kapsyen2"):
+            gambar += '<p class="kredit-foto" style="margin:0 0 22px">%s</p>' % esc(b["kapsyen2"])
     kandungan = "".join("<p>%s</p>" % esc(p) for p in b.get("kandungan", []))
     if not b.get("kandungan"):
         kurang("Kandungan penuh belum diisi untuk berita '%s' (PRD §23)." % b["tajuk"])
