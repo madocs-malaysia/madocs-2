@@ -847,15 +847,17 @@ def ringkas_meta(teks, had=158):
     return potong.rstrip(" ,.;:") + "…"
 
 
-def item_kandungan(tajuk, url, ringkas, tarikh=None, kategori="", gambar=None, alt="", meta_ikon="calendar-days", kredit=None, tarikh_papar=None, label="Baca lanjut", tempat=None, peta=None, meta_sebaris=False, tamat=None):
+def item_kandungan(tajuk, url, ringkas, tarikh=None, kategori="", gambar=None, alt="", meta_ikon="calendar-days", kredit=None, tarikh_papar=None, label="Baca lanjut", tempat=None, peta=None, meta_sebaris=False, tamat=None, fokus=None):
     """Kad senarai untuk berita / aktiviti / sumber."""
     _gs, _gset = srcset_imej(gambar) if gambar else ("", "")
     _dim = ""
     if gambar:
         _w, _h = saiz_imej(_gs or gambar)
         _dim = ' width="%d" height="%d"' % (_w, _h)
-    foto = ('<div class="item-photo"><img src="/%s"%s%s alt="%s" loading="lazy" decoding="async">%s%s</div>'
-            % (esc(_gs), _gset, _dim, esc(alt or tajuk), chip_ilustrasi(alt),
+    foto = ('<div class="item-photo"><img src="/%s"%s%s alt="%s" loading="lazy" decoding="async"%s>%s%s</div>'
+            % (esc(_gs), _gset, _dim, esc(alt or tajuk),
+               ' style="object-position:%s"' % esc(fokus) if fokus else "",
+               chip_ilustrasi(alt),
                '<span class="chip-kredit">%s</span>' % esc(kredit) if kredit else "")) if gambar else ""
     kelas = "" if gambar else " no-photo"
     badge = '<span class="badge">%s</span>' % esc(kategori) if kategori else ""
@@ -1197,7 +1199,7 @@ def bina_utama():
             item_kandungan(b["tajuk"], "/berita/%s/" % b["slug"], b.get("ringkas", ""),
                            tarikh=b.get("tarikh"), kategori=b.get("kategori", ""), alt=b.get("gambar_alt", ""),
                            gambar=b.get("gambar"), tempat=b.get("tempat"), peta=b.get("peta"),
-                           meta_sebaris=True)
+                           meta_sebaris=True, fokus=b.get("gambar_fokus"))
             for b in berita[:3])
         berita_html = '<div class="listing">%s</div>' % berita_html
     else:
@@ -2233,7 +2235,7 @@ def bina_berita():
             item_kandungan(b["tajuk"], "/berita/%s/" % b["slug"], b.get("ringkas", ""),
                            tarikh=b.get("tarikh"), kategori=b.get("kategori", ""), alt=b.get("gambar_alt", ""),
                            gambar=b.get("gambar"), tempat=b.get("tempat"), peta=b.get("peta"),
-                           meta_sebaris=True)
+                           meta_sebaris=True, fokus=b.get("gambar_fokus"))
             for b in berita)
     else:
         kurang("Tiada berita diterbitkan (data/berita.json) — PRD §49.")
