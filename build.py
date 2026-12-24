@@ -2951,8 +2951,14 @@ def bina_klinik():
                 baris_alamat = esc(_bahagian[0]) if _bahagian else ""
         else:
             baris_alamat = esc("Alamat belum disahkan — sila hubungi urusetia MADOCS.")
-        peta = "https://www.google.com/maps/search/?api=1&query=" + \
-               urllib.parse.quote_plus(("%s %s %s" % (k.get("klinik", ""), k.get("kawasan", ""), k.get("negeri", ""))).strip())
+        # Carian peta: guna alamat penuh bila alamat sudah disahkan, kerana nama klinik
+        # sahaja sering membawa ke cawangan lain (cth klinik dengan nama sama di beberapa tempat).
+        if _yakin and alamat_penuh:
+            _carian_peta = "%s, %s" % (k.get("klinik", ""), alamat_penuh)
+        else:
+            _carian_peta = "%s %s %s" % (k.get("klinik", ""), k.get("bandar") or k.get("kawasan", ""),
+                                         k.get("negeri", ""))
+        peta = "https://www.google.com/maps/search/?api=1&query=" + urllib.parse.quote_plus(_carian_peta.strip(" ,."))
         _boleh_peta = bool(_yakin and alamat_penuh) or bool(k.get("lat") and k.get("lng"))
         if _assoc:
             _tindakan = ""
