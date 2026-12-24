@@ -912,6 +912,32 @@ def cta_komuniti(tajuk="Sertai komuniti profesional MADOCS",
 </section>"""
 
 
+def blok_borang_kursus():
+    """Kad kajian keperluan kursus (data/borang-kursus.json).
+
+    Dokumen sengaja boleh dimatikan (\"aktif\": false) supaya kad hilang di seluruh
+    laman selepas jawapan cukup, tanpa memadam teks atau mengubah build.py.
+    """
+    f = DATA / "borang-kursus.json"
+    if not f.exists():
+        return ""
+    d = load("borang-kursus.json")
+    if not d.get("aktif") or not d.get("url"):
+        return ""
+    nota = ('<p class="nota-kad-borang">%s</p>' % esc(d["nota"])) if d.get("nota") else ""
+    return f"""<section class="community-cta kad-borang-kursus">
+  <div class="shell cta-grid">
+    <span class="cta-icon">{icon('list-checks')}</span>
+    <div>
+      <h2>{esc(d.get('tajuk', ''))}</h2>
+      <p>{esc(d.get('mesej', ''))}</p>
+      {nota}
+    </div>
+    <a class="cta-btn" href="{esc(d['url'])}" target="_blank" rel="noopener">{esc(d.get('label', 'Isi borang'))} {icon('arrow-right')}</a>
+  </div>
+</section>"""
+
+
 def bina_sahkan():
     """Halaman pengesahan sijil C&P, rekod awam TANPA data peribadi.
 
@@ -1273,6 +1299,8 @@ def bina_utama():
   </div>
 </section>
 
+{blok_borang_kursus()}
+
 {cta_komuniti()}
 
 """
@@ -1464,6 +1492,8 @@ def bina_pendidikan():
     <div class="grid-4">{''.join('<div class="tile"><span class="ikon">%s</span><h3>%s</h3><p>%s</p></div>' % (icon(i), t, p) for i, t, c, p in kategori)}</div>
   </div>
 </section>
+
+{blok_borang_kursus()}
 
 <section class="content-wrap" id="akan-datang">
   <div class="shell">

@@ -414,6 +414,12 @@ p{color:var(--g-teks)}
 .cta-icon{width:60px;height:60px;border-color:#ffffff59}
 .cta-grid>button{min-height:48px;color:var(--g-ink);background:#fff;font-weight:600}
 
+/* --- kad kajian keperluan kursus (data/borang-kursus.json) --- */
+.kad-borang-kursus{background:linear-gradient(100deg,#0b1b3a,#1d3a63)}
+.kad-borang-kursus .cta-grid{min-height:150px}
+.kad-borang-kursus .nota-kad-borang{margin:9px 0 0;font-size:13px;color:#cfe0f5}
+@media (max-width:640px){.kad-borang-kursus .nota-kad-borang{font-size:12.5px}}
+
 /* --- borang & kad bersisi --- */
 .card{padding:26px 28px}
 .facts dt{font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--g-muted);font-weight:700}

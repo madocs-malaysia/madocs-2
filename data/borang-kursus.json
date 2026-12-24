@@ -1,0 +1,9 @@
+{
+ "cara_edit": "Kad kutipan maklumat (kajian keperluan kursus) di halaman utama dan halaman Pendidikan. Set \"aktif\": false untuk menyembunyikan kad di seluruh laman tanpa memadam teks. Tukar \"url\" jika borang bertukar.",
+ "aktif": true,
+ "tajuk": "Kajian keperluan kursus",
+ "mesej": "Kami sedang mengumpul maklum balas untuk melihat kursus apa yang doktor minat hadiri, supaya MADOCS dapat cuba memenuhi kehendak ahli yang berminat untuk hadir kursus. Borang pendek, dalam 2 minit.",
+ "label": "Isi borang",
+ "url": "https://docs.google.com/forms/d/e/1FAIpQLSfSOUF7B1olFFXFBhIL3IG72yp4tHAqz6M3IdLzj6wVO6ZIxg/viewform",
+ "nota": "Terbuka kepada semua doktor, ahli MADOCS atau bukan."
+}
