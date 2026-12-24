@@ -166,14 +166,14 @@
    "negeri": "Johor",
    "kawasan": "Johor.",
    "jenis": "Klinik swasta",
+   "status_alamat": "tiada",
+   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
+   "nama_unik": false,
    "alamat": "71, JALAN ALIFF 6, BUSINESS BOULEVARD, TAMAN DAMANSARA ALIFF, 81200 JOHOR BAHRU, JOHOR.",
    "poskod": "81200",
    "bandar": "JOHOR BAHRU",
    "alamat_ahli": true,
-   "dikemas": "2026-12-10",
-   "sebab_alamat": "Nama sama di beberapa cawangan — cawangan tidak dapat dipastikan",
-   "status_alamat": "tiada",
-   "nama_unik": false
+   "dikemas": "2026-12-10"
   },
   {
    "klinik": "Poliklinik Bio-Sucinas, Johor Bahru",
@@ -628,24 +628,6 @@
    "bandar": ""
   },
   {
-   "klinik": "Klinik Usraa Taman Bandar Senawang, Seremban",
-   "doktor": "Dr. Mohamad Aizuddin Ahmad",
-   "doktor_semua": [
-    "Dr. Mohamad Aizuddin Ahmad"
-   ],
-   "negeri": "Negeri Sembilan",
-   "kawasan": "",
-   "jenis": "Klinik swasta",
-   "alamat": "NO 3-G DAN 5-G, JALAN COCO DRIVE 2, TAMAN BANDAR SENAWANG, 70450 SENAWANG, NEGERI SEMBILAN",
-   "poskod": "70450",
-   "bandar": "SENAWANG",
-   "status_alamat": "yakin",
-   "nama_unik": false,
-   "sebab_alamat": "",
-   "alamat_ahli": true,
-   "dikemas": "2026-12-24"
-  },
-  {
    "klinik": "Klinik Usraa, Taman Bandar Senawang, Seremban",
    "doktor": "Dr. Azizul Hakim bin Mahdi",
    "doktor_semua": [
@@ -661,6 +643,24 @@
    "dikemas": "2026-12-08",
    "status_alamat": "yakin",
    "nama_unik": false
+  },
+  {
+   "klinik": "Poliklinik DR Aizuddin NO 3-G dan 5-g",
+   "doktor": "Dr. Mohamad Aizuddin Ahmad",
+   "doktor_semua": [
+    "Dr. Mohamad Aizuddin Ahmad"
+   ],
+   "negeri": "Negeri Sembilan",
+   "kawasan": "JALAN COCO DRIVE 2 TAMAN BANDAR SENAWANG",
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "sebab_alamat": "",
+   "nama_unik": true,
+   "alamat": "NO 3-G DAN 5-G, JALAN COCO DRIVE 2, TAMAN BANDAR SENAWANG, 70450 SENAWANG, NEGERI SEMBILAN",
+   "poskod": "70450",
+   "bandar": "SENAWANG",
+   "alamat_ahli": true,
+   "dikemas": "2026-12-24"
   },
   {
    "klinik": "Hospital Tengku Ampuan Afzan (Htaa)",
@@ -1511,5 +1511,5 @@
    "nama_unik": true
   }
  ],
- "alamat_diisi": 79
+ "alamat_diisi": 78
 }
