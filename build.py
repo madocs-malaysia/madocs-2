@@ -2329,8 +2329,6 @@ def bina_berita_detail(b):
     liputan = ""
     if b.get("spotify") or b.get("audio") or b.get("pautan_media"):
         serpih = ['<div class="liputan-media">']
-        if b.get("audio_nota"):
-            serpih.append('<p class="nota">%s</p>' % esc(b["audio_nota"]))
         if b.get("spotify") and b.get("spotify_benam", True):
             serpih.append(
                 '<iframe src="https://open.spotify.com/embed/episode/%s?utm_source=generator" '
@@ -2349,6 +2347,8 @@ def bina_berita_detail(b):
                 % (esc(b["spotify"]),
                    esc(b.get("spotify_gambar") or "assets/koolfm-spotify.jpg"),
                    esc(b.get("spotify_tajuk") or b["tajuk"])))
+        if b.get("audio_nota"):
+            serpih.append('<p class="nota">%s</p>' % esc(b["audio_nota"]))
         if b.get("audio"):
             serpih.append('<p class="muat-turun">Ada masalah memainkan rakaman? '
                           '<a href="/%s" download>Muat turun fail MP3</a> (%s).</p>'
