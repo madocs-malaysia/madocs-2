@@ -2341,7 +2341,23 @@ def bina_berita_detail(b):
             serpih.append("</ul>")
         serpih.append("</div>")
         liputan = "".join(serpih)
-    kandungan = "".join("<p>%s</p>" % esc(p) for p in b.get("kandungan", []))
+    _serpih = []
+    _dalam_senarai = False
+    for _p in b.get("kandungan", []):
+        _t = _p.strip()
+        if _t.startswith("• "):            # baris berbutir → <ul><li> sebenar
+            if not _dalam_senarai:
+                _serpih.append('<ul class="senarai-berita">')
+                _dalam_senarai = True
+            _serpih.append("<li>%s</li>" % esc(_t[2:]))
+        else:
+            if _dalam_senarai:
+                _serpih.append("</ul>")
+                _dalam_senarai = False
+            _serpih.append("<p>%s</p>" % esc(_t))
+    if _dalam_senarai:
+        _serpih.append("</ul>")
+    kandungan = "".join(_serpih)
     if not b.get("kandungan"):
         kurang("Kandungan penuh belum diisi untuk berita '%s' (PRD §23)." % b["tajuk"])
         kandungan = '<p class="nota-isi">Kandungan penuh artikel ini belum disediakan.</p>'

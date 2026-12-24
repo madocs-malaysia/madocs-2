@@ -2086,4 +2086,10 @@ a.chip-peta:hover{background:#fdf3f5;border-color:#dfbcc4;text-decoration:none}
 @media(max-width:520px){.karusel-anak{width:34px;height:34px;font-size:18px;top:calc(50% - 34px)}
   .karusel-slaid figcaption{font-size:12px;padding:8px 10px 10px}}
 
+/* --- Senarai berbutir dalam artikel berita --- */
+.prose ul.senarai-berita{list-style:disc outside;margin:0 0 18px;padding-left:24px}
+.prose ul.senarai-berita li{margin:0 0 9px;line-height:1.68;padding-left:2px}
+.prose ul.senarai-berita li:last-child{margin-bottom:0}
+.prose ul.senarai-berita li::marker{color:var(--maroon)}
+
 .ikon-ganti{display:inline-block;width:1em;height:1em}
