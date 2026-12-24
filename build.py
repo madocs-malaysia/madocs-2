@@ -2260,14 +2260,20 @@ def bina_berita_detail(b):
             gambar += '<p class="kredit-foto" style="margin:0 0 22px">%s</p>' % esc(b["kapsyen2"])
 
     liputan = ""
-    if b.get("audio") or b.get("pautan_media"):
+    if b.get("spotify") or b.get("audio") or b.get("pautan_media"):
         serpih = ['<div class="liputan-media"><h3>Liputan Media</h3>']
         if b.get("audio_nota"):
             serpih.append('<p class="nota">%s</p>' % esc(b["audio_nota"]))
+        if b.get("spotify"):
+            serpih.append('<iframe class="spotify" src="https://open.spotify.com/embed/episode/%s'
+                          '?utm_source=generator&theme=0" width="100%%" height="152" frameborder="0" '
+                          'allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" '
+                          'loading="lazy" title="%s"></iframe>'
+                          % (esc(b["spotify"]), esc(b.get("spotify_tajuk") or b["tajuk"])))
         if b.get("audio"):
-            serpih.append('<audio controls preload="metadata" src="/%s"></audio>' % esc(b["audio"]))
-            serpih.append('<p class="muat-turun"><a href="/%s" download>Muat turun rakaman (MP3)</a></p>'
-                          % esc(b["audio"]))
+            serpih.append('<p class="muat-turun">Ada masalah memainkan rakaman? '
+                          '<a href="/%s" download>Muat turun fail MP3</a> (%s).</p>'
+                          % (esc(b["audio"]), esc(b.get("audio_saiz") or "MP3")))
         if b.get("pautan_media"):
             serpih.append('<ul class="pautan">')
             for pa in b["pautan_media"]:

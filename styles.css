@@ -2047,7 +2047,9 @@ a.chip-peta:hover{background:#fdf3f5;border-color:#dfbcc4;text-decoration:none}
 .liputan-media h3{margin:0 0 6px;font-size:17px;color:var(--maroon)}
 .liputan-media .nota{font-size:13.5px;color:var(--kelabu);margin:0 0 14px;line-height:1.55}
 .liputan-media audio{width:100%;margin:0 0 12px;display:block}
-.liputan-media .muat-turun{font-size:13.5px}
+.liputan-media iframe{border:0;border-radius:10px;display:block;width:100%;margin:0 0 12px}
+.liputan-media .muat-turun{font-size:13.5px;color:var(--kelabu);margin:0}
+.liputan-media .muat-turun a{white-space:nowrap;font-weight:600}
 .liputan-media ul.pautan{margin:10px 0 0;padding-left:18px;font-size:14.5px;line-height:1.9}
 
 .ikon-ganti{display:inline-block;width:1em;height:1em}
