@@ -1992,7 +1992,8 @@ a.chip-peta:hover{background:#fdf3f5;border-color:#dfbcc4;text-decoration:none}
 .desktop-nav a.nav-cta:hover,
 .desktop-nav a.nav-cta.active:hover{background:#5c0818;border-color:#5c0818;color:#fff}
 .mobile-nav a.mudah-cta{border:1.5px solid #8a0b22;border-radius:6px;margin:10px 0 4px;
-  padding:13px 14px;text-align:center;color:#5c0818;font-weight:800}
+  padding:13px 14px;text-align:center;color:#5c0818;font-weight:800;
+  display:flex;align-items:center;justify-content:center}
 
 @media (max-width:900px){
   .klinik-layout{grid-template-columns:1fr;gap:18px}
