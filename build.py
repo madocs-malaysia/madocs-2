@@ -729,9 +729,9 @@ def crumbs(items):
     return '<nav class="crumbs" aria-label="Jejak navigasi">%s</nav>' % "".join(bahagian)
 
 
-def page_hero(jejak, tajuk, huraian="", butang="", kicker=""):
+def page_hero(jejak, tajuk, huraian="", butang="", kicker="", kelas=""):
     k = '<p class="hero-kicker">%s</p>' % esc(kicker) if kicker else ""
-    return f"""<section class="page-hero">
+    return f"""<section class="page-hero{(' ' + kelas) if kelas else ''}">
   <div class="shell">
     {crumbs(jejak)}
     {k}
@@ -3019,7 +3019,8 @@ def bina_klinik():
     blok_tidak_aktif = ""
 
     isi = page_hero([("Utama", "/"), ("Klinik Ahli", None)], "Klinik Ahli MADOCS",
-                    "Direktori klinik yang diuruskan oleh doktor yang menjadi ahli aktif MADOCS. Cari mengikut nama klinik, nama doktor atau negeri.") + f"""
+                    "Direktori klinik yang diuruskan oleh doktor yang menjadi ahli aktif MADOCS. Cari mengikut nama klinik, nama doktor atau negeri.",
+                    kelas="page-hero-tengah") + f"""
 <section class="content-wrap">
   <div class="shell klinik-layout">
     <aside class="klinik-tapis" aria-label="Tapis klinik">
