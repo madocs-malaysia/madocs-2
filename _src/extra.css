@@ -1848,6 +1848,7 @@ a.chip-peta:hover{background:#fdf3f5;border-color:#dfbcc4;text-decoration:none}
 
 /* ==== Bahagian video promosi di laman utama (GAYA A) ==== */
 .blok-video .section-title-row{margin-bottom:20px}
+.blok-video--lebar .video-bingkai,.blok-video--lebar .video-bawah{max-width:920px}
 .video-bingkai{max-width:640px;margin-inline:auto;border:1px solid var(--g-line,#e7eaf0);
   border-radius:14px;overflow:hidden;background:#0b1b3a;line-height:0}
 .video-bingkai video{display:block;width:100%;height:auto;background:#0b1b3a}

@@ -54,15 +54,14 @@ def blok_fakta():
             '  <div class="shell fakta-grid">%s</div>\n</section>' % sel)
 
 
-def blok_video():
-    """Bahagian video promosi di laman utama. Kandungan: data/video.json."""
-    v = load("video.json") if (DATA / "video.json").exists() else {}
+def _bingkai_video(v, id_bahagian, kelas):
+    """Bingkai video kongsi untuk laman utama (preload=none, poster wajib)."""
     if not v or not v.get("fail"):
         return ""
     fail = "/" + str(v["fail"]).lstrip("/")
     poster = "/" + str(v.get("poster", "")).lstrip("/")
     pautan = esc(v.get("pautan_butang", "/pendidikan/"))
-    return f"""<section class="section-pad seksyen-a blok-video" id="video">
+    return f"""<section class="section-pad {kelas} blok-video" id="{id_bahagian}">
   <div class="shell">
     <div class="section-title-row activities-head">
       <h2>{esc(v['tajuk'])}</h2>
@@ -80,6 +79,20 @@ def blok_video():
     </div>
   </div>
 </section>"""
+
+
+def blok_video():
+    """Video promosi MADOCS di laman utama. Kandungan: data/video.json."""
+    if not (DATA / "video.json").exists():
+        return ""
+    return _bingkai_video(load("video.json"), "video", "seksyen-a")
+
+
+def blok_video_sunathon():
+    """Video Sunathon di atas bahagian Mengenai MADOCS. Kandungan: data/video-sunathon.json."""
+    if not (DATA / "video-sunathon.json").exists():
+        return ""
+    return _bingkai_video(load("video-sunathon.json"), "video-sunathon", "seksyen-b blok-video--lebar")
 
 
 def _blok_kredensial(isi: str) -> str:
@@ -1233,6 +1246,8 @@ def bina_utama():
 {_blok_kredensial(kred_html)}
 
 {blok_video()}
+
+{blok_video_sunathon()}
 
 <section class="section-pad seksyen-b" id="tentang">
   <div class="shell overview-grid">
