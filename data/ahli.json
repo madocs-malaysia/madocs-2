@@ -1,6 +1,6 @@
 {
  "nota": "Rekod awam status keahlian MADOCS. Tiada kad pengenalan, nombor MMC, telefon atau e-mel disimpan di sini. Nombor ahli mengikut kod negeri.",
- "dikemas_kini": "2026-12-21",
+ "dikemas_kini": "2026-12-28",
  "contoh": false,
  "ahli": [
   {
@@ -455,8 +455,8 @@
    "no": "NDK7",
    "nama_papar": "M*** B*** b. R***",
    "kategori": "Ahli Biasa",
-   "status": "tamat",
-   "sah_hingga": "2025-08-27"
+   "status": "aktif",
+   "sah_hingga": "2027-08-27"
   },
   {
    "no": "NDK8",

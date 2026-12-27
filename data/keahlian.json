@@ -146,7 +146,7 @@
  },
  "kategori_sumber": "Brosur rasmi MADOCS (2023). Jawatankuasa diminta mengesahkan kategori untuk sesi semasa.",
  "statistik": {
-  "tajuk": "Keahlian sehingga 27 Disember 2026",
+  "tajuk": "Keahlian sehingga 28 Disember 2026",
   "sumber": "Daftar keahlian MADOCS (diselaraskan dengan halaman Semak Keahlian dan direktori klinik)",
   "baris": [
    {
@@ -168,12 +168,12 @@
    },
    {
     "label": "Ahli aktif",
-    "nilai": "93",
+    "nilai": "94",
     "tebal": true
    },
    {
     "label": "Ahli tidak aktif",
-    "nilai": "124"
+    "nilai": "123"
    }
   ]
  },
