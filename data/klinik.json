@@ -1,7 +1,7 @@
 {
  "cara_edit": "DIJANA AUTOMATIK daripada daftar ahli (Google Sheet). Jangan sunting dengan tangan — kemas kini berlaku melalui sheet, kemudian jalankan scripts/sync-klinik.",
  "sumber": "Daftar ahli rasmi MADOCS (ahli aktif sahaja)",
- "jumlah": 90,
+ "jumlah": 93,
  "klinik": [
   {
    "klinik": "Kang Ming Family Clinic Sdn Bhd",
@@ -86,6 +86,22 @@
    "dikemas": "2026-12-15",
    "status_alamat": "yakin",
    "nama_unik": true
+  },
+  {
+   "klinik": "Klinik Healthcare",
+   "doktor": "Dr. Nur Binti Awab",
+   "doktor_semua": [
+    "Dr. Nur Binti Awab"
+   ],
+   "negeri": "Johor",
+   "kawasan": "",
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "sebab_alamat": "",
+   "nama_unik": true,
+   "alamat": "G4 & G5 BANGUNAN PIJ JALAN REBANA",
+   "poskod": "80250",
+   "bandar": "JOHOR BAHRU"
   },
   {
    "klinik": "Klinik Kurnia, Taman Orchard Heights",
@@ -557,6 +573,22 @@
    "bandar": ""
   },
   {
+   "klinik": "U.n.i Klinik",
+   "doktor": "Dr. Muhammad ‘Afif Mohammed Satari",
+   "doktor_semua": [
+    "Dr. Muhammad ‘Afif Mohammed Satari"
+   ],
+   "negeri": "Melaka",
+   "kawasan": "",
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "sebab_alamat": "",
+   "nama_unik": false,
+   "alamat": "NO.3 (ARAS BAWAH), JALAN SPG 2, TAMAN SERI PULAU GADONG",
+   "poskod": "75200",
+   "bandar": "MELAKA"
+  },
+  {
    "klinik": "Careplus Chye Clinic, Kepong, Kl",
    "doktor": "Dr. Yeow Wei Bin",
    "doktor_semua": [
@@ -988,6 +1020,22 @@
    "status_alamat": "yakin",
    "nama_unik": false,
    "sebab_alamat": ""
+  },
+  {
+   "klinik": "Klinik Kotaraya Batu Kawa",
+   "doktor": "Dr. Ramzee Bin Fadzil",
+   "doktor_semua": [
+    "Dr. Ramzee Bin Fadzil"
+   ],
+   "negeri": "Sarawak",
+   "kawasan": "",
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "sebab_alamat": "",
+   "nama_unik": true,
+   "alamat": "LOT 131, BLOCK 215, KNLD, JALAN BATU KAWA",
+   "poskod": "93250",
+   "bandar": "KUCHING"
   },
   {
    "klinik": "U.n.i Klinik Miri",
@@ -1528,5 +1576,5 @@
    "nama_unik": true
   }
  ],
- "alamat_diisi": 79
+ "alamat_diisi": 82
 }

@@ -1,5 +1,5 @@
 {
- "bilangan": 126,
+ "bilangan": 124,
  "ahli": [
   {
    "nama": "Dr. Yogesen A/L Subramaniam",
@@ -43,11 +43,6 @@
   },
   {
    "nama": "Dr. Mohammad Nur Mustaqim Bin Wahit",
-   "negeri": "Johor",
-   "kategori": ""
-  },
-  {
-   "nama": "Dr. Nur Binti Awab",
    "negeri": "Johor",
    "kategori": ""
   },
@@ -603,11 +598,6 @@
   },
   {
    "nama": "Dr. Bustari Bin Eddie",
-   "negeri": "Sarawak",
-   "kategori": ""
-  },
-  {
-   "nama": "Dr. Ramzee Bin Fadzil",
    "negeri": "Sarawak",
    "kategori": ""
   },
