@@ -584,7 +584,8 @@ def footer():
     </div>
   </div>
   <div class="shell footer-bottom">
-    <span>© {date.today().year} {esc(SITE['nama'])}. Hak cipta terpelihara.</span>
+    <span>© {date.today().year} {esc(SITE['nama'])}. Hak cipta terpelihara.<br>
+      <small class="kredit-muzik">Muzik kad ucapan: "Wish Background" oleh Kevin MacLeod (incompetech.com), lesen CC BY 4.0.</small></span>
     <span><a href="/dasar-privasi/">Dasar Privasi</a><i></i><a href="/terma/">Terma Penggunaan</a><i></i><a href="/kebolehaksesan/">Aksesibiliti</a></span>
   </div>
 </footer>"""
@@ -1146,18 +1147,31 @@ def blok_hero_slaid():
                     'data-src="/%s">' % (esc(sl["alt"]), esc(sl["besar"])))
 
         gambar = "<picture>%s%s</picture>" % (sumber, imej)
+        kelas_muzik = " hero-slaid-muzik" if sl.get("muzik") else ""
 
         if sl.get("jenis") == "berita" and sl.get("pautan"):
             teks = ('<span class="hero-berita-teks">'
                     '<small>%s</small><b>%s</b>'
                     '<i>Baca berita %s</i></span>'
                     % (esc(sl.get("kicker") or "Berita"), esc(sl.get("tajuk") or ""), icon("arrow-right")))
-            keluar.append('<a class="hero-slaid hero-slaid-berita%s" href="%s" '
+            keluar.append('<a class="hero-slaid hero-slaid-berita%s%s" href="%s" '
                           'aria-label="%s">%s%s</a>'
-                          % (aktif, esc(sl["pautan"]), esc(sl.get("tajuk") or "Berita MADOCS"),
+                          % (aktif, kelas_muzik, esc(sl["pautan"]), esc(sl.get("tajuk") or "Berita MADOCS"),
                              gambar, teks))
         else:
-            keluar.append('<picture class="hero-slaid%s">%s%s</picture>' % (aktif, sumber, imej))
+            keluar.append('<picture class="hero-slaid%s%s">%s%s</picture>'
+                          % (aktif, kelas_muzik, sumber, imej))
+
+    # Pemain muzik: hanya untuk slaid yang ada medan "muzik" (kad ucapan). Tiada autoplay;
+    # ahli yang mahu muzik mesti tekannya sendiri, dan butang hanya muncul pada slaid itu.
+    muzik = next((s["muzik"] for s in slaid if s.get("muzik")), None)
+    if muzik:
+        keluar.append(
+            '<button class="muzik-hero" type="button" aria-pressed="false" '
+            'aria-label="Mainkan muzik kad ucapan">'
+            '<span class="muzik-ikon" aria-hidden="true">&#9835;</span>'
+            '<span class="muzik-teks">Muzik</span></button>'
+            '<audio class="muzik-audio" src="/%s" loop preload="none"></audio>' % esc(muzik))
     return "\n  ".join(keluar)
 
 

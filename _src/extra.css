@@ -1848,6 +1848,16 @@ a.chip-peta:hover{background:#fdf3f5;border-color:#dfbcc4;text-decoration:none}
 
 /* ==== Bahagian video promosi di laman utama (GAYA A) ==== */
 .blok-video .section-title-row{margin-bottom:20px}
+/* --- Pemain muzik kad ucapan (hanya pada slaid yang ada medan "muzik") --- */
+.muzik-hero{position:absolute;z-index:6;right:max(18px,calc((100% - 1180px)/2));bottom:22px;
+  display:none;align-items:center;gap:8px;min-height:42px;padding:0 16px;
+  color:#510716;background:#fff;border:1px solid #e6cfd4;border-radius:999px;
+  font-size:13px;font-weight:600;cursor:pointer;box-shadow:0 6px 18px #00000026}
+.muzik-hero .muzik-ikon{font-size:15px;line-height:1}
+.muzik-hero.bermain{background:#9f0d2a;color:#fff;border-color:#9f0d2a}
+.hero-slaid-muzik.aktif ~ .muzik-hero{display:inline-flex}
+@media (max-width:640px){.muzik-hero{right:12px;bottom:auto;top:12px;min-height:36px;font-size:12px;padding:0 12px}}
+
 /* --- kad ucapan hero (data/kad-hero.json) --- */
 /* Kad ucapan di kiri, teks pengenalan di kanan. Latar kekal krim macam kad itu
    supaya peralihan ke jalur statistik di bawah nampak disengajakan. */

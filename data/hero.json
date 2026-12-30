@@ -7,7 +7,9 @@
    "slug": "ucapan-2027",
    "besar": "assets/hero/ucapan-2027-besar.webp",
    "telefon": "assets/hero/ucapan-2027-telefon.webp",
-   "alt": "Kad ucapan Selamat Menyambut Tahun Baru 2027 daripada Pertubuhan Doktor Khatan Malaysia (MADOCS)"
+   "alt": "Kad ucapan Selamat Menyambut Tahun Baru 2027 daripada Pertubuhan Doktor Khatan Malaysia (MADOCS)",
+   "muzik": "assets/audio/ucapan-2027.mp3",
+   "muzik_kredit": "Muzik: Kevin MacLeod (incompetech.com), CC BY 4.0"
   },
   {
    "jenis": "berita",

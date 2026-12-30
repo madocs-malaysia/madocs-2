@@ -802,3 +802,44 @@
     pergi(0);
   });
 })();
+
+/* ---- Muzik kad ucapan: tiada autoplay, butang hanya pada slaid yang ada muzik ---- */
+(function () {
+  var butang = document.querySelector(".muzik-hero");
+  var audio = document.querySelector(".muzik-audio");
+  if (!butang || !audio) { return; }
+  var teks = butang.querySelector(".muzik-teks");
+
+  function tanda(main) {
+    butang.setAttribute("aria-pressed", main ? "true" : "false");
+    butang.classList.toggle("bermain", main);
+    butang.setAttribute("aria-label", main ? "Hentikan muzik kad ucapan" : "Mainkan muzik kad ucapan");
+    if (teks) { teks.textContent = main ? "Hentikan" : "Muzik"; }
+  }
+
+  butang.addEventListener("click", function () {
+    if (audio.paused) {
+      var janji = audio.play();
+      if (janji && janji.then) {
+        janji.then(function () { tanda(true); }).catch(function () { tanda(false); });
+      } else {
+        tanda(true);
+      }
+    } else {
+      audio.pause();
+      tanda(false);
+    }
+  });
+
+  /* Muzik berhenti sendiri bila slaid kad ucapan tidak lagi aktif, supaya bunyi
+     tidak terus berbunyi tanpa butang kawalan. */
+  var slaidMuzik = document.querySelector(".hero-slaid-muzik");
+  if (slaidMuzik && "MutationObserver" in window) {
+    new MutationObserver(function () {
+      if (!slaidMuzik.classList.contains("aktif") && !audio.paused) {
+        audio.pause();
+        tanda(false);
+      }
+    }).observe(slaidMuzik, { attributes: true, attributeFilter: ["class"] });
+  }
+})();
