@@ -1070,6 +1070,15 @@ def laman_ringkas(slug, tajuk, isi_html, deskripsi=None):
 
 
 # ----------------------------------------------------------------- halaman: utama
+def versi_fail(rel: str) -> str:
+    """Token versi ikut masa ubah suai fail aset (untuk URL yang tidak dicache lama)."""
+    p = Path(rel) if Path(rel).is_absolute() else Path(__file__).parent / rel
+    try:
+        return str(int(p.stat().st_mtime))
+    except OSError:
+        return "1"
+
+
 def blok_hero_kad():
     """Kad ucapan penuh di bahagian atas halaman utama (data/kad-hero.json).
 
@@ -1171,7 +1180,8 @@ def blok_hero_slaid():
             'aria-label="Mainkan muzik kad ucapan">'
             '<span class="muzik-ikon" aria-hidden="true">&#9835;</span>'
             '<span class="muzik-teks">Muzik</span></button>'
-            '<audio class="muzik-audio" src="/%s" loop preload="none"></audio>' % esc(muzik))
+            '<audio class="muzik-audio" src="/%s?v=%s" loop preload="none"></audio>'
+            % (esc(muzik), versi_fail(muzik)))
     return "\n  ".join(keluar)
 
 
