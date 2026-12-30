@@ -1069,8 +1069,39 @@ def laman_ringkas(slug, tajuk, isi_html, deskripsi=None):
 
 
 # ----------------------------------------------------------------- halaman: utama
+def blok_hero_kad():
+    """Kad ucapan penuh di bahagian atas halaman utama (data/kad-hero.json).
+
+    Bila ada dan aktif, kad ini menggantikan slaid hero biasa: tiada teks laman
+    ditindih pada reka bentuk kad, kerana kad itu sudah membawa mesejnya sendiri.
+    """
+    f = DATA / "kad-hero.json"
+    if not f.exists():
+        return ""
+    d = load("kad-hero.json")
+    if not d.get("aktif") or not d.get("besar"):
+        return ""
+    besar = "/" + str(d["besar"]).lstrip("/")
+    telefon = "/" + str(d.get("telefon") or d["besar"]).lstrip("/")
+    alt = esc(d.get("alt", ""))
+    lebar, tinggi = d.get("lebar", 2000), d.get("tinggi", 1125)
+    gambar = (
+        '<picture>'
+        '<source media="(max-width: 480px)" srcset="%s">'
+        '<img src="%s" alt="%s" width="%d" height="%d" fetchpriority="high" decoding="async">'
+        '</picture>' % (esc(telefon), esc(besar), alt, lebar, tinggi))
+    if d.get("pautan"):
+        gambar = '<a class="kad-pautan" href="%s">%s</a>' % (esc(d["pautan"]), gambar)
+    return '<section class="hero hero-kad">%s</section>' % gambar
+
+
 def gambar_hero_utama():
     """Laluan imej hero pertama (untuk og:image dan gambar lalai kad kursus)."""
+    _kad = DATA / "kad-hero.json"
+    if _kad.exists():
+        _d = load("kad-hero.json")
+        if _d.get("aktif") and _d.get("besar"):
+            return "/" + str(_d["besar"]).lstrip("/")
     sl = (load("hero.json").get("slaid") or [])
     return ("/" + sl[0]["besar"]) if sl else "/assets/logo.png"
 
@@ -1223,7 +1254,8 @@ def bina_utama():
 
     hero_slaid_html = blok_hero_slaid()
     selang_slaid = load("hero.json").get("selang_saat") or 7
-    isi = f"""<section class="hero" data-selang="{selang_slaid}">
+    _kad_html = blok_hero_kad()
+    hero_html = _kad_html if _kad_html else f"""<section class="hero" data-selang="{selang_slaid}">
   {hero_slaid_html}
   <div class="hero-wash"></div>
   {chip_ilustrasi("Dewan majlis pelancaran Garis Panduan Berkhatan 2026 di Hospital Shah Alam")}
@@ -1239,7 +1271,8 @@ def bina_utama():
       </div>
     </div>
   </div>
-</section>
+</section>"""
+    isi = f"""{hero_html}
 
 {blok_fakta()}
 

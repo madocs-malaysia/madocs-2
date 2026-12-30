@@ -1851,6 +1851,13 @@ a.chip-peta:hover{background:#fdf3f5;border-color:#dfbcc4;text-decoration:none}
 
 /* ==== Bahagian video promosi di laman utama (GAYA A) ==== */
 .blok-video .section-title-row{margin-bottom:20px}
+/* --- kad ucapan hero (data/kad-hero.json) --- */
+.hero.hero-kad{min-height:0;background:#fbf7ef;border-bottom:1px solid #ebcad1}
+.hero.hero-kad:after,.hero.hero-kad .hero-wash{display:none}
+.hero-kad picture,.hero-kad img,.hero-kad .kad-pautan{display:block}
+.hero-kad img{width:100%;height:auto}
+@media (max-width:640px){.hero.hero-kad{min-height:0}}
+
 .blok-video--lebar .video-bingkai,.blok-video--lebar .video-bawah{max-width:920px}
 .video-bingkai{max-width:640px;margin-inline:auto;border:1px solid var(--g-line,#e7eaf0);
   border-radius:14px;overflow:hidden;background:#0b1b3a;line-height:0}
