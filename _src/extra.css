@@ -1849,17 +1849,28 @@ a.chip-peta:hover{background:#fdf3f5;border-color:#dfbcc4;text-decoration:none}
 /* ==== Bahagian video promosi di laman utama (GAYA A) ==== */
 .blok-video .section-title-row{margin-bottom:20px}
 /* --- kad ucapan hero (data/kad-hero.json) --- */
-.hero.hero-kad{min-height:0;background:#fcf7eb;border-bottom:1px solid #ebcad1;
-  display:flex;align-items:center;justify-content:center}
+/* Kad ucapan di kiri, teks pengenalan di kanan. Latar kekal krim macam kad itu
+   supaya peralihan ke jalur statistik di bawah nampak disengajakan. */
+.hero.hero-kad{min-height:0;background:#fcf7eb;border-bottom:1px solid #ebcad1}
 .hero.hero-kad:after,.hero.hero-kad .hero-wash{display:none}
-.hero-kad picture,.hero-kad .kad-pautan{display:block}
-/* Kad tidak dibiarkan memenuhi seluruh skrin: tinggi dihadkan supaya bahagian
-   seterusnya kelihatan, dan sisa ruang kiri/kanan memakai warna latar kad itu
-   sendiri supaya nampak disengajakan, bukan terpotong. */
-.hero-kad img{display:block;width:auto;max-width:100%;height:auto;
-  max-height:min(52vh,480px)}
-@media (max-width:640px){.hero.hero-kad{min-height:0}
-  .hero-kad img{width:auto;max-width:100%;height:auto;max-height:min(46vh,330px)}}
+.kad-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:34px;align-items:center;
+  padding:26px 0 30px}
+.kad-gambar img{display:block;width:100%;height:auto;border-radius:14px;
+  box-shadow:0 10px 30px #5107161f}
+.kad-copy{width:auto;padding:0;max-width:none}
+.kad-copy h1{font-size:clamp(26px,2.9vw,38px);line-height:1.06;color:#300911;margin:0}
+.kad-copy h2{font-size:clamp(15px,1.5vw,20px);color:#9e0d2a;margin:10px 0 0}
+.kad-copy>p{font-size:15px;line-height:1.55;color:#443034;margin:14px 0 18px;max-width:520px}
+.kad-copy .hero-kicker{color:#9f0d2a!important}
+.kad-copy .hero-buttons{gap:12px;flex-wrap:wrap}
+.kad-copy .btn-primary{background:linear-gradient(135deg,#510716,#ad0e2e);color:#fff!important;border-color:#510716}
+.kad-copy .btn-primary svg{color:#fff}
+.kad-copy .btn-outline{background:#fff;color:#510716!important;border:1px solid #d7b3ba;box-shadow:0 1px 2px #51071614}
+.kad-copy .btn-outline:hover{background:#fdf3f5}
+@media (max-width:900px){
+  .kad-grid{grid-template-columns:1fr;gap:18px;padding:20px 0 24px}
+  .kad-gambar img{max-height:none}
+}
 
 .blok-video--lebar .video-bingkai,.blok-video--lebar .video-bawah{max-width:920px}
 .video-bingkai{max-width:640px;margin-inline:auto;border:1px solid var(--g-line,#e7eaf0);

@@ -1092,7 +1092,19 @@ def blok_hero_kad():
         '</picture>' % (esc(telefon), esc(besar), alt, lebar, tinggi))
     if d.get("pautan"):
         gambar = '<a class="kad-pautan" href="%s">%s</a>' % (esc(d["pautan"]), gambar)
-    return '<section class="hero hero-kad">%s</section>' % gambar
+    # Kad di kiri, teks pengenalan laman di kanan supaya bahagian kanan tidak kosong.
+    kanan = f"""<div class="hero-copy kad-copy">
+      <p class="hero-kicker">Ditubuhkan {esc(SITE['ditubuhkan'])} · Malaysia</p>
+      <h1>{esc(SITE['nama'])} ({esc(SITE['singkatan'])})</h1>
+      <h2>Memajukan Amalan Berkhatan Selamat di Malaysia</h2>
+      <p>Memperkasa pengamal perubatan melalui pendidikan, latihan klinikal berstruktur, pembangunan profesional dan amalan khatan yang selamat.</p>
+      <div class="hero-buttons">
+        <a href="/pendidikan/" class="btn btn-primary">{icon('book-open')} Lihat kursus</a>
+        <a href="/keahlian/sertai/" class="btn btn-outline">Sertai MADOCS</a>
+      </div>
+    </div>"""
+    return ('<section class="hero hero-kad"><div class="shell kad-grid">'
+            '<div class="kad-gambar">%s</div>%s</div></section>' % (gambar, kanan))
 
 
 def gambar_hero_utama():
