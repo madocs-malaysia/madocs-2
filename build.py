@@ -1103,8 +1103,9 @@ def blok_hero_kad():
         <a href="/keahlian/sertai/" class="btn btn-outline">Sertai MADOCS</a>
       </div>
     </div>"""
+    # Teks pengenalan di kiri, kad ucapan di kanan (Doc mahu susunan ini).
     return ('<section class="hero hero-kad"><div class="shell kad-grid">'
-            '<div class="kad-gambar">%s</div>%s</div></section>' % (gambar, kanan))
+            '%s<div class="kad-gambar">%s</div></div></section>' % (kanan, gambar))
 
 
 def gambar_hero_utama():
