@@ -1,6 +1,6 @@
 {
  "cara_edit": "Kad ucapan di bahagian atas halaman utama. Bila \"aktif\": true, kad ini MENGGANTIKAN slaid hero biasa. Set \"aktif\": false untuk pulihkan slaid hero asal. Gambar perlu dua saiz: desktop (landskap) dan telefon (potongan yang teksnya masih boleh dibaca).",
- "aktif": true,
+ "aktif": false,
  "besar": "assets/hero/ucapan-2027-besar.webp",
  "telefon": "assets/hero/ucapan-2027-telefon.webp",
  "lebar": 2000,
