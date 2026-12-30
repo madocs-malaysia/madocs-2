@@ -1853,9 +1853,10 @@ a.chip-peta:hover{background:#fdf3f5;border-color:#dfbcc4;text-decoration:none}
    supaya peralihan ke jalur statistik di bawah nampak disengajakan. */
 .hero.hero-kad{min-height:0;background:#fcf7eb;border-bottom:1px solid #ebcad1}
 .hero.hero-kad:after,.hero.hero-kad .hero-wash{display:none}
-.kad-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:34px;align-items:center;
-  padding:26px 0 30px}
-.kad-gambar img{display:block;width:100%;height:auto;border-radius:14px;
+.kad-grid{display:grid;grid-template-columns:.84fr 1.16fr;gap:30px;align-items:center;
+  padding:12px 0 14px}
+.kad-gambar{display:flex;align-items:center;justify-content:center;height:100%}
+.kad-gambar img{display:block;width:100%;height:auto;max-height:100%;border-radius:14px;
   box-shadow:0 10px 30px #5107161f}
 .kad-copy{width:auto;padding:0;max-width:none}
 .kad-copy h1{font-size:clamp(26px,2.9vw,38px);line-height:1.06;color:#300911;margin:0}
