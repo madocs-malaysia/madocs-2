@@ -61,7 +61,7 @@ KAD_UCAPAN = [
     ('ucapan-2027', 'Kad ucapan Selamat Menyambut Tahun Baru 2027 daripada '
                     'Pertubuhan Doktor Khatan Malaysia (MADOCS)'),
 ]
-POSISI_KAD = 2
+POSISI_KAD = 0
 
 # Kad ucapan Deepavali bukan gambar — ia direka penuh pada dua nisbah hero oleh
 # alat/bina_kad_deepavali.py. Jangan jana semula daripada gambar sumber (poster
