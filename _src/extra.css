@@ -1857,9 +1857,9 @@ a.chip-peta:hover{background:#fdf3f5;border-color:#dfbcc4;text-decoration:none}
    seterusnya kelihatan, dan sisa ruang kiri/kanan memakai warna latar kad itu
    sendiri supaya nampak disengajakan, bukan terpotong. */
 .hero-kad img{display:block;width:auto;max-width:100%;height:auto;
-  max-height:min(66vh,620px)}
+  max-height:min(52vh,480px)}
 @media (max-width:640px){.hero.hero-kad{min-height:0}
-  .hero-kad img{width:100%;max-height:none}}
+  .hero-kad img{width:auto;max-width:100%;height:auto;max-height:min(46vh,330px)}}
 
 .blok-video--lebar .video-bingkai,.blok-video--lebar .video-bawah{max-width:920px}
 .video-bingkai{max-width:640px;margin-inline:auto;border:1px solid var(--g-line,#e7eaf0);
