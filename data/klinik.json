@@ -96,12 +96,12 @@
    "negeri": "Johor",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "yakin",
-   "sebab_alamat": "",
-   "nama_unik": true,
    "alamat": "G4 & G5 BANGUNAN PIJ JALAN REBANA",
    "poskod": "80250",
-   "bandar": "JOHOR BAHRU"
+   "bandar": "JOHOR BAHRU",
+   "status_alamat": "yakin",
+   "nama_unik": true,
+   "sebab_alamat": ""
   },
   {
    "klinik": "Klinik Kurnia, Taman Orchard Heights",
@@ -1030,12 +1030,12 @@
    "negeri": "Sarawak",
    "kawasan": "",
    "jenis": "Klinik swasta",
-   "status_alamat": "yakin",
-   "sebab_alamat": "",
-   "nama_unik": true,
    "alamat": "LOT 131, BLOCK 215, KNLD, JALAN BATU KAWA",
    "poskod": "93250",
-   "bandar": "KUCHING"
+   "bandar": "KUCHING",
+   "status_alamat": "yakin",
+   "nama_unik": true,
+   "sebab_alamat": ""
   },
   {
    "klinik": "U.n.i Klinik Miri",
