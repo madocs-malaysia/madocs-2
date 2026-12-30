@@ -3,13 +3,6 @@
  "selang_saat": 6,
  "slaid": [
   {
-   "jenis": "imej",
-   "slug": "ucapan-2027",
-   "besar": "assets/hero/ucapan-2027-besar.webp",
-   "telefon": "assets/hero/ucapan-2027-telefon.webp",
-   "alt": "Kad ucapan Selamat Menyambut Tahun Baru 2027 daripada Pertubuhan Doktor Khatan Malaysia (MADOCS)"
-  },
-  {
    "jenis": "berita",
    "slug": "2026-12-13-ccc9-sunathon-masjid-al-sultan-abdullah",
    "besar": "assets/hero/ccc9-sunathon-besar.webp",
@@ -25,6 +18,13 @@
    "besar": "assets/hero/berita-2026-11-13-ccc9-pendaftaran-dibuka-besar.webp",
    "telefon": "assets/hero/berita-2026-11-13-ccc9-pendaftaran-dibuka-telefon.webp",
    "alt": "Poster Comprehensive Circumcision Course 9 (CCC 9), 13 Disember 2026, Masjid Al-Sultan Abdullah, Presint Merdeka 118"
+  },
+  {
+   "jenis": "imej",
+   "slug": "ucapan-2027",
+   "besar": "assets/hero/ucapan-2027-besar.webp",
+   "telefon": "assets/hero/ucapan-2027-telefon.webp",
+   "alt": "Kad ucapan Selamat Menyambut Tahun Baru 2027 daripada Pertubuhan Doktor Khatan Malaysia (MADOCS)"
   },
   {
    "jenis": "imej",

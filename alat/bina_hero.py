@@ -54,6 +54,15 @@ PIN = ('2026-11-13-ccc9-pendaftaran-dibuka',)
 # Gambar berkumpulan: jangan potong sesiapa. Paparkan penuh di atas latar kabur.
 PENUH = {'ahli-agm', 'peserta-kursus', 'garis-panduan'}
 
+# Kad ucapan yang direka penuh (bukan foto) dan perlu masuk roulette sebagai SATU
+# slaid biasa, bukan slaid utama. Fail disediakan oleh skrip luar; jika tiada,
+# slaid itu dilangkau. Kedudukan: selepas dua slaid pertama.
+KAD_UCAPAN = [
+    ('ucapan-2027', 'Kad ucapan Selamat Menyambut Tahun Baru 2027 daripada '
+                    'Pertubuhan Doktor Khatan Malaysia (MADOCS)'),
+]
+POSISI_KAD = 2
+
 # Kad ucapan Deepavali bukan gambar — ia direka penuh pada dua nisbah hero oleh
 # alat/bina_kad_deepavali.py. Jangan jana semula daripada gambar sumber (poster
 # menegak yang ditampal atas latar kabur nampak kecil + terpotong pada telefon).
@@ -185,6 +194,20 @@ def main():
             susunan.append(slaid_gambar[gi]); gi += 1
         if bi < len(slaid_berita):
             susunan.append(slaid_berita[bi]); bi += 1
+
+    # Kad ucapan: satu slaid biasa dalam roulette, bukan slaid pertama.
+    for i, (nama, alt) in enumerate(KAD_UCAPAN):
+        if not os.path.exists(os.path.join(hero_dir, '%s-besar.webp' % nama)):
+            print('kad ucapan tiada:', nama)
+            continue
+        susunan.insert(min(POSISI_KAD + i, len(susunan)), {
+            'jenis': 'imej',
+            'slug': nama,
+            'besar': 'assets/hero/%s-besar.webp' % nama,
+            'telefon': 'assets/hero/%s-telefon.webp' % nama,
+            'alt': alt,
+        })
+        print('kad ucapan %-14s disisip pada kedudukan %d' % (nama, POSISI_KAD + i + 1))
 
     # Slaid yang dipin naik ke hadapan supaya promosi aktif jadi slaid pertama.
     hadapan = [s for s in susunan if s.get('slug') in PIN]
