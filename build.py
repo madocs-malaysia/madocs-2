@@ -1150,7 +1150,7 @@ def blok_hero_slaid():
         if i == 0:
             sumber = '<source media="(max-width: 640px)" srcset="/%s">' % esc(sl["telefon"])
             imej = ('<img src="/%s" alt="%s" width="1400" height="1015" class="hero-image" '
-                    'fetchpriority="high" decoding="async">' % (esc(sl["besar"]), esc(sl["alt"])))
+                    'fetchpriority="high" decoding="sync">' % (esc(sl["besar"]), esc(sl["alt"])))
         else:
             sumber = '<source media="(max-width: 640px)" data-srcset="/%s">' % esc(sl["telefon"])
             imej = ('<img alt="%s" width="1400" height="1015" class="hero-image" decoding="async" '
