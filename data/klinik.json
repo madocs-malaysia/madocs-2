@@ -584,9 +584,11 @@
    "status_alamat": "yakin",
    "sebab_alamat": "",
    "nama_unik": false,
-   "alamat": "NO.3 (ARAS BAWAH), JALAN SPG 2, TAMAN SERI PULAU GADONG",
-   "poskod": "75200",
-   "bandar": "MELAKA"
+   "alamat": "PLAZA PARAGON POINT, 08, JALAN MEDAN PUSAT BANDAR 5, SEKSYEN 9, 43650 BANDAR BARU BANGI, SELANGOR",
+   "poskod": "43650",
+   "bandar": "BANDAR BARU BANGI",
+   "alamat_ahli": true,
+   "dikemas": "2026-12-31"
   },
   {
    "klinik": "Careplus Chye Clinic, Kepong, Kl",
