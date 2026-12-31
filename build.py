@@ -611,6 +611,7 @@ def halaman(aktif, tajuk, deskripsi, laluan, isi, og_jenis="website", jsonld=Non
 </main>
 {footer()}
 <script src="/app.js" defer></script>
+{('<script src="/confetti.js" defer></script>' if aktif == "utama" else '')}
 </body>
 </html>
 """
@@ -3540,12 +3541,12 @@ def cap_versi():
     """
     import hashlib
     cap = hashlib.md5()
-    for nama in ("styles.css", "app.js"):
+    for nama in ("styles.css", "app.js", "confetti.js"):
         f = ROOT / nama
         if f.exists():
             cap.update(f.read_bytes())
     tanda = cap.hexdigest()[:8]
-    pola = re.compile(r'(/styles\.css|/app\.js)(\?v=[0-9a-f]+)?')
+    pola = re.compile(r'(/styles\.css|/app\.js|/confetti\.js)(\?v=[0-9a-f]+)?')
     bil = 0
     for f in ROOT.rglob("*.html"):
         if ".git" in f.parts:
