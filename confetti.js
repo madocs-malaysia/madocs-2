@@ -66,7 +66,7 @@
   }
 
   var mula = null;
-  function lukis(now) {
+  function lukis(now, jadual) {
     if (mula === null) { mula = now; }
     var lepas = now - mula;
     ctx.clearRect(0, 0, lebar, tinggi);
@@ -92,10 +92,13 @@
     ctx.globalAlpha = 1;
 
     if (lepas < TEMPOH) {
-      requestAnimationFrame(lukis);
+      if (jadual !== false) { requestAnimationFrame(lukis); }
     } else {
       kanvas.remove();
     }
   }
+  /* Lukis satu bingkai serta-merta, kemudian mula gelung. Dengan cara ini konfeti
+     kelihatan walaupun pelayar melambatkan requestAnimationFrame (tab latar). */
+  lukis(performance.now(), false);
   requestAnimationFrame(lukis);
 })();
