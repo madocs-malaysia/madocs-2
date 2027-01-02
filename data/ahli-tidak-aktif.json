@@ -1,5 +1,5 @@
 {
- "bilangan": 124,
+ "bilangan": 121,
  "ahli": [
   {
    "nama": "Dr. Yogesen A/L Subramaniam",
@@ -182,11 +182,6 @@
    "kategori": ""
   },
   {
-   "nama": "Dr. Arif Bin Mokhtar",
-   "negeri": "Negeri Sembilan",
-   "kategori": ""
-  },
-  {
    "nama": "Dr. Muhammad Asyraf Bin Khairul Hasni",
    "negeri": "Negeri Sembilan",
    "kategori": ""
@@ -253,11 +248,6 @@
   },
   {
    "nama": "Dr. Ahmad Bakhtiar Bin Roslan",
-   "negeri": "Perak",
-   "kategori": ""
-  },
-  {
-   "nama": "Dr. Wan Ali Imran Bin Wan Shahibi",
    "negeri": "Perak",
    "kategori": ""
   },
@@ -513,11 +503,6 @@
   },
   {
    "nama": "Dr. Izzat Fawwaz Hazmi Bin Ibrahim",
-   "negeri": "Terengganu",
-   "kategori": ""
-  },
-  {
-   "nama": "Dr. Matnoh Bin Karim",
    "negeri": "Terengganu",
    "kategori": ""
   },

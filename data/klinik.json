@@ -1,7 +1,7 @@
 {
  "cara_edit": "DIJANA AUTOMATIK daripada daftar ahli (Google Sheet). Jangan sunting dengan tangan — kemas kini berlaku melalui sheet, kemudian jalankan scripts/sync-klinik.",
  "sumber": "Daftar ahli rasmi MADOCS (ahli aktif sahaja)",
- "jumlah": 93,
+ "jumlah": 96,
  "klinik": [
   {
    "klinik": "Kang Ming Family Clinic Sdn Bhd",
@@ -662,6 +662,24 @@
    "bandar": ""
   },
   {
+   "klinik": "Klinik Qudwah NO",
+   "doktor": "Dr. Arif Bin Mokhtar",
+   "doktor_semua": [
+    "Dr. Arif Bin Mokhtar"
+   ],
+   "negeri": "Negeri Sembilan",
+   "kawasan": "JALAN BESAR KOTA 71350 KOTA NEGERI SEMBI",
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "sebab_alamat": "",
+   "nama_unik": true,
+   "alamat": "NO 2698, JALAN BESAR KOTA 71350 KOTA NEGERI SEMBILAN",
+   "poskod": "71350",
+   "bandar": "KOTA NEGERI SEMBILAN",
+   "alamat_ahli": true,
+   "dikemas": "2027-01-01"
+  },
+  {
    "klinik": "Klinik Usraa, Taman Bandar Senawang, Seremban",
    "doktor": "Dr. Azizul Hakim Bin Mahdi",
    "doktor_semua": [
@@ -825,6 +843,19 @@
    "alamat_ahli": true,
    "dikemas": "2026-12-15",
    "status_alamat": "yakin",
+   "nama_unik": true
+  },
+  {
+   "klinik": "Poliklinik Dr Wan, Ipoh",
+   "doktor": "Dr. Wan Ali Imran Bin Wan Shahibi",
+   "doktor_semua": [
+    "Dr. Wan Ali Imran Bin Wan Shahibi"
+   ],
+   "negeri": "Perak",
+   "kawasan": "",
+   "jenis": "Klinik swasta",
+   "status_alamat": "tiada",
+   "sebab_alamat": "Poskod MOH 81800 ialah Johor, bukan Perak",
    "nama_unik": true
   },
   {
@@ -1440,6 +1471,24 @@
    "penasihat": true
   },
   {
+   "klinik": "Klinik Azzahrawi, Kemaman",
+   "doktor": "Dr. Matnoh Bin Karim",
+   "doktor_semua": [
+    "Dr. Matnoh Bin Karim"
+   ],
+   "negeri": "Terengganu",
+   "kawasan": "",
+   "jenis": "Klinik swasta",
+   "status_alamat": "yakin",
+   "sebab_alamat": "",
+   "nama_unik": true,
+   "alamat": "LOT 10411 , BT 1 , JLN AIR PUTIH , 24000 KEMAMAN, TERENGGANU.",
+   "poskod": "10411",
+   "bandar": "BT 1",
+   "alamat_ahli": true,
+   "dikemas": "2026-12-31"
+  },
+  {
    "klinik": "Klinik ihsan",
    "doktor": "Dr. Azizul Hakim Bin Zainurin",
    "doktor_semua": [
@@ -1578,5 +1627,5 @@
    "nama_unik": true
   }
  ],
- "alamat_diisi": 82
+ "alamat_diisi": 84
 }
